@@ -1,12 +1,12 @@
-# Permissions & privacy · Preview 01
+# Permissions & privacy · Preview 02
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 1.8, Xuke 1.3 and Breath 1.3. None of these APKs declares Android’s `INTERNET` permission. This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 1.11, Xuke 1.5 and Breath 1.5. None of these APKs declares Android’s `INTERNET` permission. This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光
 
-Photos you select are used for local frames, widgets and wallpaper. Treat imported photos as copies: deleting the original may not remove an imported copy. Consider who can see your home screen. If you separately install a compatible version of Duet (双映), that companion app can read frame content through the integration for display. Duet is not part of this release.
+Photos you select are used for local frames, widgets and wallpaper. Treat imported photos as copies: deleting the original may not remove an imported copy. Consider who can see your home screen. If you separately install a compatible version of Duet (双映), that companion app can read frame content through the integration for display. Duet is not part of this release. Recent versions of Duet can keep a separate copy via manual sync. Deleting a photo in Shiguang does not delete a copy in Duet.
 
 ## Xuke · 续刻
 
