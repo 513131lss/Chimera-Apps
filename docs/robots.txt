@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://513131lss.github.io/Sola-Apps/sitemap.xml
