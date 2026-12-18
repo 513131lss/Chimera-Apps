@@ -4,7 +4,7 @@
 
 **English** · [简体中文](README.md)　｜　[Website](https://513131lss.github.io/Sola-Apps/en/) · [Safety & privacy](https://513131lss.github.io/Sola-Apps/en/trust.html) · [Changelog](https://513131lss.github.io/Sola-Apps/en/updates.html) · [Roadmap](https://513131lss.github.io/Sola-Apps/en/roadmap.html) · [Feedback](https://github.com/513131lss/Sola-Apps/issues/new/choose)
 
-I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量 (Pulse) to keep Codex quotas and DeepSeek balance in one place. All four tools now share one Material 3 design language.
+I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量查询 (Pulse) to keep Codex quotas and DeepSeek balance in one place. All four tools now share one Material 3 design language.
 
 **All four install independently, are free to try, and need no root or Shizuku.** Shiguang, Xuke, Pulse and Breath are all at **2.0**: a four-tab Material 3 interface with bottom navigation on narrow screens, a side rail and two panes on wide ones, plus light, dark, OLED black and Android 12+ dynamic color.
 
@@ -15,9 +15,9 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 | 2.0 app | What to try | Download | Minimum OS¹ |
 | --- | --- | --- | --- |
 | **Shiguang 2.0** 拾光 · Photo widgets | Overview, Frames, Studio and Settings tabs; multiple frames, per-photo crop, slideshows, tap zones and Duet manual sync, with photos kept on device. | [Shiguang-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
-| **Xuke 2.0** 续刻 · Battery monitor | Lime marks time remaining; plug in and it turns teal to estimate time to your charge target. Narrow windows lead with the estimate; unfold to see the current curve on the same page. | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
-| **Pulse 2.0** 余量 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
-| **Breath 2.0** 呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
+| **Xuke 2.0** 实时续航 · Battery monitor | Lime marks time remaining; plug in and it turns teal to estimate time to your charge target. Narrow windows lead with the estimate; unfold to see the current curve on the same page. | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
+| **Pulse 2.0** 余量查询 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
+| **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 
 [Shiguang details](https://513131lss.github.io/Sola-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Sola-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Sola-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Sola-Apps/en/apps/breath.html)
 
