@@ -1,5 +1,11 @@
 (() => {
-  const hashes = {"3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6":"Pulse-2.0.apk","73f4bbe8ac29ce8b44dbcabe1d43859e20f05e8c86cf02faad6bba3462373d2c":"Breath-1.5.apk","600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678":"Shiguang-1.11.apk","080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924":"Xuke-2.0.apk"};
+  const hashes = {
+    "3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6":"Pulse-2.0.apk",
+    "3992792bea75230456cd0a2c20d1c05cfada7a08a9d9c592526182de09624681":"Breath-1.6.apk",
+    "600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678":"Shiguang-1.11.apk",
+    "080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924":"Xuke-2.0.apk"
+  };
+  const legacyHashes = {"73f4bbe8ac29ce8b44dbcabe1d43859e20f05e8c86cf02faad6bba3462373d2c":"Breath-1.5.apk"};
   const input = document.querySelector('.verifier input');
   const result = document.querySelector('.verify-result');
   if (!input || !result) return;
@@ -9,30 +15,44 @@
     noapi: 'This browser does not provide Web Crypto for file hashing. No file was uploaded. Compare the hash with SHA256SUMS.txt in another tool.',
     error: 'Could not read this file. Please select the downloaded APK again.',
     good: (name) => '✓ Matches the official SHA-256 for ' + name + '. Calculated locally in your browser; nothing was uploaded.',
-    other: 'The bytes match an official APK, but the file name is different. Make sure it is the file you intended to check. Checked locally.',
-    bad: 'This is not one of the currently published APKs. Check the version and source. Do not bypass Android safety warnings; consider downloading it again from the official release.',
+    other: (name) => 'The bytes match the current official ' + name + ', but the file name is different. Make sure it is the file you intended to check. Checked locally.',
+    legacy: (name) => 'The SHA-256 matches the older official ' + name + ', not the current Breath 1.6. We recommend updating to 1.6. Checked locally; nothing was uploaded.',
+    renamedLegacy: ' The file name is different from the original APK name.',
+    bad: 'This file does not match any APK supported by this verifier. Check the version and source. Do not bypass Android safety warnings; consider downloading it again from the official release.',
     readinghash: 'File SHA-256: '
   } : {
     reading: '正在本机读取文件…',
     noapi: '当前浏览器不支持用 Web Crypto 计算文件哈希，文件没有被上传。请用其他工具与 SHA256SUMS.txt 比对。',
     error: '无法读取这个文件，请重新选择下载的 APK。',
     good: (name) => '✓ 与 ' + name + ' 的官方 SHA-256 一致。哈希在浏览器本地计算，文件没有上传。',
-    other: '文件内容与某款官方 APK 一致，但文件名称不同。请确认这是你想检查的文件。校验全程在本机完成。',
-    bad: '这个文件不是当前公开的安装包。请核对版本和来源，不要绕过系统安全警告，建议从官方发布页重新下载。',
+    other: (name) => '文件内容与当前官方 ' + name + ' 一致，但文件名称不同。请确认这是你想检查的文件。校验全程在本机完成。',
+    legacy: (name) => 'SHA-256 与官方旧版 ' + name + ' 一致，并非当前的呼吸 1.6。建议更新至 1.6。校验全程在本机完成，文件没有上传。',
+    renamedLegacy: ' 文件名称与原始 APK 名称不同。',
+    bad: '这个文件与本校验器支持的安装包均不匹配。请核对版本和来源，不要绕过系统安全警告，建议从官方发布页重新下载。',
     readinghash: '文件 SHA-256：'
   };
+  let checkId = 0;
   async function check(file) {
+    const id = ++checkId;
+    result.removeAttribute('aria-busy');
     if (!file) { result.textContent = ''; result.className = 'verify-result'; return; }
     if (!globalThis.crypto || !crypto.subtle) { result.textContent = msg.noapi; result.className = 'verify-result bad'; return; }
     result.textContent = msg.reading; result.className = 'verify-result'; result.setAttribute('aria-busy','true');
     try {
       const digest = await crypto.subtle.digest('SHA-256', await file.arrayBuffer());
+      if (id !== checkId) return;
       const hex = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
       const name = hashes[hex];
-      result.textContent = (name ? (file.name === name ? msg.good(name) : msg.other) : msg.bad) + '\n' + msg.readinghash + hex;
+      const legacyName = legacyHashes[hex];
+      const message = name ? (file.name === name ? msg.good(name) : msg.other(name))
+        : legacyName ? msg.legacy(legacyName) + (file.name === legacyName ? '' : msg.renamedLegacy) : msg.bad;
+      result.textContent = message + '\n' + msg.readinghash + hex;
       result.className = 'verify-result ' + (name ? 'good' : 'bad');
-    } catch (_) { result.textContent = msg.error; result.className = 'verify-result bad'; }
-    finally { result.removeAttribute('aria-busy'); }
+    } catch (_) {
+      if (id !== checkId) return;
+      result.textContent = msg.error; result.className = 'verify-result bad';
+    }
+    finally { if (id === checkId) result.removeAttribute('aria-busy'); }
     if (result.textContent.indexOf('\n') >= 0) {
       const raw = result.textContent; result.textContent = raw.slice(0, raw.indexOf('\n'));
       const code = document.createElement('code'); code.textContent = raw.slice(raw.indexOf('\n') + 1); result.appendChild(code);
