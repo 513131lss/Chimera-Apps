@@ -9,12 +9,12 @@
       "id": "shiguang",
       "name": "拾光 / Shiguang",
       "package": "studio.sola.frame",
-      "version": "1.11",
-      "versionCode": 12,
-      "tag": "preview-02",
-      "apk": "Shiguang-1.11.apk",
-      "sha256": "600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk"
+      "version": "2.0",
+      "versionCode": 13,
+      "tag": "shiguang-2.0",
+      "apk": "Shiguang-2.0.apk",
+      "sha256": "f5233926b3318483047475cf3007fcbe02ef81a3b0de268f18c315801807b2ab",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk"
     },
     {
       "id": "xuke",
@@ -42,12 +42,12 @@
       "id": "breath",
       "name": "呼吸 / Breath",
       "package": "studio.sola.breath",
-      "version": "1.6",
-      "versionCode": 7,
-      "tag": "breath-1.6",
-      "apk": "Breath-1.6.apk",
-      "sha256": "3992792bea75230456cd0a2c20d1c05cfada7a08a9d9c592526182de09624681",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/breath-1.6/Breath-1.6.apk"
+      "version": "2.0",
+      "versionCode": 8,
+      "tag": "breath-2.0",
+      "apk": "Breath-2.0.apk",
+      "sha256": "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk"
     }
   ]
 }
