@@ -44,7 +44,7 @@
 
 ## Shizuku
 
-留剪 2.0 的「自动记录」可选 Shizuku（拾光相框、实时续航、余量查询、屏幕呼吸都不需要；留剪其余功能也不需要）。内外屏联动 2.0 的核心「双屏展示」必须使用 Shizuku：没有 Shizuku 无法开启双屏、点亮外屏，应用基本无法使用；其余四款不需要 Shizuku。两者都不需要 Root；Shizuku 是第三方开源工具，通过无线调试（Android 11+）或 Root 启动，每个应用单独授权。授权的是 Shizuku 的 shell 级能力，范围比剪贴板权限更广，只应在你信任本应用时开启。可在系统 Shizuku App 的「已授权应用」里撤销授权，并在留剪/内外屏联动内停止记录或双屏展示；卸载应用即移除它在 Shizuku 中的用户服务。Shizuku 自身的数据处理由 Shizuku 项目负责，留剪不通过它收集或上传任何内容。详见[官网 Shizuku 说明](https://chimera-apps.pages.dev/shizuku)。
+留剪 2.0 的「自动记录」可选 Shizuku（拾光相框、实时续航、余量查询、屏幕呼吸都不需要；留剪其余功能也不需要）。内外屏联动 2.0 的核心「双屏展示」必须使用 Shizuku：没有 Shizuku 无法开启双屏、点亮外屏，应用基本无法使用；其余四款不需要 Shizuku。两者都不需要 Root；Shizuku 是第三方开源工具，通过无线调试（Android 11+）或 Root 启动，每个应用单独授权。授权的是 Shizuku 的 shell 级能力，范围比剪贴板权限更广，只应在你信任本应用时开启。可在系统 Shizuku App 的「已授权应用」里撤销授权，并在留剪/内外屏联动内停止记录或双屏展示；卸载应用即移除它在 Shizuku 中的用户服务。Shizuku 自身的数据处理由 Shizuku 项目负责，留剪不通过它收集或上传任何内容。详见[官网 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)。
 
 ## 后台与退出
 
