@@ -6,8 +6,10 @@
 /* Five 2.0 apps on the Chinese home page: keep equal columns without a new framework. */
 .quick-5{grid-template-columns:repeat(5,1fr)}
 .cards-5{grid-template-columns:repeat(3,1fr)}
-@media(max-width:920px){.cards-5{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:700px){.quick-5{grid-template-columns:repeat(3,1fr)}.cards-5{grid-template-columns:1fr}}
+.cards-6{grid-template-columns:repeat(3,1fr)}
+.quick-6{grid-template-columns:repeat(6,1fr)}
+@media(max-width:920px){.cards-5{grid-template-columns:repeat(2,1fr)}.cards-6{grid-template-columns:repeat(2,1fr)}.quick-6{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.quick-5{grid-template-columns:repeat(3,1fr)}.quick-6{grid-template-columns:repeat(3,1fr)}.cards-5{grid-template-columns:1fr}.cards-6{grid-template-columns:1fr}}
 /* Five nav links (added Shizuku) on narrow screens: logo and language first, links on their own row. */
 @media(max-width:700px){.top{flex-wrap:wrap;row-gap:7px;padding:8px 0}.lang{margin-left:auto}.navlinks{order:3;flex-basis:100%;margin-left:0;flex-wrap:wrap;justify-content:flex-start;gap:6px 14px}.navlinks a{white-space:nowrap}}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}

@@ -1,12 +1,12 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — five 2.0 apps: Shiguang, Xuke, Pulse, Breath and Liujian (the banner shows the first four)" width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — six 2.0 apps: Shiguang, Xuke, Pulse, Breath, Liujian and Neiwai Link (the banner shows the first four)" width="100%"></p>
 
 # Chimera Apps · Android tools for foldables
 
 **English** · [简体中文](README.md)　｜　[Website](https://513131lss.github.io/Chimera-Apps/en/) · [Safety & privacy](https://513131lss.github.io/Chimera-Apps/en/trust.html) · [Changelog](https://513131lss.github.io/Chimera-Apps/en/updates.html) · [Roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html) · [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html) · [Feedback](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
 
-I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量查询 (Pulse) to keep Codex quotas and DeepSeek balance in one place, and wanted clipboard history I could browse. All five tools now share one Material 3 design language.
+I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量查询 (Pulse) to keep Codex quotas and DeepSeek balance in one place, wanted clipboard history I could browse, and wanted the unfolded inner screen to drive the cover display. All six tools now share one Material 3 design language.
 
-**All five install independently, are free to try, and need no root; only Liujian’s auto-record uses Shizuku (optional, everything else works without it).** Shiguang, Xuke, Pulse, Breath and Liujian are all at **2.0**: a four-tab Material 3 interface with bottom navigation on narrow screens, a side rail and two panes on wide ones, plus light, dark, OLED black and Android 12+ dynamic color.
+**All six install independently, are free to try, and need no root; only Liujian’s auto-record and Neiwai Link’s dual display use Shizuku (optional, everything else works without it).** Shiguang, Xuke, Pulse, Breath and Liujian are all at **2.0**: a four-tab Material 3 interface with bottom navigation on narrow screens, a side rail and two panes on wide ones, plus light, dark, OLED black and Android 12+ dynamic color.
 
 ## Material 3 · 2.0 design
 
@@ -19,23 +19,25 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 | **Pulse 2.0** 余量查询 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
 | **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **Liujian 2.0** Clip · Local clipboard history² | History, Floating, Entries and Settings; plain-text capture with full-text search, favorites, automatic grouping and ordered merge, a draggable floating panel, and optional Shizuku for auto-record. | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
+| **Neiwai Link 2.0** 内外屏联动 · inner/outer dual screen³ | Overview, Board, Studio and Settings; unfold and light the cover window through Shizuku: canvas, live text board, clock, local photos, studio layouts; cover brightness, touch guard and background hold. Formerly Duet (双映). | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |
 
-[Shiguang details](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html)　·　[Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
+[Shiguang details](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html)　·　[Neiwai Link details](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html)　·　[Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
-Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.0)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.0)
+Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.0)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.0)　·　[Neiwai Link 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.0)
 
-| Shiguang 2.0 · Overview | Xuke 2.0 · Overview | Pulse 2.0 · Overview | Breath 2.0 · Overview | Liujian 2.0 · History |
-|:---:|:---:|:---:|:---:|:---:|
-| ![Shiguang 2.0 wide native layout, sample photo](docs/assets/shiguang20-wide.jpg) | ![Xuke 2.0 wide native layout, sample readings](docs/assets/xuke20-wide.jpg) | ![Pulse 2.0 wide native layout, sample readings](docs/assets/pulse20-wide.jpg) | ![Breath 2.0 wide native layout, sample glow](docs/assets/breath20-wide.jpg) | ![Liujian 2.0 wide native layout, sample data](docs/assets/liujian20-wide.jpg) |
+| Shiguang 2.0 · Overview | Xuke 2.0 · Overview | Pulse 2.0 · Overview | Breath 2.0 · Overview | Liujian 2.0 · History | Neiwai Link 2.0 · Overview |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![Shiguang 2.0 wide native layout, sample photo](docs/assets/shiguang20-wide.jpg) | ![Xuke 2.0 wide native layout, sample readings](docs/assets/xuke20-wide.jpg) | ![Pulse 2.0 wide native layout, sample readings](docs/assets/pulse20-wide.jpg) | ![Breath 2.0 wide native layout, sample glow](docs/assets/breath20-wide.jpg) | ![Liujian 2.0 wide native layout, sample data](docs/assets/liujian20-wide.jpg) | ![Neiwai Link 2.0 wide native layout, sample state](docs/assets/neiwai20-wide.jpg) |
 | **Shiguang 2.0 · Frames** | **Xuke 2.0 · Battery** | **Pulse 2.0 · Studio** | **Breath 2.0 · Effects** | **Liujian 2.0 · Floating** |
 | ![Shiguang 2.0 Frames](docs/assets/shiguang20-frames.jpg) | ![Xuke 2.0 Battery](docs/assets/xuke20-battery.jpg) | ![Pulse 2.0 Studio](docs/assets/pulse20-studio.jpg) | ![Breath 2.0 Effects](docs/assets/breath20-studio.jpg) | ![Liujian 2.0 floating window settings](docs/assets/liujian20-floating.jpg) |
 
-All five use native views rendered offscreen; the mountain photo, numbers, glows and Liujian’s sample links, commands and codes are simulated, not device screenshots or benchmarks. See each app’s page for more previews.
+All six use native views rendered offscreen; the mountain photo, numbers, glows, Liujian’s sample links, commands and codes, and Neiwai Link’s sample state and time are simulated, not device screenshots or benchmarks. See each app’s page for more previews.
 
-Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/SHA256SUMS.txt). Each app ships under its own release tag (five in total).
+Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/SHA256SUMS.txt)　·　[Neiwai Link 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/SHA256SUMS.txt). Each app ships under its own release tag (six in total).
 
 ¹ Minimum versions come from the APK manifests, not a list of tested devices. I develop mainly on the OPPO Find N6 running ColorOS 17. Reports from other foldables and regular Android phones are welcome.
 ² Liujian 2.0 is the fifth app: only auto-record uses Shizuku (optional, no root) and every other feature works without it. See the Shizuku notes below.
+³ Neiwai Link 2.0 is the sixth app, formerly Duet (双映): dual display (cover window and touch guard) needs Shizuku (no root); without it you can still preview and edit on the inner screen. Everything else works without Shizuku.
 
 ## Network use and permissions
 
@@ -45,24 +47,27 @@ Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/dow
 | Xuke 2.0 · `studio.sola.xuke` | No | None | Free |
 | Breath 2.0 · `studio.sola.breath` | No | None | Free |
 | Liujian 2.0 · `studio.sola.clip` | No | None | Free |
+| Neiwai Link 2.0 · `studio.sola.duet` | No | None | Free |
 | Pulse 2.0 · `studio.sola.pulse` | Yes (official endpoints only) | Optional (Codex / DeepSeek) | Free |
 
-Checked against each published APK’s AndroidManifest. Shiguang, Xuke, Breath and Liujian declare no network permission. Pulse connects only to official OpenAI / ChatGPT and DeepSeek endpoints for accounts you connect yourself; credentials are encrypted with Android Keystore on your device and never pass through a Chimera server. Android, photo pickers, browsers and GitHub can access the network separately. No ad SDKs or analytics.
+Checked against each published APK’s AndroidManifest. Shiguang, Xuke, Breath, Liujian and Neiwai Link declare no network permission. Pulse connects only to official OpenAI / ChatGPT and DeepSeek endpoints for accounts you connect yourself; credentials are encrypted with Android Keystore on your device and never pass through a Chimera server. Android, photo pickers, browsers and GitHub can access the network separately. No ad SDKs or analytics.
 
 - [Safety and privacy details](https://513131lss.github.io/Chimera-Apps/en/trust.html)
 - [Verify an APK in your browser](https://513131lss.github.io/Chimera-Apps/en/trust.html#verify). Web Crypto calculates the hash locally; the file is not uploaded.
 - [Full privacy notice](PRIVACY.en.md) · [中文](PRIVACY.md)
 - Liujian 2.0 declares five permissions in total (one Shizuku permission used only by auto-record, plus overlay, two foreground services and notifications), with no INTERNET and no accessibility. History lives in local SQLite, text is encrypted with Android Keystore AES-256-GCM, there is no backup, and uninstalling or clearing data deletes it. Its privacy limits are fully off at the user’s request — see the [Liujian page](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html).
-- [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): only Liujian’s auto-record needs Shizuku, and it is optional and revocable.
+- Neiwai Link 2.0 declares five permissions in total (Shizuku only for dual display; two foreground service types, notifications and WAKE_LOCK only for background hold), no INTERNET; frames, signatures and studio layouts stay on device. See the [Neiwai Link page](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html).
+- [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): only Liujian’s auto-record and Neiwai Link’s dual display need Shizuku; both are optional and revocable.
 - Breath 2.0 keeps the optional usage access added in 1.6 to detect visible apps locally. It does not save usage history or read page content. Grant permissions only when you use a feature. Stop services in the app or revoke overlay, notification access and other permissions in Android settings. Read what sensitive permissions do before allowing them.
 
 ## Shizuku notes
 
-Of the five apps, only auto-record in Liujian 2.0 needs Shizuku; Shiguang, Xuke, Pulse and Breath do not, and neither do Liujian’s manual Save current, history, floating panel, quick-settings tile, ongoing notification, paste keyboard or theme settings. **No root is required.** Shizuku is a third-party open-source tool: start it over wireless debugging (Android 11+) and grant it per app. The grant is a shell-level capability, broader than a clipboard permission, so allow it only if you trust the app.
+Of the six apps, only auto-record in Liujian 2.0 and dual display in Neiwai Link 2.0 need Shizuku; Shiguang, Xuke, Pulse and Breath do not, and neither do Liujian’s manual Save current, history, floating panel, quick-settings tile, ongoing notification, paste keyboard or theme settings. **No root is required.** Shizuku is a third-party open-source tool: start it over wireless debugging (Android 11+) and grant it per app. The grant is a shell-level capability, broader than a clipboard permission, so allow it only if you trust the app.
 
 | App | Feature that needs Shizuku | Everything else |
 | --- | --- | --- |
 | Liujian 2.0 · `studio.sola.clip` | Only auto-record (a Shizuku user service reads clipboard change events) | Save current, history, floating panel, tile, ongoing notification, paste keyboard and themes all work without it |
+| Neiwai Link 2.0 · `studio.sola.duet` | Only dual display (lights the cover window, session heartbeat, cover touch guard) | Inner preview, canvas, text-board editing, clock themes, studio and layouts, brightness / performance settings |
 | Shiguang 2.0 · `studio.sola.frame` | None | No Shizuku needed |
 | Xuke 2.0 · `studio.sola.xuke` | None | No Shizuku needed |
 | Pulse 2.0 · `studio.sola.pulse` | None | No Shizuku needed (needs the network for official endpoints and optional accounts) |
@@ -108,6 +113,7 @@ Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas
 | Breath 2.0 | Material 3 · with sensitive-app avoidance (breath-2.0) |
 | Pulse 2.0 | Material 3 · Released (Chinese UI, pulse-2.0) |
 | Liujian 2.0 | Material 3 · clipboard history with optional Shizuku for auto-record (liujian-2.0) |
+| Neiwai Link 2.0 | Material 3 · inner/outer dual screen, formerly Duet (neiwai-2.0) |
 | Duet | Internal test build · not public (dual-screen photos & cover clock) |
 | Lulu | Internal test build · not public (desktop pet & interactions) |
 | FoldLog | Internal test build · not public (fold open/close log) |
