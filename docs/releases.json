@@ -59,6 +59,17 @@
       "apk": "Liujian-2.0.apk",
       "sha256": "7e613f1cef9f5bfd176f0e040200a44d624c39e7461e3dbc70170599ede50f84",
       "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk"
+    },
+    {
+      "id": "neiwai",
+      "name": "内外屏联动 / Neiwai Link",
+      "package": "studio.sola.duet",
+      "version": "2.0",
+      "versionCode": 16,
+      "tag": "neiwai-2.0",
+      "apk": "Duet-2.0.apk",
+      "sha256": "ac5ac0b9bec983db457c5a46e5c50c439fa5c5b187f93342164803388e1c6319",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk"
     }
   ]
 }
