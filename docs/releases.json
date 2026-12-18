@@ -3,7 +3,7 @@
   "updated": "2026-12-18",
   "channel": "preview",
   "repository": "513131lss/Chimera-Apps",
-  "policy": "Each app has one maintained version line and the same signed APK for personal use and public distribution. Historical releases are retained but not maintained separately.",
+  "policy": "Current downloads and their SHA-256 for each app. Older releases are kept in Releases history.",
   "apps": [
     {
       "id": "shiguang",

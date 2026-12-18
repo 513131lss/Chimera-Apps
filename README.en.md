@@ -98,9 +98,9 @@ Two of the six apps use Shizuku: **auto-record in Liujian 2.0 is optional** (wit
 - Liujian 2.0 passed 146,897 JVM assertions, 30 theme contrast checks and 86 offscreen View layouts, but the APK has not been installed on a device: first launch, in-place upgrades, dynamic color, the floating panel, the keyboard and the tile still need device testing. Previews are offscreen renders with simulated sample data.
 - Pulse is not an official OpenAI or DeepSeek app. Quotas and balance come from official endpoints, are not official billing statements, and do not represent chat message counts. Its UI is Chinese-only for now.
 
-## One maintained version per app
+## Downloads and updates
 
-Personal use and public releases share the same signed APK and version line. The website and GitHub point to the same packages. Older releases remain available as history, not separately maintained editions.
+Download APKs from the website or GitHub Releases — both serve the same packages. Install a new version over the old one; if Android reports a signature conflict, report it first instead of uninstalling or clearing data. Older versions stay in Releases history.
 
 [Current release registry (JSON)](docs/releases.json)
 
