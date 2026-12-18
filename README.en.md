@@ -14,7 +14,7 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 
 | 2.0 app | What to try | Download | Minimum OS¹ |
 | --- | --- | --- | --- |
-| **Shiguang 2.0** 拾光 · Photo widgets | Overview, Frames, Studio and Settings tabs; multiple frames, per-photo crop, slideshows, tap zones and Duet manual sync, with photos kept on device. | [Shiguang-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
+| **Shiguang 2.0** 拾光相框 · Photo widgets | Overview, Frames, Studio and Settings tabs; multiple frames, per-photo crop, slideshows, tap zones and Duet manual sync, with photos kept on device. | [Shiguang-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
 | **Xuke 2.0** 实时续航 · Battery monitor | Lime marks time remaining; plug in and it turns teal to estimate time to your charge target. Narrow windows lead with the estimate; unfold to see the current curve on the same page. | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
 | **Pulse 2.0** 余量查询 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
 | **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
@@ -108,8 +108,13 @@ Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas
 | Breath 2.0 | Material 3 · with sensitive-app avoidance (breath-2.0) |
 | Pulse 2.0 | Material 3 · Released (Chinese UI, pulse-2.0) |
 | Liujian 2.0 | Material 3 · clipboard history with optional Shizuku for auto-record (liujian-2.0) |
-| Duet, Lulu, FoldLog, Prism | Planned, unreleased |
-| Lingjing, Suijing, Fuyu, Maibo, Beimian, Lulu Universe, Local AI | Exploring, may change |
+| Duet | Internal test build · not public (dual-screen photos & cover clock) |
+| Lulu | Internal test build · not public (desktop pet & interactions) |
+| FoldLog | Internal test build · not public (fold open/close log) |
+| Prism | Internal test build · not public (foldable visuals) |
+| Flow | Internal test build · not public (lighter Douyin viewer) |
+| Lingjing, Suijing, Fuyu, Maibo, Beimian, Lulu Universe | Exploring, may change |
+| Local AI | Local experiment, not a standalone app |
 
 [Full roadmap](https://513131lss.github.io/Sola-Apps/en/roadmap.html) · [Discussions](https://github.com/513131lss/Sola-Apps/discussions)
 

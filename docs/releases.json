@@ -7,7 +7,7 @@
   "apps": [
     {
       "id": "shiguang",
-      "name": "拾光 / Shiguang",
+      "name": "拾光相框 / Shiguang",
       "package": "studio.sola.frame",
       "version": "2.0",
       "versionCode": 13,
