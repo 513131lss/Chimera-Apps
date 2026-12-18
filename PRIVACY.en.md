@@ -1,8 +1,8 @@
-# Permissions & privacy · Preview 02
+# Permissions & privacy · Public previews
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 1.11, Xuke 1.5, Breath 1.5 and Pulse (余量) 2.0. Shiguang, Xuke and Breath declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 1.11, Xuke 2.0, Breath 1.5 and Pulse (余量) 2.0. Shiguang, Xuke and Breath declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光
 
