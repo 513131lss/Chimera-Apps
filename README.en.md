@@ -1,4 +1,6 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — six 2.0 apps: Shiguang, Xuke, Pulse, Breath, Liujian and Neiwai Link (the banner shows the first four)" width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — six 2.0 apps: Shiguang, Xuke, Pulse, Breath, Liujian and Neiwai Link (the banner shows the first four)" width="100%"></p>| **Neiwai Link 2.0** 内外屏联动 · inner/outer dual screen³ | Overview, Board, Studio and Settings; unfold and light the cover window through Shizuku: canvas, live text board, clock, local photos, studio layouts; cover brightness, touch guard and background hold. Formerly Duet (双映). | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |³ Neiwai Link 2.0 is the sixth app, formerly Duet (双映): dual display (cover window and touch guard) needs Shizuku (no root); without it you can still preview and edit on the inner screen. Everything else works without Shizuku.
+
+
 
 # Chimera Apps · Android tools for foldables
 
@@ -19,7 +21,6 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 | **Pulse 2.0** 余量查询 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
 | **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **Liujian 2.0** Clip · Local clipboard history² | History, Floating, Entries and Settings; plain-text capture with full-text search, favorites, automatic grouping and ordered merge, a draggable floating panel, and optional Shizuku for auto-record. | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
-| **Neiwai Link 2.0** 内外屏联动 · inner/outer dual screen³ | Overview, Board, Studio and Settings; unfold and light the cover window through Shizuku: canvas, live text board, clock, local photos, studio layouts; cover brightness, touch guard and background hold. Formerly Duet (双映). | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |
 
 [Shiguang details](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html)　·　[Neiwai Link details](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html)　·　[Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
@@ -37,7 +38,6 @@ Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/dow
 
 ¹ Minimum versions come from the APK manifests, not a list of tested devices. I develop mainly on the OPPO Find N6 running ColorOS 17. Reports from other foldables and regular Android phones are welcome.
 ² Liujian 2.0 is the fifth app: only auto-record uses Shizuku (optional, no root) and every other feature works without it. See the Shizuku notes below.
-³ Neiwai Link 2.0 is the sixth app, formerly Duet (双映): dual display (cover window and touch guard) needs Shizuku (no root); without it you can still preview and edit on the inner screen. Everything else works without Shizuku.
 
 ## Network use and permissions
 
@@ -104,7 +104,7 @@ Personal use and public releases share the same signed APK and version line. The
 
 ## Still making things
 
-Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas in the series are in development or exploration at different stages, with no promised release dates.
+Current releases focus on the six 2.0 apps; next is an interaction rewrite under the Unified Interaction Spec v1 (avoid long-press). Lulu, FoldLog, Prism and Flow have internal test builds but are not public; other ideas are being explored. Internal builds are not distributed here.
 
 | Direction | Status |
 | --- | --- |
@@ -113,6 +113,7 @@ Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas
 | Breath 2.0 | Material 3 · with sensitive-app avoidance (breath-2.0) |
 | Pulse 2.0 | Material 3 · Released (Chinese UI, pulse-2.0) |
 | Liujian 2.0 | Material 3 · clipboard history with optional Shizuku for auto-record (liujian-2.0) |
+| Unified interaction rewrite (six public + internal apps) | Spec v1 finalized: less long-press, visible “⋯” menus and selection mode; shared layer and migration planned |
 | Neiwai Link 2.0 | Material 3 · inner/outer dual screen, formerly Duet (neiwai-2.0) |
 | Duet | Internal test build · not public (dual-screen photos & cover clock) |
 | Lulu | Internal test build · not public (desktop pet & interactions) |

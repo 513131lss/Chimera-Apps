@@ -1,4 +1,6 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — 六款 2.0：拾光相框、实时续航、余量查询、屏幕呼吸、留剪、内外屏联动（横幅图为前四款界面）" width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — 六款 2.0：拾光相框、实时续航、余量查询、屏幕呼吸、留剪、内外屏联动（横幅图为前四款界面）" width="100%"></p>| **内外屏联动 2.0** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个 Tab；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、防误触隔离与后台保持。原名双映。 | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |³ 内外屏联动 2.0 为第六款，原名双映：双屏展示（外屏窗口与防误触隔离）需要 Shizuku（免 Root），不授权也能在内屏预览、编辑工坊与亮度设置；其余功能不需要。
+
+
 
 # Chimera Apps · 给折叠屏做的 Android 小工具
 
@@ -19,7 +21,6 @@
 | **余量查询 2.0** Pulse · 双账户额度与余额 | 双账户同级卡片、分账户历史、五区展示和动态取色；可只连接其中一个账户。 | [Pulse-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
 | **屏幕呼吸 2.0** Breath · 屏幕边缘灯 | 八种光效与内外屏独立计划；保留 1.6 敏感应用避让与一键暂停，四 Tab 新界面。 | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **留剪 2.0** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四区；记录纯文字并全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
-| **内外屏联动 2.0** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个 Tab；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、防误触隔离与后台保持。原名双映。 | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |
 
 [📖 拾光相框详情](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Chimera-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Chimera-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)　·　[📖 内外屏联动详情](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
 
@@ -37,7 +38,6 @@
 
 ¹ 最低系统取自安装包声明，不代表每台设备都测试过。主要开发环境是 OPPO Find N6 / ColorOS 17，其他折叠屏和直板机的反馈都欢迎。
 ² 留剪 2.0 为第五款：只有「自动记录」需要 Shizuku（可选，免 Root），其余功能不需要；详见下方 Shizuku 说明。
-³ 内外屏联动 2.0 为第六款，原名双映：双屏展示（外屏窗口与防误触隔离）需要 Shizuku（免 Root），不授权也能在内屏预览、编辑工坊与亮度设置；其余功能不需要。
 
 ## 联网与权限，写清楚给你看
 
@@ -104,7 +104,7 @@
 
 ## 还在继续做
 
-当前公开维护的重点是六款 2.0。其他同系列应用中，噜噜、折记、折光与轻映已经做出内测版，但尚未公开发布；其余方向仍在探索。内测版不在此仓库分发，也不承诺公开日期。
+当前公开维护的重点是六款 2.0；下一步按《统一交互规范 v1》改写交互（少用长按）。其他同系列应用中，噜噜、折记、折光与轻映已经做出内测版但尚未公开；其余方向仍在探索。内测版不在此仓库分发。
 
 | 方向 | 状态 |
 | --- | --- |
@@ -113,6 +113,7 @@
 | 屏幕呼吸 2.0 | Material 3 · 含敏感应用避让（breath-2.0） |
 | 余量查询 2.0 | Material 3 · 已发布（中文界面，pulse-2.0） |
 | 留剪 2.0 | Material 3 · 剪贴板历史，自动记录可选 Shizuku（liujian-2.0） |
+| 统一交互改写（六款公开 + 内测） | 规范 v1 已定稿：少用长按、可见「⋯」菜单与选择模式；共享交互层与逐个改写计划中 |
 | 内外屏联动 Neiwai Link | Material 3 · 折叠屏内外双屏，原名双映，已发布（neiwai-2.0） |
 | 噜噜 Lulu | 内测版已制作 · 尚未公开（桌面宠物与互动） |
 | 折记 FoldLog | 内测版已制作 · 尚未公开（折叠开合记录） |
