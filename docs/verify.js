@@ -1,5 +1,5 @@
 (() => {
-  const hashes = {"73f4bbe8ac29ce8b44dbcabe1d43859e20f05e8c86cf02faad6bba3462373d2c":"Breath-1.5.apk","600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678":"Shiguang-1.11.apk","5fa9ed2cef9e67459c0eede8d2c277c4c8363045760482ac3027ac76aa44819f":"Xuke-1.5.apk"};
+  const hashes = {"3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6":"Pulse-2.0.apk","73f4bbe8ac29ce8b44dbcabe1d43859e20f05e8c86cf02faad6bba3462373d2c":"Breath-1.5.apk","600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678":"Shiguang-1.11.apk","5fa9ed2cef9e67459c0eede8d2c277c4c8363045760482ac3027ac76aa44819f":"Xuke-1.5.apk"};
   const input = document.querySelector('.verifier input');
   const result = document.querySelector('.verify-result');
   if (!input || !result) return;
