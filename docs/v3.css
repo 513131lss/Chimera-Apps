@@ -16,3 +16,12 @@
 
 .roadline li>span:first-child{flex:1;min-width:0}
 .roadline .pill{flex:none;text-align:right}
+
+/* Shizuku module: app list beside copy, consistent with the launch blocks. */
+#shizuku-list h3{font-size:17px}
+#shizuku-list li{align-items:center;gap:14px;padding:11px 0}
+#shizuku-list li:first-child{border-top:0;padding-top:4px}
+#shizuku-list li small{display:block;color:var(--muted);font-size:12px;font-weight:400;line-height:1.45;margin-top:2px}
+#shizuku-list .pill{flex:none;white-space:nowrap;background:var(--soft);border-radius:999px;padding:4px 10px}
+#shizuku-list .warn{margin:12px 0 0}
+#shizuku .actions{flex-wrap:wrap;gap:10px}
