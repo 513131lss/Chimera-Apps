@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 1.11, Xuke 2.0, Breath 1.5 and Pulse (余量) 2.0. Shiguang, Xuke and Breath declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 1.11, Xuke 2.0, Breath 1.6 and Pulse (余量) 2.0. Shiguang, Xuke and Breath declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光
 
@@ -15,6 +15,10 @@ Xuke estimates remaining time on your device using Android’s battery level, cu
 ## Breath · 呼吸
 
 The overlay permission lets Breath draw along the screen edges. **Notification access is different from permission to send notifications.** Access can expose sensitive content from other apps and is used for notification effects or related media events. Leave it off if you don’t need those features. You can revoke it under Notification access in Android settings. Permission to send notifications is used to show Breath’s own service status.
+
+Building on 1.5, Breath 1.6 adds optional Usage access (`PACKAGE_USAGE_STATS`), an Android special app access permission used only for automatic avoidance of sensitive apps (enabled by default). You must grant it yourself in Android settings. Breath reads only recent Activity visibility states reported by Android, evaluating them locally in memory to determine whether protected apps are visible and completely remove the overlay when needed. It does not save app usage history, read page contents, take screenshots or access the network. This feature stores only your avoidance list and pause settings. Detection stops when the device is locked, access is not granted, lighting is manually paused or automatic mode is turned off. In automatic mode, global lighting is paused if access is missing, visibility is unknown or detection fails; the in-app preview remains available.
+
+If you prefer not to grant access, turn off automatic mode under sensitive-app avoidance in Breath and use manual pause instead. To revoke access, go to Android Settings → Apps → Special app access → Usage access, select Breath and turn access off (names may vary by device; you can also search for “Usage access”). Global lighting pauses after revocation if automatic mode remains enabled. Detection can be delayed or incomplete and cannot guarantee avoidance of every sensitive screen. Manually pause lighting before sensitive account, sign-in or payment operations.
 
 ## Pulse · 余量
 

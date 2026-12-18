@@ -6,7 +6,7 @@
 
 I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. So I built three small apps for my OPPO Find N6 with help from AI. Later I added 余量 (Pulse) to keep Codex quotas and DeepSeek balance in one place; its page is Chinese-only for now.
 
-**All four install independently, are free to try, and need no root or Shizuku.** Downloads are grouped by interface: **Xuke 2.0 and Pulse 2.0** use the new Material 3 design; **Shiguang 1.11 and Breath 1.5** keep the classic interface while their redesign is in progress.
+**All four install independently, are free to try, and need no root or Shizuku.** Downloads are grouped by interface: **Xuke 2.0 and Pulse 2.0** use the new Material 3 design; **Shiguang 1.11 and Breath 1.6** keep the classic interface while their redesign is in progress.
 
 ## Material 3 · 2.0 redesign
 
@@ -29,20 +29,22 @@ Checksums: [Xuke 2.0 (preview-03)](https://github.com/513131lss/Sola-Apps/releas
 
 ## Classic versions · Shiguang & Breath
 
-Shiguang and Breath are being adapted to the same Material 3 design. Until that is ready, their current stable versions remain available with the same features and data.
+Shiguang and Breath are being adapted to the same Material 3 design. Until that is ready, their current preview releases remain available. Breath 1.6 adds sensitive-app avoidance without changing the existing lighting controls.
 
 | App | What to try | Download | Minimum OS¹ |
 | --- | --- | --- | --- |
 | **Shiguang 1.11** 拾光 · Photo widgets | Set a different album, crop, tap actions and slideshow interval for each home screen widget. | [Shiguang-1.11.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk) | Android 9 |
-| **Breath 1.5** 呼吸 · Edge lighting | Choose from eight effects and customize colors, corner radius, details and triggers for each display. | [Breath-1.5.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Breath-1.5.apk) | Android 12 |
+| **Breath 1.6** 呼吸 · Edge lighting | Eight effects, per-screen tuning, and optional automatic avoidance of Google and other sensitive apps. | [Breath-1.6.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-1.6/Breath-1.6.apk) | Android 12 |
 
-[Shiguang details](https://513131lss.github.io/Sola-Apps/en/apps/shiguang.html)　·　[Breath details](https://513131lss.github.io/Sola-Apps/en/apps/breath.html)　·　[Preview 02 checksums](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)
+[Shiguang details](https://513131lss.github.io/Sola-Apps/en/apps/shiguang.html)　·　[Breath details](https://513131lss.github.io/Sola-Apps/en/apps/breath.html)　·　[Shiguang checksums](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)　·　[Breath 1.6 checksums](https://github.com/513131lss/Sola-Apps/releases/download/breath-1.6/SHA256SUMS.txt)　·　[Release notes](https://github.com/513131lss/Sola-Apps/releases/tag/breath-1.6)
 
-| Shiguang 1.11 | Breath 1.5 |
+> Breath 1.6 removes its overlay when a protected app is detected. Automatic detection uses optional usage access, can be delayed, and is not yet verified on all sensitive screens. Pause manually before sensitive actions if needed.
+
+| Shiguang 1.11 | Breath 1.6 |
 |:---:|:---:|
 | ![Photo frame editor](images/shiguang.jpg) | ![Edge lighting controls](images/breath.jpg) |
 
-Shiguang and Breath illustrations follow the current source layouts. Times, colors and readings are examples, not device screenshots or benchmarks.
+Shiguang and Breath illustrations show the classic interfaces (the Breath illustration predates the new 1.6 avoidance settings). Times, colors and readings are examples, not device screenshots or benchmarks.
 
 ¹ Minimum versions come from the APK manifests, not a list of tested devices. I develop mainly on the OPPO Find N6 running ColorOS 17. Reports from other foldables and regular Android phones are welcome.
 
@@ -52,7 +54,7 @@ Shiguang and Breath illustrations follow the current source layouts. Times, colo
 | --- | --- | --- | --- |
 | Shiguang 1.11 · `studio.sola.frame` | No | None | Free |
 | Xuke 2.0 · `studio.sola.xuke` | No | None | Free |
-| Breath 1.5 · `studio.sola.breath` | No | None | Free |
+| Breath 1.6 · `studio.sola.breath` | No | None | Free |
 | Pulse 2.0 · `studio.sola.pulse` | Yes (official endpoints only) | Optional (Codex / DeepSeek) | Free |
 
 Checked against each published APK’s AndroidManifest. Shiguang, Xuke and Breath declare no network permission. Pulse connects only to official OpenAI / ChatGPT and DeepSeek endpoints for accounts you connect yourself; credentials are encrypted with Android Keystore on your device and never pass through a Sola server. Android, photo pickers, browsers and GitHub can access the network separately. No ad SDKs or analytics.
@@ -60,13 +62,13 @@ Checked against each published APK’s AndroidManifest. Shiguang, Xuke and Breat
 - [Safety and privacy details](https://513131lss.github.io/Sola-Apps/en/trust.html)
 - [Verify an APK in your browser](https://513131lss.github.io/Sola-Apps/en/trust.html#verify). Web Crypto calculates the hash locally; the file is not uploaded.
 - [Full privacy notice](PRIVACY.en.md) · [中文](PRIVACY.md)
-- Grant permissions only when you use a feature. Stop services in the app or revoke overlay, notification access and other permissions in Android settings. Read what sensitive permissions do before allowing them.
+- Breath 1.6 optionally uses Android usage access to detect visible apps locally. It does not save usage history or read page content. Grant permissions only when you use a feature. Stop services in the app or revoke overlay, notification access and other permissions in Android settings. Read what sensitive permissions do before allowing them.
 
 ## First run
 
 1. Download from the links above or the [website](https://513131lss.github.io/Sola-Apps/en/). Install only the apps you want. Expand **Assets** on a Release; GitHub’s **Source code** archives are not installers.
 2. Compare the file’s SHA-256 with the checksum from the corresponding release. Only install files you trust. If needed, allow installation from your browser temporarily, then turn it off. Don’t bypass safety warnings.
-3. **Shiguang:** tap **Add photos**, then add a Shiguang widget from your launcher. **Xuke:** give it a few samples to calculate an estimate. **Breath:** try the in-app preview first, then grant only the permissions you need to start the service.
+3. **Shiguang:** tap **Add photos**, then add a Shiguang widget from your launcher. **Xuke:** give it a few samples to calculate an estimate. **Breath:** try the in-app preview first, then start the service. Open **Sensitive apps → Enable usage access** for automatic avoidance. Until granted, global effects are paused by default; you can disable auto avoidance and pause manually instead. **Pulse:** connect Codex or DeepSeek and enable only the display surfaces you need.
 4. Install updates over the existing app. If Android reports a signature mismatch, report it before uninstalling or clearing data.
 
 ## Compatibility and limits
@@ -77,6 +79,12 @@ Checked against each published APK’s AndroidManifest. Shiguang, Xuke and Breat
 - English layouts passed offline regression checks. Real-device typography, background behavior and battery use still need testing.
 - Pulse is not an official OpenAI or DeepSeek app. Quotas and balance come from official endpoints, are not official billing statements, and do not represent chat message counts. Its UI is Chinese-only for now.
 
+## One maintained version per app
+
+Personal use and public releases share the same signed APK and version line. The website and GitHub point to the same packages. Older releases remain available as history, not separately maintained editions.
+
+[Current release registry (JSON)](docs/releases.json)
+
 ## Still making things
 
 Current releases focus on Shiguang, Xuke, Breath and Pulse. Other ideas in the series are in development or exploration at different stages, with no promised release dates.
@@ -84,7 +92,8 @@ Current releases focus on Shiguang, Xuke, Breath and Pulse. Other ideas in the s
 | Direction | Status |
 | --- | --- |
 | Xuke 2.0 | Material 3 · Preview 03 |
-| Shiguang 1.11 and Breath 1.5 | Preview 02 available · Redesign in progress |
+| Shiguang 1.11 | Preview 02 · Redesign in progress |
+| Breath 1.6 | Sensitive-app avoidance · Redesign in progress |
 | Pulse 余量 | Material 3 · 2.0 available (Chinese UI) |
 | Duet, Lulu, FoldLog, Prism, Liujian | Planned, unreleased |
 | Lingjing, Suijing, Fuyu, Maibo, Beimian, Lulu Universe, Local AI | Exploring, may change |

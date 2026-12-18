@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18",
+  "channel": "preview",
+  "repository": "513131lss/Sola-Apps",
+  "policy": "Each app has one maintained version line and the same signed APK for personal use and public distribution. Historical releases are retained but not maintained separately.",
+  "apps": [
+    {
+      "id": "shiguang",
+      "name": "拾光 / Shiguang",
+      "package": "studio.sola.frame",
+      "version": "1.11",
+      "versionCode": 12,
+      "tag": "preview-02",
+      "apk": "Shiguang-1.11.apk",
+      "sha256": "600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk"
+    },
+    {
+      "id": "xuke",
+      "name": "续刻 / Xuke",
+      "package": "studio.sola.xuke",
+      "version": "2.0",
+      "versionCode": 7,
+      "tag": "preview-03",
+      "apk": "Xuke-2.0.apk",
+      "sha256": "080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk"
+    },
+    {
+      "id": "pulse",
+      "name": "余量 / Pulse",
+      "package": "studio.sola.pulse",
+      "version": "2.0",
+      "versionCode": 18,
+      "tag": "pulse-2.0",
+      "apk": "Pulse-2.0.apk",
+      "sha256": "3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk"
+    },
+    {
+      "id": "breath",
+      "name": "呼吸 / Breath",
+      "package": "studio.sola.breath",
+      "version": "1.6",
+      "versionCode": 7,
+      "tag": "breath-1.6",
+      "apk": "Breath-1.6.apk",
+      "sha256": "3992792bea75230456cd0a2c20d1c05cfada7a08a9d9c592526182de09624681",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/breath-1.6/Breath-1.6.apk"
+    }
+  ]
+}

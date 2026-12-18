@@ -6,7 +6,7 @@
 
 换了 OPPO Find N6 之后，我想让桌面上的相框各放各的照片，想知道照现在的用法还能撑多久，也想让内外屏亮起不同颜色的呼吸灯。后来还想把 Codex 和 DeepSeek 的额度与余额放在一起看。于是我借助 AI 做了这四个小工具。
 
-**四款都能单独安装，免费试用，无需 Root 或 Shizuku。** 下载区按界面分成两组：**续刻 2.0、余量 2.0** 已采用 Material 3 新界面；**拾光 1.11、呼吸 1.5** 保留经典界面，正在适配新设计。
+**四款都能单独安装，免费试用，无需 Root 或 Shizuku。** 下载区按界面分成两组：**续刻 2.0、余量 2.0** 已采用 Material 3 新界面；**拾光 1.11、呼吸 1.6** 保留经典界面，正在适配新设计。
 
 ## Material 3 · 2.0 新界面
 
@@ -29,20 +29,22 @@
 
 ## 经典版本 · 拾光与呼吸
 
-拾光相框和呼吸仍在适配同一套 Material 3 设计，适配完成前继续提供现有稳定版本，功能与数据保持不变。
+拾光相框和呼吸仍在适配同一套 Material 3 设计，适配完成前继续提供当前预发布版本。呼吸 1.6 新增敏感应用避让，原有光效设置保持不变。
 
 | 应用 | 可以试什么 | 安装包 | 最低系统¹ |
 | --- | --- | --- | --- |
 | **拾光 1.11** Shiguang · 桌面相框 | 在桌面放两个相框，分别选照片、拖动取景、设置轮播间隔和点按动作。 | [Shiguang-1.11.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk) | Android 9 |
-| **呼吸 1.5** Breath · 屏幕边缘灯 | 八种光效，分别调整内外屏的颜色、圆角、细节和触发事件。 | [Breath-1.5.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Breath-1.5.apk) | Android 12 |
+| **呼吸 1.6** Breath · 屏幕边缘灯 | 八种光效，内外屏独立调节；新增可选 Google 及其他敏感应用自动避让。 | [Breath-1.6.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-1.6/Breath-1.6.apk) | Android 12 |
 
-[📖 拾光详情](https://513131lss.github.io/Sola-Apps/apps/shiguang.html)　·　[📖 呼吸详情](https://513131lss.github.io/Sola-Apps/apps/breath.html)　·　[Preview 02 校验文件](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)
+[📖 拾光详情](https://513131lss.github.io/Sola-Apps/apps/shiguang.html)　·　[📖 呼吸详情](https://513131lss.github.io/Sola-Apps/apps/breath.html)　·　[拾光校验文件](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)　·　[呼吸 1.6 校验文件](https://github.com/513131lss/Sola-Apps/releases/download/breath-1.6/SHA256SUMS.txt)　·　[发布说明](https://github.com/513131lss/Sola-Apps/releases/tag/breath-1.6)
 
-| 拾光 1.11 | 呼吸 1.5 |
+> 呼吸 1.6 在检测到敏感应用时撤下悬浮窗口。自动避让需使用情况访问授权，切换检测可能有延迟，敏感页面尚待真机回归；必要时请先手动暂停。
+
+| 拾光 1.11 | 呼吸 1.6 |
 |:---:|:---:|
 | ![拾光预览](images/shiguang.jpg) | ![呼吸预览](images/breath.jpg) |
 
-拾光和呼吸的预览图按当前版本源码布局模拟，时间、颜色和读数为示例，不是实机截图或性能测试结果。
+拾光和呼吸的预览图为经典界面模拟（呼吸为避让设置加入前的示意图），时间、颜色和读数为示例，不是实机截图或性能测试结果。
 
 ¹ 最低系统取自安装包声明，不代表每台设备都测试过。主要开发环境是 OPPO Find N6 / ColorOS 17，其他折叠屏和直板机的反馈都欢迎。
 
@@ -52,7 +54,7 @@
 | --- | --- | --- | --- |
 | 拾光 1.11 · `studio.sola.frame` | 无 | 无 | 免费 |
 | 续刻 2.0 · `studio.sola.xuke` | 无 | 无 | 免费 |
-| 呼吸 1.5 · `studio.sola.breath` | 无 | 无 | 免费 |
+| 呼吸 1.6 · `studio.sola.breath` | 无 | 无 | 免费 |
 | 余量 2.0 · `studio.sola.pulse` | 是（仅查询官方接口） | 可选（Codex / DeepSeek） | 免费 |
 
 以上按公开 APK 的 AndroidManifest 核对。拾光、续刻、呼吸不声明网络权限；余量只连接你主动连接的 OpenAI / ChatGPT 与 DeepSeek 官方接口，凭据由本机 Keystore 加密保存，不经过自建服务器，不含广告 SDK 或使用统计。系统、照片选择器、浏览器和 GitHub 自身联网不属于这些 App 的权限。
@@ -60,13 +62,13 @@
 - [安全与隐私详情](https://513131lss.github.io/Sola-Apps/trust.html)
 - [用浏览器本地校验 APK](https://513131lss.github.io/Sola-Apps/trust.html#verify)：哈希在浏览器中用 Web Crypto 计算，文件不会上传。
 - [完整隐私说明（中文）](PRIVACY.md) · [English](PRIVACY.en.md)
-- 权限按需授予，可在应用内停止服务，或在系统设置撤销悬浮窗、通知使用权等授权。使用敏感权限前请先读说明，不要为了试用而盲目全部允许。
+- 呼吸 1.6 新增可选使用情况访问，仅在本机判断应用可见状态，不保存使用历史或读取页面内容。权限按需授予，可在应用内停止服务，或在系统设置撤销悬浮窗、通知使用权等授权。使用敏感权限前请先读说明，不要为了试用而盲目全部允许。
 
 ## 第一次用
 
 1. 从上方链接或[官网](https://513131lss.github.io/Sola-Apps/)下载 APK。只装需要的应用，展开 Release 的 **Assets**；GitHub 自动生成的 Source code 压缩包不是安装包。
 2. 核对文件名称与 SHA-256。确认来源可信后再安装。若系统要求，只给本次下载所用应用开启安装权限，装完可关闭。不要跳过安全警告。
-3. **拾光**：点 **Add photos / 添加照片**，再长按桌面空白处添加拾光组件。**续刻**：打开后等几次采样，负载突变时给估算一点时间。**呼吸**：先用应用内预览，满意后再按需授权并启动服务。**余量**：连接 Codex 或 DeepSeek 账户，先只开需要的通知、悬浮窗或桌面组件。
+3. **拾光**：点 **Add photos / 添加照片**，再长按桌面空白处添加拾光组件。**续刻**：打开后等几次采样，负载突变时给估算一点时间。**呼吸**：先用应用内预览，满意后再按需授权并启动服务。自动避让需在 **敏感应用避让 → 开启使用情况访问** 手动授权；默认未授权时暂停全局灯效，也可关闭自动模式改用手动暂停。**余量**：连接 Codex 或 DeepSeek 账户，先只开需要的通知、悬浮窗或桌面组件。
 4. 更新时选择相同签名的新版本覆盖安装。遇到签名冲突请先反馈，不要直接卸载或清数据。
 
 ## 已知限制
@@ -77,6 +79,12 @@
 - 英文界面已做离线回归，不同机型的英文排版、后台行为和实际耗电仍待实测。余量目前仅中文界面。
 - 余量不是 OpenAI 或 DeepSeek 官方应用，额度与余额来自官方接口，不是官方账单，也不代表聊天消息数。系统可能影响实时通知、灵动胶囊、后台刷新与悬浮显示。
 
+## 每款应用只维护一个版本
+
+个人使用与公开发布采用同一份签名 APK 和同一条版本线，官网与 GitHub 下载保持一致。旧发布保留作历史，不再分别维护个人版与公开版。
+
+[当前版本登记表（JSON）](docs/releases.json)
+
 ## 还在继续做
 
 当前公开维护的重点是拾光、续刻、呼吸和余量。其他同系列想法还在开发或探索，完成度不同，暂无发布日期。技术细节和未完成功能不在这里承诺。
@@ -84,7 +92,8 @@
 | 方向 | 状态 |
 | --- | --- |
 | 续刻 2.0 | Material 3 · Preview 03 |
-| 拾光 1.11、呼吸 1.5 | 当前版本 Preview 02 · 新设计适配中 |
+| 拾光 1.11 | Preview 02 · 新设计适配中 |
+| 呼吸 1.6 | 敏感应用避让 · 新设计适配中 |
 | 余量 | Material 3 · 已发布 2.0（中文界面） |
 | 双映、噜噜、折记、折光、留剪 | 计划中，尚未公开 |
 | 灵境、随境、浮屿、脉搏、背面、噜噜宇宙、本地 AI | 探索中，可能有变化 |
