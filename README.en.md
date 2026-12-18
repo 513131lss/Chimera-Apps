@@ -39,7 +39,7 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 |:---:|:---:|:---:|:---:|
 | ![Photo frame editor](images/shiguang.jpg) | ![Battery estimate and discharge curve](images/xuke.jpg) | ![Edge lighting controls](images/breath.jpg) | ![Pulse preview](images/pulse.jpg) |
 
-Xuke 2.0 uses native views rendered offscreen. The other images illustrate their respective layouts. All values are examples, not benchmarks.
+Xuke 2.0 and Pulse 2.0 use native views rendered offscreen. The other images illustrate their respective layouts. All values are examples, not benchmarks.
 
 ## Network use and permissions
 
