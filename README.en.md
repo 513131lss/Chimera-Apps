@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Sola Design · Material 3 — five 2.0 apps: Shiguang, Xuke, Pulse, Breath and Liujian (the banner shows the first four)" width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — five 2.0 apps: Shiguang, Xuke, Pulse, Breath and Liujian (the banner shows the first four)" width="100%"></p>
 
-# Sola Apps · Android tools for foldables
+# Chimera Apps · Android tools for foldables
 
-**English** · [简体中文](README.md)　｜　[Website](https://513131lss.github.io/Sola-Apps/en/) · [Safety & privacy](https://513131lss.github.io/Sola-Apps/en/trust.html) · [Changelog](https://513131lss.github.io/Sola-Apps/en/updates.html) · [Roadmap](https://513131lss.github.io/Sola-Apps/en/roadmap.html) · [Shizuku notes](https://513131lss.github.io/Sola-Apps/en/shizuku.html) · [Feedback](https://github.com/513131lss/Sola-Apps/issues/new/choose)
+**English** · [简体中文](README.md)　｜　[Website](https://513131lss.github.io/Chimera-Apps/en/) · [Safety & privacy](https://513131lss.github.io/Chimera-Apps/en/trust.html) · [Changelog](https://513131lss.github.io/Chimera-Apps/en/updates.html) · [Roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html) · [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html) · [Feedback](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
 
 I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量查询 (Pulse) to keep Codex quotas and DeepSeek balance in one place, and wanted clipboard history I could browse. All five tools now share one Material 3 design language.
 
@@ -14,15 +14,15 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 
 | 2.0 app | What to try | Download | Minimum OS¹ |
 | --- | --- | --- | --- |
-| **Shiguang 2.0** 拾光相框 · Photo widgets | Overview, Frames, Studio and Settings tabs; multiple frames, per-photo crop, slideshows, tap zones and Duet manual sync, with photos kept on device. | [Shiguang-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
-| **Xuke 2.0** 实时续航 · Battery monitor | Lime marks time remaining; plug in and it turns teal to estimate time to your charge target. Narrow windows lead with the estimate; unfold to see the current curve on the same page. | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
-| **Pulse 2.0** 余量查询 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
-| **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
-| **Liujian 2.0** Clip · Local clipboard history² | History, Floating, Entries and Settings; plain-text capture with full-text search, favorites, automatic grouping and ordered merge, a draggable floating panel, and optional Shizuku for auto-record. | [Liujian-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
+| **Shiguang 2.0** 拾光相框 · Photo widgets | Overview, Frames, Studio and Settings tabs; multiple frames, per-photo crop, slideshows, tap zones and Duet manual sync, with photos kept on device. | [Shiguang-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
+| **Xuke 2.0** 实时续航 · Battery monitor | Lime marks time remaining; plug in and it turns teal to estimate time to your charge target. Narrow windows lead with the estimate; unfold to see the current curve on the same page. | [Xuke-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
+| **Pulse 2.0** 余量查询 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
+| **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
+| **Liujian 2.0** Clip · Local clipboard history² | History, Floating, Entries and Settings; plain-text capture with full-text search, favorites, automatic grouping and ordered merge, a draggable floating panel, and optional Shizuku for auto-record. | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
 
-[Shiguang details](https://513131lss.github.io/Sola-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Sola-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Sola-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Sola-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Sola-Apps/en/apps/liujian.html)　·　[Shizuku notes](https://513131lss.github.io/Sola-Apps/en/shizuku.html)
+[Shiguang details](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html)　·　[Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
-Release notes: [Shiguang 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/preview-03)　·　[Pulse 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/pulse-2.0)　·　[Breath 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/breath-2.0)　·　[Liujian 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/liujian-2.0)
+Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.0)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.0)
 
 | Shiguang 2.0 · Overview | Xuke 2.0 · Overview | Pulse 2.0 · Overview | Breath 2.0 · Overview | Liujian 2.0 · History |
 |:---:|:---:|:---:|:---:|:---:|
@@ -32,7 +32,7 @@ Release notes: [Shiguang 2.0](https://github.com/513131lss/Sola-Apps/releases/ta
 
 All five use native views rendered offscreen; the mountain photo, numbers, glows and Liujian’s sample links, commands and codes are simulated, not device screenshots or benchmarks. See each app’s page for more previews.
 
-Checksums: [Shiguang 2.0](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[Xuke 2.0](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.0](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)　·　[Breath 2.0](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[Liujian 2.0](https://github.com/513131lss/Sola-Apps/releases/download/liujian-2.0/SHA256SUMS.txt). Each app ships under its own release tag (five in total).
+Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/SHA256SUMS.txt). Each app ships under its own release tag (five in total).
 
 ¹ Minimum versions come from the APK manifests, not a list of tested devices. I develop mainly on the OPPO Find N6 running ColorOS 17. Reports from other foldables and regular Android phones are welcome.
 ² Liujian 2.0 is the fifth app: only auto-record uses Shizuku (optional, no root) and every other feature works without it. See the Shizuku notes below.
@@ -47,13 +47,13 @@ Checksums: [Shiguang 2.0](https://github.com/513131lss/Sola-Apps/releases/downlo
 | Liujian 2.0 · `studio.sola.clip` | No | None | Free |
 | Pulse 2.0 · `studio.sola.pulse` | Yes (official endpoints only) | Optional (Codex / DeepSeek) | Free |
 
-Checked against each published APK’s AndroidManifest. Shiguang, Xuke, Breath and Liujian declare no network permission. Pulse connects only to official OpenAI / ChatGPT and DeepSeek endpoints for accounts you connect yourself; credentials are encrypted with Android Keystore on your device and never pass through a Sola server. Android, photo pickers, browsers and GitHub can access the network separately. No ad SDKs or analytics.
+Checked against each published APK’s AndroidManifest. Shiguang, Xuke, Breath and Liujian declare no network permission. Pulse connects only to official OpenAI / ChatGPT and DeepSeek endpoints for accounts you connect yourself; credentials are encrypted with Android Keystore on your device and never pass through a Chimera server. Android, photo pickers, browsers and GitHub can access the network separately. No ad SDKs or analytics.
 
-- [Safety and privacy details](https://513131lss.github.io/Sola-Apps/en/trust.html)
-- [Verify an APK in your browser](https://513131lss.github.io/Sola-Apps/en/trust.html#verify). Web Crypto calculates the hash locally; the file is not uploaded.
+- [Safety and privacy details](https://513131lss.github.io/Chimera-Apps/en/trust.html)
+- [Verify an APK in your browser](https://513131lss.github.io/Chimera-Apps/en/trust.html#verify). Web Crypto calculates the hash locally; the file is not uploaded.
 - [Full privacy notice](PRIVACY.en.md) · [中文](PRIVACY.md)
-- Liujian 2.0 declares five permissions in total (one Shizuku permission used only by auto-record, plus overlay, two foreground services and notifications), with no INTERNET and no accessibility. History lives in local SQLite, text is encrypted with Android Keystore AES-256-GCM, there is no backup, and uninstalling or clearing data deletes it. Its privacy limits are fully off at the user’s request — see the [Liujian page](https://513131lss.github.io/Sola-Apps/en/apps/liujian.html).
-- [Shizuku notes](https://513131lss.github.io/Sola-Apps/en/shizuku.html): only Liujian’s auto-record needs Shizuku, and it is optional and revocable.
+- Liujian 2.0 declares five permissions in total (one Shizuku permission used only by auto-record, plus overlay, two foreground services and notifications), with no INTERNET and no accessibility. History lives in local SQLite, text is encrypted with Android Keystore AES-256-GCM, there is no backup, and uninstalling or clearing data deletes it. Its privacy limits are fully off at the user’s request — see the [Liujian page](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html).
+- [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): only Liujian’s auto-record needs Shizuku, and it is optional and revocable.
 - Breath 2.0 keeps the optional usage access added in 1.6 to detect visible apps locally. It does not save usage history or read page content. Grant permissions only when you use a feature. Stop services in the app or revoke overlay, notification access and other permissions in Android settings. Read what sensitive permissions do before allowing them.
 
 ## Shizuku notes
@@ -71,11 +71,11 @@ Of the five apps, only auto-record in Liujian 2.0 needs Shizuku; Shiguang, Xuke,
 - After a device reboot, a Shizuku restart or the recording service being cleared, turn auto-record on again in Liujian; the notification and the home screen show whether it is recording.
 - Liujian installs and works without the grant. It has no INTERNET permission and collects and uploads nothing.
 - Revoke it in the authorized apps list of the Shizuku app or stop recording in Liujian; uninstalling Liujian removes its user service.
-- Full notes: [Shizuku notes on the website](https://513131lss.github.io/Sola-Apps/en/shizuku.html)
+- Full notes: [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
 ## First run
 
-1. Download from the links above or the [website](https://513131lss.github.io/Sola-Apps/en/). Install only the apps you want. Expand **Assets** on a Release; GitHub’s **Source code** archives are not installers.
+1. Download from the links above or the [website](https://513131lss.github.io/Chimera-Apps/en/). Install only the apps you want. Expand **Assets** on a Release; GitHub’s **Source code** archives are not installers.
 2. Compare the file’s SHA-256 with the checksum from the corresponding release. Only install files you trust. If needed, allow installation from your browser temporarily, then turn it off. Don’t bypass safety warnings.
 3. **Shiguang:** tap **Add photos** in Overview, then add a Shiguang widget from your launcher; Frames, Studio and Settings are in the other tabs. **Xuke:** give it a few samples to calculate an estimate. **Breath:** check the live preview in Overview, then start the service; Effects, Rules and Settings are in the other tabs. Open **Sensitive apps → Enable usage access** for automatic avoidance. Until granted, global effects are paused by default; you can disable auto avoidance and pause manually instead. **Pulse:** connect Codex or DeepSeek and enable only the display surfaces you need. **Liujian:** start with Save current to store clipboard text manually (no Shizuku needed); for auto-record, follow the prompt to grant Shizuku, allow notifications and start the service. The floating panel needs Display over other apps, and the paste keyboard must be enabled in the system keyboard list.
 4. Install updates over the existing app. If Android reports a signature mismatch, report it before uninstalling or clearing data.
@@ -116,10 +116,10 @@ Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas
 | Lingjing, Suijing, Fuyu, Maibo, Beimian, Lulu Universe | Exploring, may change |
 | Local AI | Local experiment, not a standalone app |
 
-[Full roadmap](https://513131lss.github.io/Sola-Apps/en/roadmap.html) · [Discussions](https://github.com/513131lss/Sola-Apps/discussions)
+[Full roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html) · [Discussions](https://github.com/513131lss/Chimera-Apps/discussions)
 
 ## Tell me how it works on your phone
 
-Does Shiguang 2.0 feel right for frames and widgets, and does the photo crop look correct? Does Xuke detect charging correctly? Do Breath 2.0’s lights, calibration and sensitive-app avoidance work on your device? Does Liujian 2.0’s history, floating panel and paste keyboard feel right on a real phone? [Open an issue](https://github.com/513131lss/Sola-Apps/issues/new/choose) with your device, OS, app version and steps to reproduce. You can also share ideas in [Discussions](https://github.com/513131lss/Sola-Apps/discussions). **These areas are public. Do not post private photos, notification text, accounts, keys or full logs.**
+Does Shiguang 2.0 feel right for frames and widgets, and does the photo crop look correct? Does Xuke detect charging correctly? Do Breath 2.0’s lights, calibration and sensitive-app avoidance work on your device? Does Liujian 2.0’s history, floating panel and paste keyboard feel right on a real phone? [Open an issue](https://github.com/513131lss/Chimera-Apps/issues/new/choose) with your device, OS, app version and steps to reproduce. You can also share ideas in [Discussions](https://github.com/513131lss/Chimera-Apps/discussions). **These areas are public. Do not post private photos, notification text, accounts, keys or full logs.**
 
-This repository distributes APKs and documentation and collects feedback. It does not contain the app source code. Free personal use does not grant an open-source license. Please share the [project page](https://github.com/513131lss/Sola-Apps) or website instead of rehosting files. Third-party materials belong to their respective owners.
+This repository distributes APKs and documentation and collects feedback. It does not contain the app source code. Free personal use does not grant an open-source license. Please share the [project page](https://github.com/513131lss/Chimera-Apps) or website instead of rehosting files. Third-party materials belong to their respective owners.

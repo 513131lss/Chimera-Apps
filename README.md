@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Sola Design · Material 3 — 五款 2.0：拾光相框、实时续航、余量查询、屏幕呼吸、留剪（横幅图为前四款界面）" width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — 五款 2.0：拾光相框、实时续航、余量查询、屏幕呼吸、留剪（横幅图为前四款界面）" width="100%"></p>
 
-# Sola Apps · 给折叠屏做的 Android 小工具
+# Chimera Apps · 给折叠屏做的 Android 小工具
 
-**简体中文** · [English](README.en.md)　｜　[官网](https://513131lss.github.io/Sola-Apps/) · [安全与隐私](https://513131lss.github.io/Sola-Apps/trust.html) · [更新记录](https://513131lss.github.io/Sola-Apps/updates.html) · [开发路线图](https://513131lss.github.io/Sola-Apps/roadmap.html) · [Shizuku 说明](https://513131lss.github.io/Sola-Apps/shizuku.html) · [反馈](https://github.com/513131lss/Sola-Apps/issues/new/choose)
+**简体中文** · [English](README.en.md)　｜　[官网](https://513131lss.github.io/Chimera-Apps/) · [安全与隐私](https://513131lss.github.io/Chimera-Apps/trust.html) · [更新记录](https://513131lss.github.io/Chimera-Apps/updates.html) · [开发路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html) · [Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html) · [反馈](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
 
 换了 OPPO Find N6 之后，我想让桌面上的相框各放各的照片，想知道照现在的用法还能撑多久，也想让内外屏亮起不同颜色的呼吸灯。后来还想把 Codex 和 DeepSeek 的额度与余额放在一起看，也想要一个能翻看的剪贴板历史。于是我借助 AI 做了这五个小工具，并把它们统一到了同一套 Material 3 设计语言。
 
@@ -14,15 +14,15 @@
 
 | 2.0 应用 | 新版可以试什么 | 安装包 | 最低系统¹ |
 | --- | --- | --- | --- |
-| **拾光相框 2.0** Shiguang · 桌面相框 | 概览、画框、工坊、设置四个 Tab；多画框、逐张取景、轮播、分区点按与双映手动同步，照片只在本机。 | [Shiguang-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
-| **实时续航 2.0** Xuke · 充放电估时 | 青柠绿标出剩余续航，插电后切换青蓝估时；窄屏先看时间，展开后在同一页对照电流曲线。 | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
-| **余量查询 2.0** Pulse · 双账户额度与余额 | 双账户同级卡片、分账户历史、五区展示和动态取色；可只连接其中一个账户。 | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
-| **屏幕呼吸 2.0** Breath · 屏幕边缘灯 | 八种光效与内外屏独立计划；保留 1.6 敏感应用避让与一键暂停，四 Tab 新界面。 | [Breath-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
-| **留剪 2.0** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四区；记录纯文字并全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
+| **拾光相框 2.0** Shiguang · 桌面相框 | 概览、画框、工坊、设置四个 Tab；多画框、逐张取景、轮播、分区点按与双映手动同步，照片只在本机。 | [Shiguang-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
+| **实时续航 2.0** Xuke · 充放电估时 | 青柠绿标出剩余续航，插电后切换青蓝估时；窄屏先看时间，展开后在同一页对照电流曲线。 | [Xuke-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
+| **余量查询 2.0** Pulse · 双账户额度与余额 | 双账户同级卡片、分账户历史、五区展示和动态取色；可只连接其中一个账户。 | [Pulse-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
+| **屏幕呼吸 2.0** Breath · 屏幕边缘灯 | 八种光效与内外屏独立计划；保留 1.6 敏感应用避让与一键暂停，四 Tab 新界面。 | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
+| **留剪 2.0** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四区；记录纯文字并全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
 
-[📖 拾光相框详情](https://513131lss.github.io/Sola-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Sola-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Sola-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Sola-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Sola-Apps/apps/liujian.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Sola-Apps/shizuku.html)
+[📖 拾光相框详情](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Chimera-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Chimera-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
 
-发布说明：[拾光相框 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/preview-03)　·　[余量查询 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/pulse-2.0)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/breath-2.0)　·　[留剪 2.0](https://github.com/513131lss/Sola-Apps/releases/tag/liujian-2.0)
+发布说明：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[余量查询 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.0)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[留剪 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.0)
 
 | 拾光相框 2.0 · 概览 | 实时续航 2.0 · 概览 | 余量查询 2.0 · 概览 | 屏幕呼吸 2.0 · 概览 | 留剪 2.0 · 历史 |
 |:---:|:---:|:---:|:---:|:---:|
@@ -32,7 +32,7 @@
 
 五款均为原生界面离屏渲染；拾光相框的山景、实时续航与余量查询的数值、屏幕呼吸的光效、留剪的链接 / 命令 / 验证码均为模拟示例数据，不是实机截图或性能测试结果。更多预览见各自官网详情页。
 
-校验文件：[拾光相框 2.0](https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.0](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.0](https://github.com/513131lss/Sola-Apps/releases/download/liujian-2.0/SHA256SUMS.txt)（五款分别发布在独立标签下）
+校验文件：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/SHA256SUMS.txt)（五款分别发布在独立标签下）
 
 ¹ 最低系统取自安装包声明，不代表每台设备都测试过。主要开发环境是 OPPO Find N6 / ColorOS 17，其他折叠屏和直板机的反馈都欢迎。
 ² 留剪 2.0 为第五款：只有「自动记录」需要 Shizuku（可选，免 Root），其余功能不需要；详见下方 Shizuku 说明。
@@ -49,11 +49,11 @@
 
 以上按公开 APK 的 AndroidManifest 核对。拾光相框、实时续航、屏幕呼吸、留剪不声明网络权限；余量查询只连接你主动连接的 OpenAI / ChatGPT 与 DeepSeek 官方接口，凭据由本机 Keystore 加密保存，不经过自建服务器，不含广告 SDK 或使用统计。系统、照片选择器、浏览器和 GitHub 自身联网不属于这些 App 的权限。
 
-- [安全与隐私详情](https://513131lss.github.io/Sola-Apps/trust.html)
-- [用浏览器本地校验 APK](https://513131lss.github.io/Sola-Apps/trust.html#verify)：哈希在浏览器中用 Web Crypto 计算，文件不会上传。
+- [安全与隐私详情](https://513131lss.github.io/Chimera-Apps/trust.html)
+- [用浏览器本地校验 APK](https://513131lss.github.io/Chimera-Apps/trust.html#verify)：哈希在浏览器中用 Web Crypto 计算，文件不会上传。
 - [完整隐私说明（中文）](PRIVACY.md) · [English](PRIVACY.en.md)
-- 留剪 2.0 的公开 APK 共 5 项权限（Shizuku 权限 1 项，仅自动记录使用；另有悬浮窗、前台服务 ×2、通知），无 INTERNET，也不依赖无障碍。历史存本机 SQLite，正文用 Android Keystore 的 AES-256-GCM 加密，不备份，卸载或清除数据会丢失；隐私限制已按用户要求全部关闭，详见[留剪详情页](https://513131lss.github.io/Sola-Apps/apps/liujian.html)。
-- [Shizuku 说明](https://513131lss.github.io/Sola-Apps/shizuku.html)：五款里只有留剪的自动记录需要 Shizuku，可选、可随时撤销。
+- 留剪 2.0 的公开 APK 共 5 项权限（Shizuku 权限 1 项，仅自动记录使用；另有悬浮窗、前台服务 ×2、通知），无 INTERNET，也不依赖无障碍。历史存本机 SQLite，正文用 Android Keystore 的 AES-256-GCM 加密，不备份，卸载或清除数据会丢失；隐私限制已按用户要求全部关闭，详见[留剪详情页](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)。
+- [Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)：五款里只有留剪的自动记录需要 Shizuku，可选、可随时撤销。
 - 屏幕呼吸 2.0 保留 1.6 新增的可选使用情况访问，仅在本机判断应用可见状态，不保存使用历史或读取页面内容。权限按需授予，可在应用内停止服务，或在系统设置撤销悬浮窗、通知使用权等授权。使用敏感权限前请先读说明，不要为了试用而盲目全部允许。
 
 ## Shizuku 说明
@@ -71,11 +71,11 @@
 - 设备重启、Shizuku 重启或记录服务被系统清理后，需要在留剪里重新开启自动记录；通知和首页状态会显示当前是否在记录。
 - 不授权也能正常安装和使用留剪的其他功能；留剪没有 INTERNET 权限，不收集也不上传。
 - 在系统 Shizuku App 的「已授权应用」里撤销，或在留剪里停止记录；卸载留剪即移除它的用户服务。
-- 完整说明：[官网 Shizuku 说明](https://513131lss.github.io/Sola-Apps/shizuku.html)
+- 完整说明：[官网 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
 
 ## 第一次用
 
-1. 从上方链接或[官网](https://513131lss.github.io/Sola-Apps/)下载 APK。只装需要的应用，展开 Release 的 **Assets**；GitHub 自动生成的 Source code 压缩包不是安装包。
+1. 从上方链接或[官网](https://513131lss.github.io/Chimera-Apps/)下载 APK。只装需要的应用，展开 Release 的 **Assets**；GitHub 自动生成的 Source code 压缩包不是安装包。
 2. 核对文件名称与 SHA-256。确认来源可信后再安装。若系统要求，只给本次下载所用应用开启安装权限，装完可关闭。不要跳过安全警告。
 3. **拾光相框**：在概览点「添加照片」，再长按桌面空白处添加拾光相框组件；画框、工坊、设置可在底部或侧栏切换。**实时续航**：打开后等几次采样，负载突变时给估算一点时间。**屏幕呼吸**：先在概览看实时预览，满意后再按需授权并启动服务；光效、规则与设置分在另外三个 Tab。自动避让需在 **敏感应用避让 → 开启使用情况访问** 手动授权；默认未授权时暂停全局灯效，也可关闭自动模式改用手动暂停。**余量查询**：连接 Codex 或 DeepSeek 账户，先只开需要的通知、悬浮窗或桌面组件。**留剪**：先点「存入当前」手动收录剪贴板文字（不需要 Shizuku）；要自动记录再按提示授权 Shizuku、允许通知并开启服务。悬浮窗需要「显示在其他应用上层」，粘贴键盘需在系统输入法列表里启用。
 4. 更新时选择相同签名的新版本覆盖安装。遇到签名冲突请先反馈，不要直接卸载或清数据。
@@ -116,12 +116,12 @@
 | 灵境、随境、浮屿、脉搏、背面、噜噜宇宙 | 探索中，可能有变化 |
 | 本地 AI | 已有本机实验（非独立 App） |
 
-[查看完整路线图](https://513131lss.github.io/Sola-Apps/roadmap.html) · [讨论区](https://github.com/513131lss/Sola-Apps/discussions)
+[查看完整路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html) · [讨论区](https://github.com/513131lss/Chimera-Apps/discussions)
 
 ## 一起试试
 
 最想知道这几件事：拾光相框 2.0 的画框与组件在新界面里是否顺手，取景对吗？实时续航在充电时读数正常吗？屏幕呼吸 2.0 的边缘灯、校准和敏感应用避让正常吗？余量查询在不同机型和后台限制下刷新、显示正常吗？留剪 2.0 的历史、悬浮窗和粘贴键盘在真机上顺手吗？
 
-欢迎在 [Issues](https://github.com/513131lss/Sola-Apps/issues) 留下机型、系统版本、App 版本、复现步骤。也可以在 [Discussions](https://github.com/513131lss/Sola-Apps/discussions) 聊聊想法。**这些区域公开可见，请勿上传个人照片、通知正文、账号、密钥或完整日志。**
+欢迎在 [Issues](https://github.com/513131lss/Chimera-Apps/issues) 留下机型、系统版本、App 版本、复现步骤。也可以在 [Discussions](https://github.com/513131lss/Chimera-Apps/discussions) 聊聊想法。**这些区域公开可见，请勿上传个人照片、通知正文、账号、密钥或完整日志。**
 
 本仓库用于发布安装包、文档与收集反馈，不包含应用源码。免费个人试用不等于开源授权，分享时请优先转发本仓库或官网。第三方内容权利归各自权利人所有。

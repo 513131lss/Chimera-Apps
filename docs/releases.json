@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "channel": "preview",
-  "repository": "513131lss/Sola-Apps",
+  "repository": "513131lss/Chimera-Apps",
   "policy": "Each app has one maintained version line and the same signed APK for personal use and public distribution. Historical releases are retained but not maintained separately.",
   "apps": [
     {
@@ -14,7 +14,7 @@
       "tag": "shiguang-2.0",
       "apk": "Shiguang-2.0.apk",
       "sha256": "f5233926b3318483047475cf3007fcbe02ef81a3b0de268f18c315801807b2ab",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk"
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk"
     },
     {
       "id": "xuke",
@@ -25,7 +25,7 @@
       "tag": "preview-03",
       "apk": "Xuke-2.0.apk",
       "sha256": "080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk"
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/Xuke-2.0.apk"
     },
     {
       "id": "pulse",
@@ -36,7 +36,7 @@
       "tag": "pulse-2.0",
       "apk": "Pulse-2.0.apk",
       "sha256": "3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk"
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.0/Pulse-2.0.apk"
     },
     {
       "id": "breath",
@@ -47,7 +47,7 @@
       "tag": "breath-2.0",
       "apk": "Breath-2.0.apk",
       "sha256": "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk"
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk"
     },
     {
       "id": "liujian",
@@ -58,7 +58,7 @@
       "tag": "liujian-2.0",
       "apk": "Liujian-2.0.apk",
       "sha256": "7e613f1cef9f5bfd176f0e040200a44d624c39e7461e3dbc70170599ede50f84",
-      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/liujian-2.0/Liujian-2.0.apk"
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk"
     }
   ]
 }
