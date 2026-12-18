@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0 and Pulse (余量查询) 2.0. Shiguang, Xuke and Breath declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0 and Liujian (留剪) 2.0. Shiguang, Xuke, Breath and Liujian declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. Only auto-record in Liujian 2.0 uses a Shizuku user service (optional; see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光
 
@@ -24,8 +24,22 @@ If you prefer not to grant access, turn off automatic mode under sensitive-app a
 
 Pulse queries Codex usage and DeepSeek API account balance for accounts you connect. It needs network access, but only talks to official OpenAI / ChatGPT and DeepSeek endpoints — never a Sola-operated server — and contains no ad SDK or analytics. Codex authorization tokens and DeepSeek API keys are encrypted with Android Keystore and stored only on your device, used solely for those official requests; never share an API key or device code. Disconnecting an account deletes that account’s credentials, cache and usage history from this device without revoking your official authorization; with only one account left, enabled notifications, overlays and widgets switch to show that account, so consider balance privacy. History is a local record of successful queries, not an official billing statement, and can be cleared per account. Re-authorizing or replacing a key may reset the related history. Pulse is an unofficial tool; quotas, balance and reset times come from official endpoints.
 
+## Liujian · 留剪 Clip
+
+Liujian 2.0 records **plain text only** that you select or newly copy or cut in other apps (up to 100,000 UTF-16 units per entry); it does not collect images or files. Clipboard content overwritten before installing cannot be recovered. History lives in local SQLite, text is encrypted with AES-256-GCM using Android Keystore and the dedup index uses HMAC-SHA256. Liujian declares no `INTERNET` permission: no network access, no collection, no upload, and no system backup. Uninstalling the app or clearing its data deletes all history, so keep anything important separately.
+
+The public APK declares five permissions: `moe.shizuku.manager.permission.API_V23` (auto-record only), `SYSTEM_ALERT_WINDOW` (floating bubble and history panel), `FOREGROUND_SERVICE` and `FOREGROUND_SERVICE_SPECIAL_USE` (the auto-record foreground service), and `POST_NOTIFICATIONS` (ongoing notification and recording status). No accessibility service and no `INTERNET` permission.
+
+**Auto-record** reads clipboard change events through a Shizuku user service (shell UID 2000) and only reacts to new copies made after it is turned on; it needs a foreground service and notification permission. After a device reboot, a Shizuku restart or the service being cleared by the system, turn it on again; very fast consecutive copies may be missed. Save current, history browsing and search, favorites, merging, the floating panel, the quick-settings tile, the ongoing notification, the paste keyboard and theme settings all work without Shizuku.
+
+**The privacy limits are fully off at the user's request**: screenshots are allowed (windows carry no FLAG_SECURE), system-flagged sensitive text such as verification codes, passwords and keys is not filtered, history is recorded and visible on the lock screen and with the screen off, and the paste keyboard shows history in every text field. Text copied on the lock screen, from a verification SMS or from a password manager can therefore be recorded and shown in the floating panel or keyboard. Judge the risk wherever others can see your screen; stop recording in the History tab, or clear unfavorited or all records.
+
+## Shizuku
+
+Of the five apps, only auto-record in Liujian 2.0 needs Shizuku (Shiguang, Xuke, Pulse and Breath do not, and neither does the rest of Liujian). No root is required. Shizuku is a third-party open-source tool started over wireless debugging (Android 11+) or root, granted separately per app. The grant is Shizuku's shell-level capability, which is broader than a clipboard permission, so allow it only if you trust this app. Revoke it in the authorized apps list of the Shizuku app, or stop recording in Liujian; uninstalling Liujian removes its Shizuku user service. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Sola-Apps/en/shizuku.html).
+
 ## Background activity and removal
 
-Foreground services support slideshows, monitoring, lighting or quota and balance sync. The optional startup check uses Android’s boot broadcast and is off by default. Stop services and disable recovery in the app, or revoke permissions in Android settings. Clearing app data or uninstalling removes private app data. Keep original photos and other important files separately. Copies already shared or saved elsewhere must be managed separately.
+Foreground services support slideshows, monitoring, lighting, quota and balance sync, and Liujian auto-record. The optional startup check uses Android’s boot broadcast and is off by default. Stop services and disable recovery in the app, or revoke permissions in Android settings. Clearing app data or uninstalling removes private app data. Keep original photos and other important files separately. Copies already shared or saved elsewhere must be managed separately.
 
 Feedback is voluntary. GitHub Issues are public and subject to [GitHub’s Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Describe problems without posting sensitive information. You can also use Issues to ask about permissions.

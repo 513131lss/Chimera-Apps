@@ -48,6 +48,17 @@
       "apk": "Breath-2.0.apk",
       "sha256": "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0",
       "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/breath-2.0/Breath-2.0.apk"
+    },
+    {
+      "id": "liujian",
+      "name": "留剪 / Clip",
+      "package": "studio.sola.clip",
+      "version": "2.0",
+      "versionCode": 6,
+      "tag": "liujian-2.0",
+      "apk": "Liujian-2.0.apk",
+      "sha256": "7e613f1cef9f5bfd176f0e040200a44d624c39e7461e3dbc70170599ede50f84",
+      "downloadUrl": "https://github.com/513131lss/Sola-Apps/releases/download/liujian-2.0/Liujian-2.0.apk"
     }
   ]
 }
