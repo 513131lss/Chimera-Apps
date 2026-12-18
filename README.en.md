@@ -99,7 +99,7 @@ Personal use and public releases share the same signed APK and version line. The
 
 ## Still making things
 
-Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas in the series are in development or exploration at different stages, with no promised release dates.
+Current releases focus on the five 2.0 apps; next is an interaction rewrite under the Unified Interaction Spec v1 (avoid long-press). Duet, Lulu, FoldLog, Prism and Flow have internal test builds but are not public; other ideas are being explored. Internal builds are not distributed here.
 
 | Direction | Status |
 | --- | --- |
@@ -108,6 +108,7 @@ Current releases focus on Shiguang, Xuke, Breath, Pulse and Liujian. Other ideas
 | Breath 2.0 | Material 3 · with sensitive-app avoidance (breath-2.0) |
 | Pulse 2.0 | Material 3 · Released (Chinese UI, pulse-2.0) |
 | Liujian 2.0 | Material 3 · clipboard history with optional Shizuku for auto-record (liujian-2.0) |
+| Unified interaction rewrite (five public + internal apps) | Spec v1 finalized: less long-press, visible “⋯” menus and selection mode; shared layer and migration planned |
 | Duet | Internal test build · not public (dual-screen photos & cover clock) |
 | Lulu | Internal test build · not public (desktop pet & interactions) |
 | FoldLog | Internal test build · not public (fold open/close log) |
