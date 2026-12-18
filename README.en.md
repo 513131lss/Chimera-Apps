@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner.jpg" alt="Sola Apps — Make Android yours." width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Sola Design · Material 3 — Xuke 2.0 · Pulse 2.0" width="100%"></p>
 
 # Sola Apps · Android tools for foldables
 
@@ -6,40 +6,45 @@
 
 I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. So I built three small apps for my OPPO Find N6 with help from AI. Later I added 余量 (Pulse) to keep Codex quotas and DeepSeek balance in one place; its page is Chinese-only for now.
 
-**Try any one of them for free. No root or Shizuku required.** Each app runs independently. Shiguang, Xuke and Breath follow your system language (Chinese or English). Pulse currently has a Chinese UI.
+**All four install independently, are free to try, and need no root or Shizuku.** Downloads are grouped by interface: **Xuke 2.0 and Pulse 2.0** use the new Material 3 design; **Shiguang 1.11 and Breath 1.5** keep the classic interface while their redesign is in progress.
 
-## Xuke 2.0 · Material 3 for a folding screen
+## Material 3 · 2.0 redesign
 
-Check time left on the cover screen. Unfold to see the estimate beside the last five minutes of battery current. Plug in and the lime card turns teal, switching from time remaining to time until your charge target.
+Our redesign draws on Google Material 3 and Android adaptive layouts. Look for the same controls in familiar places: bottom navigation on narrow windows, a side rail and two panes when space allows, and previews next to their controls in Studio. Each app still installs and runs on its own.
 
-[Download Xuke 2.0](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) · [Release notes](https://github.com/513131lss/Sola-Apps/releases/tag/preview-03) · [Guide and previews](https://513131lss.github.io/Sola-Apps/en/apps/xuke.html) · [Checksum](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/SHA256SUMS.txt)
+| 2.0 app | What to try | Download | Minimum OS¹ |
+| --- | --- | --- | --- |
+| **Xuke 2.0** 续刻 · Battery monitor | Lime marks time remaining; plug in and it turns teal to estimate time to your charge target. Narrow windows lead with the estimate; unfold to see the current curve on the same page. | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
+| **Pulse 2.0** 余量 · Codex quota & DeepSeek balance | Two equal account cards, per-account history, five display surfaces and dynamic color. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
 
-![Xuke 2.0: wide and compact layouts with sample readings](docs/assets/xuke20-pair.jpg)
+[Xuke details](https://513131lss.github.io/Sola-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Sola-Apps/apps/pulse.html)　·　[Xuke 2.0 release notes](https://github.com/513131lss/Sola-Apps/releases/tag/preview-03)　·　[Pulse 2.0 release notes](https://github.com/513131lss/Sola-Apps/releases/tag/pulse-2.0)
 
-### One design language, independent apps
+| Xuke 2.0 | Pulse 2.0 |
+|:---:|:---:|
+| ![Xuke 2.0 wide layout, sample readings](docs/assets/xuke20-wide.jpg) | ![Pulse 2.0 wide layout, sample readings](docs/assets/pulse20-wide.jpg) |
 
-Our redesign draws on Google Material 3 and Android adaptive layouts. Look for the same controls in familiar places: bottom navigation on narrow windows, a side rail and two panes when space allows, and previews next to their controls in Studio. Each app still works on its own.
+Xuke 2.0 and Pulse 2.0 use native views rendered offscreen. Readings are examples, not device screenshots or benchmarks. See each app’s page for more previews.
 
-**Xuke 2.0 and Pulse 2.0 now use Material 3 styling.** The redesigns of Shiguang and Breath are in progress. Shiguang 1.11 and Breath 1.5 remain available.
+Checksums: [Xuke 2.0 (preview-03)](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.0 (pulse-2.0)](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/SHA256SUMS.txt). Each app ships under its own release tag.
 
-## Current downloads
+## Classic versions · Shiguang & Breath
+
+Shiguang and Breath are being adapted to the same Material 3 design. Until that is ready, their current stable versions remain available with the same features and data.
 
 | App | What to try | Download | Minimum OS¹ |
 | --- | --- | --- | --- |
-| **Shiguang** 拾光 · Photo widgets | Set a different album, crop, tap actions and slideshow interval for each home screen widget. | [Shiguang-1.11.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk) | Android 9 |
-| **Xuke** 续刻 · Battery monitor | Estimate how long your battery will last at your current usage rate. Plug in to see the estimated time to your target charge. | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
-| **Breath** 呼吸 · Edge lighting | Choose from eight effects and customize colors, corner radius, details and triggers for each display. | [Breath-1.5.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Breath-1.5.apk) | Android 12 |
-| **Pulse** 余量 · Codex quota & DeepSeek balance | Codex usage windows and DeepSeek API balance in one dashboard, with per-account history and widgets. Chinese UI only for now. | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
+| **Shiguang 1.11** 拾光 · Photo widgets | Set a different album, crop, tap actions and slideshow interval for each home screen widget. | [Shiguang-1.11.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk) | Android 9 |
+| **Breath 1.5** 呼吸 · Edge lighting | Choose from eight effects and customize colors, corner radius, details and triggers for each display. | [Breath-1.5.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Breath-1.5.apk) | Android 12 |
 
-[Shiguang details](https://513131lss.github.io/Sola-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Sola-Apps/en/apps/xuke.html)　·　[Breath details](https://513131lss.github.io/Sola-Apps/en/apps/breath.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Sola-Apps/apps/pulse.html)　·　[Shiguang and Breath checksums](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)　·　[Pulse 2.0 checksums](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)
+[Shiguang details](https://513131lss.github.io/Sola-Apps/en/apps/shiguang.html)　·　[Breath details](https://513131lss.github.io/Sola-Apps/en/apps/breath.html)　·　[Preview 02 checksums](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)
+
+| Shiguang 1.11 | Breath 1.5 |
+|:---:|:---:|
+| ![Photo frame editor](images/shiguang.jpg) | ![Edge lighting controls](images/breath.jpg) |
+
+Shiguang and Breath illustrations follow the current source layouts. Times, colors and readings are examples, not device screenshots or benchmarks.
 
 ¹ Minimum versions come from the APK manifests, not a list of tested devices. I develop mainly on the OPPO Find N6 running ColorOS 17. Reports from other foldables and regular Android phones are welcome.
-
-| Shiguang | Xuke | Breath | Pulse |
-|:---:|:---:|:---:|:---:|
-| ![Photo frame editor](images/shiguang.jpg) | ![Battery estimate and discharge curve](images/xuke.jpg) | ![Edge lighting controls](images/breath.jpg) | ![Pulse preview](images/pulse.jpg) |
-
-Xuke 2.0 and Pulse 2.0 use native views rendered offscreen. The other images illustrate their respective layouts. All values are examples, not benchmarks.
 
 ## Network use and permissions
 
