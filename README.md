@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — 六款 2.0：拾光相框、实时续航、余量查询、屏幕呼吸、留剪、内外屏联动（横幅图为前四款界面）" width="100%"></p>| **内外屏联动 2.0** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个 Tab；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、防误触隔离与后台保持。原名双映。 | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |³ 内外屏联动 2.0 为第六款，原名双映：双屏展示（外屏窗口与防误触隔离）需要 Shizuku（免 Root），不授权也能在内屏预览、编辑工坊与亮度设置；其余功能不需要。
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Design · Material 3 — 六款 2.0：拾光相框、实时续航、余量查询、屏幕呼吸、留剪、内外屏联动" width="100%"></p>| **内外屏联动 2.0** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个 Tab；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、防误触隔离与后台保持。原名双映。 | [Duet-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk) | Android 13 |³ 内外屏联动 2.0 为第六款，原名双映：双屏展示（外屏窗口与防误触隔离）需要 Shizuku（免 Root），不授权也能在内屏预览、编辑工坊与亮度设置；其余功能不需要。
 
 
 
