@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner.jpg" alt="Sola Apps — Make Android yours." width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Sola Design · Material 3 — 续刻 2.0 · 余量 2.0" width="100%"></p>
 
 # Sola Apps · 给折叠屏做的 Android 小工具
 
@@ -6,42 +6,45 @@
 
 换了 OPPO Find N6 之后，我想让桌面上的相框各放各的照片，想知道照现在的用法还能撑多久，也想让内外屏亮起不同颜色的呼吸灯。后来还想把 Codex 和 DeepSeek 的额度与余额放在一起看。于是我借助 AI 做了这四个小工具。
 
-**四款都能单独安装，免费试用，无需 Root 或 Shizuku。** 拾光、续刻、呼吸的界面随系统语言显示中文或英文；余量 2.0 目前仅中文界面。如果你也喜欢折腾手机，欢迎挑一款试试。
+**四款都能单独安装，免费试用，无需 Root 或 Shizuku。** 下载区按界面分成两组：**续刻 2.0、余量 2.0** 已采用 Material 3 新界面；**拾光 1.11、呼吸 1.5** 保留经典界面，正在适配新设计。
 
-## 续刻 2.0 · 从折叠屏开始的 Material 3 重设计
+## Material 3 · 2.0 新界面
 
-合上手机，先看还能用多久；展开手机，把预计时间和最近五分钟的电流曲线放在一起看。接上电源，青柠绿切换为青蓝色，预测也从“还能用多久”变成“多久能充到目标”。
+参考 Google Material 3 与 Android 自适应布局，让不同应用把常用操作放在相同的位置，同时保留各自最重要的内容。窄窗口用底部导航，宽窗口改为侧栏和双栏；工坊里先看效果，再调参数。应用继续独立安装和运行，不需要额外的管理软件。
 
-[下载续刻 2.0](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) · [版本说明](https://github.com/513131lss/Sola-Apps/releases/tag/preview-03) · [使用指南与更多预览](https://513131lss.github.io/Sola-Apps/apps/xuke.html) · [校验文件](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/SHA256SUMS.txt)
-
-![续刻 2.0 浅色内屏与深色外屏，使用示例数据](docs/assets/xuke20-pair.jpg)
-
-### Sola 的统一设计方向
-
-我们参考 Google Material 3 与 Android 自适应布局，让不同应用把常用操作放在相同的位置，同时保留各自最重要的内容。窄窗口用底部导航，宽窗口改为侧栏和双栏；工坊先看效果再调参数。应用继续独立安装和运行，不需要额外的管理软件。
-
-**续刻 2.0 和余量 2.0 已采用 Material 3 风格。** 拾光相框、呼吸正在适配；目前仍提供拾光 1.11 和呼吸 1.5。
-
-## 当前公开版本
-
-| 应用 | 这次可以试什么 | 安装包 | 最低系统¹ |
+| 2.0 应用 | 新版可以试什么 | 安装包 | 最低系统¹ |
 | --- | --- | --- | --- |
-| **拾光** Shiguang · 桌面相框 | 在桌面放两个相框，分别选照片、拖动取景、设置轮播间隔和点按动作。 | [Shiguang-1.11.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk) | Android 9 |
-| **续刻** Xuke · 充放电估时 | 看当前负载下的剩余使用时间；插上电，切换为到达目标电量的估算。 | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
-| **呼吸** Breath · 屏幕边缘灯 | 八种光效，分别调整内外屏的颜色、圆角、细节和触发事件。 | [Breath-1.5.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Breath-1.5.apk) | Android 12 |
-| **余量** Pulse · 双账户额度与余额 | 把 Codex 额度与 DeepSeek 余额放在一起看，分账户查询、历史和展示，可只连接其中一个。 | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
+| **续刻 2.0** Xuke · 充放电估时 | 青柠绿标出剩余续航，插电后切换青蓝估时；窄屏先看时间，展开后在同一页对照电流曲线。 | [Xuke-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
+| **余量 2.0** Pulse · 双账户额度与余额 | 双账户同级卡片、分账户历史、五区展示和动态取色；可只连接其中一个账户。 | [Pulse-2.0.apk](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/Pulse-2.0.apk) | Android 9 |
 
-[📖 拾光详情](https://513131lss.github.io/Sola-Apps/apps/shiguang.html)　·　[📖 续刻详情](https://513131lss.github.io/Sola-Apps/apps/xuke.html)　·　[📖 呼吸详情](https://513131lss.github.io/Sola-Apps/apps/breath.html)　·　[📖 余量详情](https://513131lss.github.io/Sola-Apps/apps/pulse.html)
+[📖 续刻详情](https://513131lss.github.io/Sola-Apps/apps/xuke.html)　·　[📖 余量详情](https://513131lss.github.io/Sola-Apps/apps/pulse.html)　·　[续刻 2.0 发布说明](https://github.com/513131lss/Sola-Apps/releases/tag/preview-03)　·　[余量 2.0 发布说明](https://github.com/513131lss/Sola-Apps/releases/tag/pulse-2.0)
 
-[拾光和呼吸校验文件](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)　·　[余量 2.0 校验文件](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)（余量发布在单独的 `pulse-2.0` 标签下）
+| 续刻 2.0 | 余量 2.0 |
+|:---:|:---:|
+| ![续刻 2.0 宽屏原生界面，示例数据](docs/assets/xuke20-wide.jpg) | ![余量 2.0 宽屏原生界面，示例数据](docs/assets/pulse20-wide.jpg) |
+
+续刻 2.0 与余量 2.0 使用原生界面离屏渲染，读数为示例，不是实机截图或性能测试结果。更多预览见各自官网详情页。
+
+校验文件：[续刻 2.0（preview-03）](https://github.com/513131lss/Sola-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量 2.0（pulse-2.0）](https://github.com/513131lss/Sola-Apps/releases/download/pulse-2.0/SHA256SUMS.txt)（两款发布在各自独立的标签下）
+
+## 经典版本 · 拾光与呼吸
+
+拾光相框和呼吸仍在适配同一套 Material 3 设计，适配完成前继续提供现有稳定版本，功能与数据保持不变。
+
+| 应用 | 可以试什么 | 安装包 | 最低系统¹ |
+| --- | --- | --- | --- |
+| **拾光 1.11** Shiguang · 桌面相框 | 在桌面放两个相框，分别选照片、拖动取景、设置轮播间隔和点按动作。 | [Shiguang-1.11.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Shiguang-1.11.apk) | Android 9 |
+| **呼吸 1.5** Breath · 屏幕边缘灯 | 八种光效，分别调整内外屏的颜色、圆角、细节和触发事件。 | [Breath-1.5.apk](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/Breath-1.5.apk) | Android 12 |
+
+[📖 拾光详情](https://513131lss.github.io/Sola-Apps/apps/shiguang.html)　·　[📖 呼吸详情](https://513131lss.github.io/Sola-Apps/apps/breath.html)　·　[Preview 02 校验文件](https://github.com/513131lss/Sola-Apps/releases/download/preview-02/SHA256SUMS.txt)
+
+| 拾光 1.11 | 呼吸 1.5 |
+|:---:|:---:|
+| ![拾光预览](images/shiguang.jpg) | ![呼吸预览](images/breath.jpg) |
+
+拾光和呼吸的预览图按当前版本源码布局模拟，时间、颜色和读数为示例，不是实机截图或性能测试结果。
 
 ¹ 最低系统取自安装包声明，不代表每台设备都测试过。主要开发环境是 OPPO Find N6 / ColorOS 17，其他折叠屏和直板机的反馈都欢迎。
-
-| 拾光 | 续刻 | 呼吸 | 余量 |
-|:---:|:---:|:---:|:---:|
-| ![拾光预览](images/shiguang.jpg) | ![续刻预览](images/xuke.jpg) | ![呼吸预览](images/breath.jpg) | ![余量预览](images/pulse.jpg) |
-
-余量和续刻为 2.0 原生界面离屏渲染，拾光和呼吸为布局示意。照片、时间、额度、余额和读数为示例，不是实机截图或性能测试结果。最新说明与界面预览见官网详情页。
 
 ## 联网与权限，写清楚给你看
 
