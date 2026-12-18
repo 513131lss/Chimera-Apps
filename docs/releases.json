@@ -64,12 +64,12 @@
       "id": "neiwai",
       "name": "内外屏联动 / Neiwai Link",
       "package": "studio.sola.duet",
-      "version": "2.0",
-      "versionCode": 16,
-      "tag": "neiwai-2.0",
-      "apk": "Duet-2.0.apk",
-      "sha256": "ac5ac0b9bec983db457c5a46e5c50c439fa5c5b187f93342164803388e1c6319",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.0/Duet-2.0.apk"
+      "version": "2.4",
+      "versionCode": 20,
+      "tag": "neiwai-2.4",
+      "apk": "Duet-2.4.apk",
+      "sha256": "6d7dbfe8f73999149b6aeda2cc87e326f97326b8402499da4259f79cf034fd9a",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/Duet-2.4.apk"
     }
   ]
 }
