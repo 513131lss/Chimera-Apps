@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. Only auto-record in Liujian 2.0 and dual display in Neiwai Link 2.0 use Shizuku (optional; see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.0 makes Shizuku optional; core dual display in Neiwai Link 2.0 requires Shizuku — without it dual display cannot start and the app is effectively unusable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -44,7 +44,7 @@ The **cover touch guard** starts a short-lived process through Shizuku during du
 
 ## Shizuku
 
-Of the six apps, only auto-record in Liujian 2.0 and dual display in Neiwai Link 2.0 need Shizuku (Shiguang, Xuke, Pulse and Breath do not, and neither does the rest of Liujian or Neiwai Link). No root is required. Shizuku is a third-party open-source tool started over wireless debugging (Android 11+) or root, granted separately per app. The grant is Shizuku's shell-level capability, which is broader than a clipboard permission, so allow it only if you trust this app. Revoke it in the authorized apps list of the Shizuku app, or stop recording in Liujian; uninstalling Liujian removes its Shizuku user service. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
+Auto-record in Liujian 2.0 makes Shizuku optional (Shiguang, Xuke, Pulse and Breath do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.0 requires Shizuku: without it dual display cannot start, the cover cannot be lit and the app is effectively unusable. No root is required. Shizuku is a third-party open-source tool started over wireless debugging (Android 11+) or root, granted separately per app. The grant is Shizuku's shell-level capability, which is broader than a clipboard permission, so allow it only if you trust this app. Revoke it in the authorized apps list of the Shizuku app, or stop recording in Liujian; uninstalling Liujian removes its Shizuku user service. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
 
 ## Background activity and removal
 

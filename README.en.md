@@ -8,7 +8,7 @@
 
 I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量查询 (Pulse) to keep Codex quotas and DeepSeek balance in one place, wanted clipboard history I could browse, and wanted the unfolded inner screen to drive the cover display. All six tools now share one Material 3 design language.
 
-**All six install independently, are free to try, and need no root; only Liujian’s auto-record and Neiwai Link’s dual display use Shizuku (optional, everything else works without it).** Shiguang, Xuke, Pulse, Breath and Liujian are all at **2.0**: a four-tab Material 3 interface with bottom navigation on narrow screens, a side rail and two panes on wide ones, plus light, dark, OLED black and Android 12+ dynamic color.
+**All six install independently, are free to try, and need no root; auto-record in Liujian makes Shizuku optional (other features work without it), while core dual display in Neiwai Link requires Shizuku — without it dual display cannot start and the app is effectively unusable.** Shiguang, Xuke, Pulse, Breath and Liujian are all at **2.0**: a four-tab Material 3 interface with bottom navigation on narrow screens, a side rail and two panes on wide ones, plus light, dark, OLED black and Android 12+ dynamic color.
 
 ## Material 3 · 2.0 design
 
@@ -57,24 +57,26 @@ Checked against each published APK’s AndroidManifest. Shiguang, Xuke, Breath, 
 - [Full privacy notice](PRIVACY.en.md) · [中文](PRIVACY.md)
 - Liujian 2.0 declares five permissions in total (one Shizuku permission used only by auto-record, plus overlay, two foreground services and notifications), with no INTERNET and no accessibility. History lives in local SQLite, text is encrypted with Android Keystore AES-256-GCM, there is no backup, and uninstalling or clearing data deletes it. Its privacy limits are fully off at the user’s request — see the [Liujian page](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html).
 - Neiwai Link 2.0 declares five permissions in total (Shizuku only for dual display; two foreground service types, notifications and WAKE_LOCK only for background hold), no INTERNET; frames, signatures and studio layouts stay on device. See the [Neiwai Link page](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html).
-- [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): only Liujian’s auto-record and Neiwai Link’s dual display need Shizuku; both are optional and revocable.
+- [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): Shizuku is optional for Liujian auto-record and required for Neiwai Link dual display; both can be stopped and revoked at any time.
 - Breath 2.0 keeps the optional usage access added in 1.6 to detect visible apps locally. It does not save usage history or read page content. Grant permissions only when you use a feature. Stop services in the app or revoke overlay, notification access and other permissions in Android settings. Read what sensitive permissions do before allowing them.
 
 ## Shizuku notes
 
-Of the six apps, only auto-record in Liujian 2.0 and dual display in Neiwai Link 2.0 need Shizuku; Shiguang, Xuke, Pulse and Breath do not, and neither do Liujian’s manual Save current, history, floating panel, quick-settings tile, ongoing notification, paste keyboard or theme settings. **No root is required.** Shizuku is a third-party open-source tool: start it over wireless debugging (Android 11+) and grant it per app. The grant is a shell-level capability, broader than a clipboard permission, so allow it only if you trust the app.
+Two of the six apps use Shizuku: **auto-record in Liujian 2.0 is optional** (without it, manual Save current, history, the floating panel, quick-settings tile, ongoing notification, paste keyboard and theme settings keep working); **core dual display in Neiwai Link 2.0 requires Shizuku** — without Shizuku running and granted you cannot start dual display or light the cover, and the app is effectively unusable (you can only browse the inner-screen UI and prepare content). Shiguang, Xuke, Pulse and Breath do not need Shizuku. **No root is required.** Shizuku is a third-party open-source tool: start it over wireless debugging (Android 11+) and grant it per app. The grant is a shell-level capability, broader than a clipboard permission, so allow it only if you trust the app.
 
 | App | Feature that needs Shizuku | Everything else |
 | --- | --- | --- |
 | Liujian 2.0 · `studio.sola.clip` | Only auto-record (a Shizuku user service reads clipboard change events) | Save current, history, floating panel, tile, ongoing notification, paste keyboard and themes all work without it |
-| Neiwai Link 2.0 · `studio.sola.duet` | Only dual display (lights the cover window, session heartbeat, cover touch guard) | Inner preview, canvas, text-board editing, clock themes, studio and layouts, brightness / performance settings |
+| Neiwai Link 2.0 · `studio.sola.duet` | **Required: core dual display** (lights the cover window, session heartbeat, cover touch guard); without Shizuku dual display cannot start and the app is effectively unusable | Without Shizuku you can only browse the inner-screen UI and prepare the canvas, text board, clock, studio and brightness settings; nothing reaches the cover |
 | Shiguang 2.0 · `studio.sola.frame` | None | No Shizuku needed |
 | Xuke 2.0 · `studio.sola.xuke` | None | No Shizuku needed |
 | Pulse 2.0 · `studio.sola.pulse` | None | No Shizuku needed (needs the network for official endpoints and optional accounts) |
 | Breath 2.0 · `studio.sola.breath` | None | No Shizuku needed (optional Usage access) |
 
 - After a device reboot, a Shizuku restart or the recording service being cleared, turn auto-record on again in Liujian; the notification and the home screen show whether it is recording.
-- Liujian installs and works without the grant. It has no INTERNET permission and collects and uploads nothing.
+- Neiwai Link’s dual display also depends on the Shizuku connection: after a device reboot or a Shizuku restart or disconnect the cover display stops, and you need to tap Start dual display again in Overview.
+- Liujian installs and works without the Shizuku grant. It has no INTERNET permission and collects and uploads nothing.
+- In Neiwai Link, tap Stop dual display in Overview to stop; revoke the grant in the Shizuku app, and after revoking dual display cannot start.
 - Revoke it in the authorized apps list of the Shizuku app or stop recording in Liujian; uninstalling Liujian removes its user service.
 - Full notes: [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
