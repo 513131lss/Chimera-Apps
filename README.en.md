@@ -4,7 +4,7 @@
 
 # Chimera Apps · Android tools for foldables
 
-**English** · [简体中文](README.md)　｜　[Website](https://chimera-apps.pages.dev/en/) · [Safety & privacy](https://chimera-apps.pages.dev/en/trust) · [Changelog](https://chimera-apps.pages.dev/en/updates) · [Roadmap](https://chimera-apps.pages.dev/en/roadmap) · [Shizuku notes](https://chimera-apps.pages.dev/en/shizuku) · [Feedback](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
+**English** · [简体中文](README.md)　｜　[Website](https://513131lss.github.io/Chimera-Apps/en/) · [Safety & privacy](https://513131lss.github.io/Chimera-Apps/en/trust.html) · [Changelog](https://513131lss.github.io/Chimera-Apps/en/updates.html) · [Roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html) · [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html) · [Feedback](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
 
 I wanted two photo frames on my home screen that could show different albums. I also wanted to know how long my battery would last if I kept using my phone the same way, and to give the cover screen and inner display different lighting effects. Later I added 余量查询 (Pulse) to keep Codex quotas and DeepSeek balance in one place, wanted clipboard history I could browse, and wanted the unfolded inner screen to drive the cover display. All six tools now share one Material 3 design language.
 
@@ -22,7 +22,7 @@ Our redesign draws on Google Material 3 and Android adaptive layouts. Look for t
 | **Breath 2.0** 屏幕呼吸 · Edge lighting | Eight effects and separate display plans; keeps the 1.6 sensitive-app guard and manual pause in the new four-tab layout. | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **Liujian 2.0** Clip · Local clipboard history² | History, Floating, Entries and Settings; plain-text capture with full-text search, favorites, automatic grouping and ordered merge, a draggable floating panel, and optional Shizuku for auto-record. | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
 
-[Shiguang details](https://chimera-apps.pages.dev/en/apps/shiguang)　·　[Xuke details](https://chimera-apps.pages.dev/en/apps/xuke)　·　[Pulse docs (中文)](https://chimera-apps.pages.dev/apps/pulse)　·　[Breath details](https://chimera-apps.pages.dev/en/apps/breath)　·　[Liujian details](https://chimera-apps.pages.dev/en/apps/liujian)　·　[Neiwai Link details](https://chimera-apps.pages.dev/en/apps/neiwai)　·　[Shizuku notes](https://chimera-apps.pages.dev/en/shizuku)
+[Shiguang details](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html)　·　[Neiwai Link details](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html)　·　[Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
 Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[Pulse 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.0)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[Liujian 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.0)　·　[Neiwai Link 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.0)
 
@@ -52,12 +52,12 @@ Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/dow
 
 Checked against each published APK’s AndroidManifest. Shiguang, Xuke, Breath, Liujian and Neiwai Link declare no network permission. Pulse connects only to official OpenAI / ChatGPT and DeepSeek endpoints for accounts you connect yourself; credentials are encrypted with Android Keystore on your device and never pass through a Chimera server. Android, photo pickers, browsers and GitHub can access the network separately. No ad SDKs or analytics.
 
-- [Safety and privacy details](https://chimera-apps.pages.dev/en/trust)
-- [Verify an APK in your browser](https://chimera-apps.pages.dev/en/trust#verify). Web Crypto calculates the hash locally; the file is not uploaded.
+- [Safety and privacy details](https://513131lss.github.io/Chimera-Apps/en/trust.html)
+- [Verify an APK in your browser](https://513131lss.github.io/Chimera-Apps/en/trust.html#verify). Web Crypto calculates the hash locally; the file is not uploaded.
 - [Full privacy notice](PRIVACY.en.md) · [中文](PRIVACY.md)
-- Liujian 2.0 declares five permissions in total (one Shizuku permission used only by auto-record, plus overlay, two foreground services and notifications), with no INTERNET and no accessibility. History lives in local SQLite, text is encrypted with Android Keystore AES-256-GCM, there is no backup, and uninstalling or clearing data deletes it. Its privacy limits are fully off at the user’s request — see the [Liujian page](https://chimera-apps.pages.dev/en/apps/liujian).
-- Neiwai Link 2.0 declares five permissions in total (Shizuku only for dual display; two foreground service types, notifications and WAKE_LOCK only for background hold), no INTERNET; frames, signatures and studio layouts stay on device. See the [Neiwai Link page](https://chimera-apps.pages.dev/en/apps/neiwai).
-- [Shizuku notes](https://chimera-apps.pages.dev/en/shizuku): Shizuku is optional for Liujian auto-record and required for Neiwai Link dual display; both can be stopped and revoked at any time.
+- Liujian 2.0 declares five permissions in total (one Shizuku permission used only by auto-record, plus overlay, two foreground services and notifications), with no INTERNET and no accessibility. History lives in local SQLite, text is encrypted with Android Keystore AES-256-GCM, there is no backup, and uninstalling or clearing data deletes it. Its privacy limits are fully off at the user’s request — see the [Liujian page](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html).
+- Neiwai Link 2.0 declares five permissions in total (Shizuku only for dual display; two foreground service types, notifications and WAKE_LOCK only for background hold), no INTERNET; frames, signatures and studio layouts stay on device. See the [Neiwai Link page](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html).
+- [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): Shizuku is optional for Liujian auto-record and required for Neiwai Link dual display; both can be stopped and revoked at any time.
 - Breath 2.0 keeps the optional usage access added in 1.6 to detect visible apps locally. It does not save usage history or read page content. Grant permissions only when you use a feature. Stop services in the app or revoke overlay, notification access and other permissions in Android settings. Read what sensitive permissions do before allowing them.
 
 ## Shizuku notes
@@ -78,11 +78,11 @@ Two of the six apps use Shizuku: **auto-record in Liujian 2.0 is optional** (wit
 - Liujian installs and works without the Shizuku grant. It has no INTERNET permission and collects and uploads nothing.
 - In Neiwai Link, tap Stop dual display in Overview to stop; revoke the grant in the Shizuku app, and after revoking dual display cannot start.
 - Revoke it in the authorized apps list of the Shizuku app or stop recording in Liujian; uninstalling Liujian removes its user service.
-- Full notes: [Shizuku notes on the website](https://chimera-apps.pages.dev/en/shizuku)
+- Full notes: [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
 ## First run
 
-1. Download from the links above or the [website](https://chimera-apps.pages.dev/en/). Install only the apps you want. Expand **Assets** on a Release; GitHub’s **Source code** archives are not installers.
+1. Download from the links above or the [website](https://513131lss.github.io/Chimera-Apps/en/). Install only the apps you want. Expand **Assets** on a Release; GitHub’s **Source code** archives are not installers.
 2. Compare the file’s SHA-256 with the checksum from the corresponding release. Only install files you trust. If needed, allow installation from your browser temporarily, then turn it off. Don’t bypass safety warnings.
 3. **Shiguang:** tap **Add photos** in Overview, then add a Shiguang widget from your launcher; Frames, Studio and Settings are in the other tabs. **Xuke:** give it a few samples to calculate an estimate. **Breath:** check the live preview in Overview, then start the service; Effects, Rules and Settings are in the other tabs. Open **Sensitive apps → Enable usage access** for automatic avoidance. Until granted, global effects are paused by default; you can disable auto avoidance and pause manually instead. **Pulse:** connect Codex or DeepSeek and enable only the display surfaces you need. **Liujian:** start with Save current to store clipboard text manually (no Shizuku needed); for auto-record, follow the prompt to grant Shizuku, allow notifications and start the service. The floating panel needs Display over other apps, and the paste keyboard must be enabled in the system keyboard list.
 4. Install updates over the existing app. If Android reports a signature mismatch, report it before uninstalling or clearing data.
@@ -125,7 +125,7 @@ Current releases focus on the six 2.0 apps; next is an interaction rewrite under
 | Lingjing, Suijing, Fuyu, Maibo, Beimian, Lulu Universe | Exploring, may change |
 | Local AI | Local experiment, not a standalone app |
 
-[Full roadmap](https://chimera-apps.pages.dev/en/roadmap) · [Discussions](https://github.com/513131lss/Chimera-Apps/discussions)
+[Full roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html) · [Discussions](https://github.com/513131lss/Chimera-Apps/discussions)
 
 ## Tell me how it works on your phone
 
