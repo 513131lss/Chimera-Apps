@@ -4,7 +4,7 @@
 
 # Chimera Apps · 给折叠屏做的 Android 小工具
 
-**简体中文** · [English](README.en.md)　｜　[官网](https://513131lss.github.io/Chimera-Apps/) · [安全与隐私](https://513131lss.github.io/Chimera-Apps/trust.html) · [更新记录](https://513131lss.github.io/Chimera-Apps/updates.html) · [开发路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html) · [Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html) · [反馈](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
+**简体中文** · [English](README.en.md)　｜　[官网](https://chimera-apps.pages.dev/) · [安全与隐私](https://chimera-apps.pages.dev/trust) · [更新记录](https://chimera-apps.pages.dev/updates) · [开发路线图](https://chimera-apps.pages.dev/roadmap) · [Shizuku 说明](https://chimera-apps.pages.dev/shizuku) · [反馈](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
 
 换了 OPPO Find N6 之后，我想让桌面上的相框各放各的照片，想知道照现在的用法还能撑多久，也想让内外屏亮起不同颜色的呼吸灯。后来还想把 Codex 和 DeepSeek 的额度与余额放在一起看，也想要一个能翻看的剪贴板历史，还想让展开后的内屏控制外屏展示。于是我借助 AI 做了这些小工具，并把它们统一到了同一套 Material 3 设计语言。
 
@@ -22,7 +22,7 @@
 | **屏幕呼吸 2.0** Breath · 屏幕边缘灯 | 八种光效与内外屏独立计划；保留 1.6 敏感应用避让与一键暂停，四 Tab 新界面。 | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **留剪 2.0** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四区；记录纯文字并全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.0/Liujian-2.0.apk) | Android 13 |
 
-[📖 拾光相框详情](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Chimera-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Chimera-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)　·　[📖 内外屏联动详情](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
+[📖 拾光相框详情](https://chimera-apps.pages.dev/apps/shiguang)　·　[📖 实时续航详情](https://chimera-apps.pages.dev/apps/xuke)　·　[📖 余量查询详情](https://chimera-apps.pages.dev/apps/pulse)　·　[📖 屏幕呼吸详情](https://chimera-apps.pages.dev/apps/breath)　·　[📖 留剪详情](https://chimera-apps.pages.dev/apps/liujian)　·　[📖 内外屏联动详情](https://chimera-apps.pages.dev/apps/neiwai)　·　[🛠 Shizuku 说明](https://chimera-apps.pages.dev/shizuku)
 
 发布说明：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[余量查询 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.0)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[留剪 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.0)　·　[内外屏联动 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.0)
 
@@ -52,12 +52,12 @@
 
 以上按公开 APK 的 AndroidManifest 核对。拾光相框、实时续航、屏幕呼吸、留剪、内外屏联动不声明网络权限；余量查询只连接你主动连接的 OpenAI / ChatGPT 与 DeepSeek 官方接口，凭据由本机 Keystore 加密保存，不经过自建服务器，不含广告 SDK 或使用统计。系统、照片选择器、浏览器和 GitHub 自身联网不属于这些 App 的权限。
 
-- [安全与隐私详情](https://513131lss.github.io/Chimera-Apps/trust.html)
-- [用浏览器本地校验 APK](https://513131lss.github.io/Chimera-Apps/trust.html#verify)：哈希在浏览器中用 Web Crypto 计算，文件不会上传。
+- [安全与隐私详情](https://chimera-apps.pages.dev/trust)
+- [用浏览器本地校验 APK](https://chimera-apps.pages.dev/trust#verify)：哈希在浏览器中用 Web Crypto 计算，文件不会上传。
 - [完整隐私说明（中文）](PRIVACY.md) · [English](PRIVACY.en.md)
-- 留剪 2.0 的公开 APK 共 5 项权限（Shizuku 权限 1 项，仅自动记录使用；另有悬浮窗、前台服务 ×2、通知），无 INTERNET，也不依赖无障碍。历史存本机 SQLite，正文用 Android Keystore 的 AES-256-GCM 加密，不备份，卸载或清除数据会丢失；隐私限制已按用户要求全部关闭，详见[留剪详情页](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)。
-- 内外屏联动 2.0 的公开 APK 共 5 项权限（Shizuku 仅双屏展示；前台服务 ×2、通知、WAKE_LOCK 仅后台保持时使用），无 INTERNET；本地画框、签名与工坊方案只在本机，详见[内外屏联动详情页](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)。
-- [Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)：留剪的自动记录可选 Shizuku；内外屏联动的双屏展示必须使用 Shizuku，没有它无法开启双屏；均可随时停止与撤销。
+- 留剪 2.0 的公开 APK 共 5 项权限（Shizuku 权限 1 项，仅自动记录使用；另有悬浮窗、前台服务 ×2、通知），无 INTERNET，也不依赖无障碍。历史存本机 SQLite，正文用 Android Keystore 的 AES-256-GCM 加密，不备份，卸载或清除数据会丢失；隐私限制已按用户要求全部关闭，详见[留剪详情页](https://chimera-apps.pages.dev/apps/liujian)。
+- 内外屏联动 2.0 的公开 APK 共 5 项权限（Shizuku 仅双屏展示；前台服务 ×2、通知、WAKE_LOCK 仅后台保持时使用），无 INTERNET；本地画框、签名与工坊方案只在本机，详见[内外屏联动详情页](https://chimera-apps.pages.dev/apps/neiwai)。
+- [Shizuku 说明](https://chimera-apps.pages.dev/shizuku)：留剪的自动记录可选 Shizuku；内外屏联动的双屏展示必须使用 Shizuku，没有它无法开启双屏；均可随时停止与撤销。
 - 屏幕呼吸 2.0 保留 1.6 新增的可选使用情况访问，仅在本机判断应用可见状态，不保存使用历史或读取页面内容。权限按需授予，可在应用内停止服务，或在系统设置撤销悬浮窗、通知使用权等授权。使用敏感权限前请先读说明，不要为了试用而盲目全部允许。
 
 ## Shizuku 说明
@@ -78,11 +78,11 @@
 - 不授权 Shizuku 也能正常安装和使用留剪的其他功能；留剪没有 INTERNET 权限，不收集也不上传。
 - 内外屏联动的双屏展示在「概览」点「停止双屏」即可停止，授权可在系统 Shizuku App 中撤销；撤销后无法再开启双屏。
 - 在系统 Shizuku App 的「已授权应用」里撤销，或在留剪里停止记录；卸载留剪即移除它的用户服务。
-- 完整说明：[官网 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
+- 完整说明：[官网 Shizuku 说明](https://chimera-apps.pages.dev/shizuku)
 
 ## 第一次用
 
-1. 从上方链接或[官网](https://513131lss.github.io/Chimera-Apps/)下载 APK。只装需要的应用，展开 Release 的 **Assets**；GitHub 自动生成的 Source code 压缩包不是安装包。
+1. 从上方链接或[官网](https://chimera-apps.pages.dev/)下载 APK。只装需要的应用，展开 Release 的 **Assets**；GitHub 自动生成的 Source code 压缩包不是安装包。
 2. 核对文件名称与 SHA-256。确认来源可信后再安装。若系统要求，只给本次下载所用应用开启安装权限，装完可关闭。不要跳过安全警告。
 3. **拾光相框**：在概览点「添加照片」，再长按桌面空白处添加拾光相框组件；画框、工坊、设置可在底部或侧栏切换。**实时续航**：打开后等几次采样，负载突变时给估算一点时间。**屏幕呼吸**：先在概览看实时预览，满意后再按需授权并启动服务；光效、规则与设置分在另外三个 Tab。自动避让需在 **敏感应用避让 → 开启使用情况访问** 手动授权；默认未授权时暂停全局灯效，也可关闭自动模式改用手动暂停。**余量查询**：连接 Codex 或 DeepSeek 账户，先只开需要的通知、悬浮窗或桌面组件。**留剪**：先点「存入当前」手动收录剪贴板文字（不需要 Shizuku）；要自动记录再按提示授权 Shizuku、允许通知并开启服务。悬浮窗需要「显示在其他应用上层」，粘贴键盘需在系统输入法列表里启用。
 4. 更新时选择相同签名的新版本覆盖安装。遇到签名冲突请先反馈，不要直接卸载或清数据。
@@ -124,7 +124,7 @@
 | 灵境、随境、浮屿、脉搏、背面、噜噜宇宙 | 探索中，可能有变化 |
 | 本地 AI | 已有本机实验（非独立 App） |
 
-[查看完整路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html) · [讨论区](https://github.com/513131lss/Chimera-Apps/discussions)
+[查看完整路线图](https://chimera-apps.pages.dev/roadmap) · [讨论区](https://github.com/513131lss/Chimera-Apps/discussions)
 
 ## 一起试试
 
