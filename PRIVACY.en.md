@@ -4,7 +4,7 @@
 
 This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0 and Pulse (余量查询) 2.0. Shiguang, Xuke and Breath declare no Android `INTERNET` permission; Pulse needs network access to query the Codex or DeepSeek accounts you connect yourself. This does not cover network activity by Android, photo providers, GitHub or other apps.
 
-## Shiguang · 拾光
+## Shiguang · 拾光相框
 
 Photos you select are used for local frames, widgets and wallpaper. Treat imported photos as copies: deleting the original may not remove an imported copy. Consider who can see your home screen. If you separately install a compatible version of Duet (双映), that companion app can read frame content through the integration for display. Duet is not part of this release. Recent versions of Duet can keep a separate copy via manual sync. Deleting a photo in Shiguang does not delete a copy in Duet.
 
