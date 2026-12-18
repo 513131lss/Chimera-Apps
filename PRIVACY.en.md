@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.0 makes Shizuku optional; core dual display in Neiwai Link 2.0 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.0 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -36,7 +36,7 @@ Liujian asks for five permissions in total: the Shizuku grant (auto-record only)
 
 ## Neiwai Link · 内外屏联动
 
-Neiwai Link 2.0 (formerly Duet) does not go online, collect or upload. Outer-screen photo copies (synced manually from Shiguang or picked from the system album), studio handwritten signatures, text and layouts are stored only in the app’s own storage and are not backed up; uninstalling or clearing data deletes them, so keep your originals. Manual sync with Shiguang happens only when you trigger it and copies only frames and related settings; deleting on one side does not affect the other. Outer-screen text-board content only lasts until you close the app and is never written to storage.
+Neiwai Link 2.4 (formerly Duet) does not go online, collect or upload. Outer-screen photo copies (synced manually from Shiguang or picked from the system album), studio handwritten signatures, text and layouts are stored only in the app’s own storage and are not backed up; uninstalling or clearing data deletes them, so keep your originals. Manual sync with Shiguang happens only when you trigger it and copies only frames and related settings; deleting on one side does not affect the other. Outer-screen text-board content only lasts until you close the app and is never written to storage.
 
 Neiwai Link asks for five permissions in total: the Shizuku grant (dual display only: lighting the outer screen, keeping the dual-screen session running and isolating outer-screen touches), running in the background (only during background hold, with a permanent notice in the notification shade), sending notifications (ongoing notification and Stop action during background hold), and keeping the screen on (only during a background-held dual-display session). Shizuku is required here: without it dual display cannot start and the app is barely usable.
 
@@ -44,7 +44,7 @@ Neiwai Link asks for five permissions in total: the Shizuku grant (dual display 
 
 ## Shizuku
 
-Auto-record in Liujian 2.0 makes Shizuku optional (Shiguang, Xuke, Pulse and Breath do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.0 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
+Auto-record in Liujian 2.0 makes Shizuku optional (Shiguang, Xuke, Pulse and Breath do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
 
 ## Background activity and removal
 

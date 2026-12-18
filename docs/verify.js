@@ -5,9 +5,10 @@
     "3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6":"Pulse-2.0.apk",
     "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0":"Breath-2.0.apk",
     "3592d67b0694121282a3a8651f0dee8e0d620f5194a93dfdf315945aae8fb471":"Liujian-2.1.apk",
-    "ac5ac0b9bec983db457c5a46e5c50c439fa5c5b187f93342164803388e1c6319":"Duet-2.0.apk"
+    "6d7dbfe8f73999149b6aeda2cc87e326f97326b8402499da4259f79cf034fd9a":"Duet-2.4.apk"
   };
   const legacyHashes = {
+    "ac5ac0b9bec983db457c5a46e5c50c439fa5c5b187f93342164803388e1c6319":"Duet-2.0.apk",
     "7e613f1cef9f5bfd176f0e040200a44d624c39e7461e3dbc70170599ede50f84":"Liujian-2.0.apk",
     "3992792bea75230456cd0a2c20d1c05cfada7a08a9d9c592526182de09624681":"Breath-1.6.apk",
     "600b5efdb330de7925965a9871a50d290205a4538928131d250e98ba4d28f678":"Shiguang-1.11.apk",
@@ -24,7 +25,7 @@
     error: 'Could not read this file. Please select the downloaded APK again.',
     good: (name) => '✓ Matches the official SHA-256 for ' + name + '. Calculated locally in your browser; nothing was uploaded.',
     other: (name) => 'The bytes match the current official ' + name + ', but the file name is different. Make sure it is the file you intended to check. Checked locally.',
-    legacy: (name) => 'The SHA-256 matches the older official ' + name + ', not a current 2.0 build. We recommend updating. Checked locally; nothing was uploaded.',
+    legacy: (name) => 'The SHA-256 matches the older official ' + name + ', not a current build. We recommend updating. Checked locally; nothing was uploaded.',
     renamedLegacy: ' The file name is different from the original APK name.',
     bad: 'This file does not match any APK supported by this verifier. Check the version and source. Do not bypass Android safety warnings; consider downloading it again from the official release.',
     readinghash: 'File SHA-256: '
@@ -34,7 +35,7 @@
     error: '无法读取这个文件，请重新选择下载的 APK。',
     good: (name) => '✓ 与 ' + name + ' 的官方 SHA-256 一致。哈希在浏览器本地计算，文件没有上传。',
     other: (name) => '文件内容与当前官方 ' + name + ' 一致，但文件名称不同。请确认这是你想检查的文件。校验全程在本机完成。',
-    legacy: (name) => 'SHA-256 与官方旧版 ' + name + ' 一致，并非当前 2.0 版本。建议更新至 2.0。校验全程在本机完成，文件没有上传。',
+    legacy: (name) => 'SHA-256 与官方旧版 ' + name + ' 一致，并非当前版本，建议更新。校验全程在本机完成，文件没有上传。',
     renamedLegacy: ' 文件名称与原始 APK 名称不同。',
     bad: '这个文件与本校验器支持的安装包均不匹配。请核对版本和来源，不要绕过系统安全警告，建议从官方发布页重新下载。',
     readinghash: '文件 SHA-256：'
