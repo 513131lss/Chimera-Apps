@@ -3,7 +3,8 @@
     "f5233926b3318483047475cf3007fcbe02ef81a3b0de268f18c315801807b2ab":"Shiguang-2.0.apk",
     "080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924":"Xuke-2.0.apk",
     "3dc8e089883e659f3cec4bbe9d714b44dd743d7a28ff2575e6c7603c3b3cf2a6":"Pulse-2.0.apk",
-    "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0":"Breath-2.0.apk"
+    "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0":"Breath-2.0.apk",
+    "7e613f1cef9f5bfd176f0e040200a44d624c39e7461e3dbc70170599ede50f84":"Liujian-2.0.apk"
   };
   const legacyHashes = {
     "3992792bea75230456cd0a2c20d1c05cfada7a08a9d9c592526182de09624681":"Breath-1.6.apk",

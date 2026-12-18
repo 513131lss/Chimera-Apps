@@ -3,4 +3,11 @@
 /* Preview 03: preserve the source aspect ratio, including narrow cover displays. */
 .m3launch{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px;padding:28px;background:var(--soft);border-radius:var(--radius);margin:24px 0}.m3launch>*{min-width:0}.m3launch img{width:100%;height:auto;display:block;border-radius:18px}.m3launch p,.m3launch h2,#screens p{margin:10px 0 15px}.m3label{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:1.3px}.xgallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.xgallery figure{margin:0;padding:12px;border:1px solid var(--line);border-radius:20px;background:var(--surf)}.xgallery a{display:grid;place-items:center;background:var(--soft);border-radius:13px;aspect-ratio:1/1.1;overflow:hidden}.xgallery img{display:block;height:100%;width:100%;min-height:0;object-fit:contain}.xgallery figcaption{margin-top:10px;line-height:1.5;color:var(--muted);font-size:14px}.xgallery figure:nth-last-child(-n+2) a{aspect-ratio:1/1.45}.roadline .pill,.group .pill{white-space:normal;text-align:center}
 @media(max-width:780px){.m3launch{grid-template-columns:1fr;padding:20px;gap:16px}.xgallery{grid-template-columns:repeat(2,minmax(0,1fr))}.xgallery figure:first-child{grid-column:1/-1}.xgallery figure{padding:8px}.xgallery figcaption{font-size:12px}}
+/* Five 2.0 apps on the Chinese home page: keep equal columns without a new framework. */
+.quick-5{grid-template-columns:repeat(5,1fr)}
+.cards-5{grid-template-columns:repeat(3,1fr)}
+@media(max-width:920px){.cards-5{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.quick-5{grid-template-columns:repeat(3,1fr)}.cards-5{grid-template-columns:1fr}}
+/* Five nav links (added Shizuku) on narrow screens: logo and language first, links on their own row. */
+@media(max-width:700px){.top{flex-wrap:wrap;row-gap:7px;padding:8px 0}.lang{margin-left:auto}.navlinks{order:3;flex-basis:100%;margin-left:0;flex-wrap:wrap;justify-content:flex-start;gap:6px 14px}.navlinks a{white-space:nowrap}}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
