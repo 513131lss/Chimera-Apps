@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.4, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.11 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.4, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.12 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -44,7 +44,7 @@ Neiwai Link asks for five permissions in total: the Shizuku grant (dual display 
 
 ## Lulu · 噜噜桌宠
 
-Lulu 1.9.11 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
+Lulu 1.9.12 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
 
 The app asks for five permissions: drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and an optional check after restart.
 
