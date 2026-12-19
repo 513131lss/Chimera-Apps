@@ -9,89 +9,89 @@
       "id": "shiguang",
       "name": "拾光相框 / Shiguang",
       "package": "studio.sola.frame",
-      "version": "2.0",
-      "versionCode": 13,
-      "tag": "shiguang-2.0",
-      "apk": "Shiguang-2.0.apk",
-      "sha256": "f5233926b3318483047475cf3007fcbe02ef81a3b0de268f18c315801807b2ab",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk"
+      "version": "2.1",
+      "versionCode": 14,
+      "tag": "shiguang-2.1",
+      "apk": "Shiguang-2.1.apk",
+      "sha256": "08238f1e33fd4eda666d23031cafbd104985e0f0de78b2f5a37580d0177a71e7",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.1/Shiguang-2.1.apk"
     },
     {
       "id": "xuke",
       "name": "实时续航 / Xuke",
       "package": "studio.sola.xuke",
-      "version": "2.0",
-      "versionCode": 7,
-      "tag": "preview-03",
-      "apk": "Xuke-2.0.apk",
-      "sha256": "080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/Xuke-2.0.apk"
+      "version": "2.1",
+      "versionCode": 8,
+      "tag": "xuke-2.1",
+      "apk": "Xuke-2.1.apk",
+      "sha256": "a5a979b10f9c3549ad9c5fa7eeae8e7b54c846d2c28872c5fecb32b6a8f61824",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.1/Xuke-2.1.apk"
     },
     {
       "id": "pulse",
       "name": "余量查询 / Pulse",
       "package": "studio.sola.pulse",
-      "version": "2.4",
-      "versionCode": 23,
-      "tag": "pulse-2.4",
-      "apk": "Pulse-2.4.apk",
-      "sha256": "33aa45bc9a8806fdb2d7c39e7836e9a516e245af2ba55a131f26f185d73e77e8",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/Pulse-2.4.apk"
+      "version": "2.5",
+      "versionCode": 24,
+      "tag": "pulse-2.5",
+      "apk": "Pulse-2.5.apk",
+      "sha256": "410443cef6c21dc63c39623fe6f8dfcef68f77802a690bac788fc60d2d08a34b",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.5/Pulse-2.5.apk"
     },
     {
       "id": "breath",
       "name": "屏幕呼吸 / Breath",
       "package": "studio.sola.breath",
-      "version": "2.0",
-      "versionCode": 8,
-      "tag": "breath-2.0",
-      "apk": "Breath-2.0.apk",
-      "sha256": "571eb891b41fc1f367df3ce11c224f102a0ca5d9d7860af27182ddc9d45e5cc0",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk"
+      "version": "2.1",
+      "versionCode": 9,
+      "tag": "breath-2.1",
+      "apk": "Breath-2.1.apk",
+      "sha256": "0792e43a7b0f00ce855b8ffbd15aaeedabd1142380e92807525a419e0e89bc65",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.1/Breath-2.1.apk"
     },
     {
       "id": "liujian",
       "name": "留剪 / Clip",
       "package": "studio.sola.clip",
-      "version": "2.1",
-      "versionCode": 7,
-      "tag": "liujian-2.1",
-      "apk": "Liujian-2.1.apk",
-      "sha256": "3592d67b0694121282a3a8651f0dee8e0d620f5194a93dfdf315945aae8fb471",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/Liujian-2.1.apk"
+      "version": "2.2",
+      "versionCode": 8,
+      "tag": "liujian-2.2",
+      "apk": "Liujian-2.2.apk",
+      "sha256": "d9436e04c00e29c4883954d6d01bc9669dd01692af90e2ae41f2646f60dbd70e",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.2/Liujian-2.2.apk"
     },
     {
       "id": "neiwai",
       "name": "内外屏联动 / Neiwai Link",
       "package": "studio.sola.duet",
-      "version": "2.4",
-      "versionCode": 20,
-      "tag": "neiwai-2.4",
-      "apk": "Duet-2.4.apk",
-      "sha256": "6d7dbfe8f73999149b6aeda2cc87e326f97326b8402499da4259f79cf034fd9a",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/Duet-2.4.apk"
+      "version": "2.5",
+      "versionCode": 21,
+      "tag": "neiwai-2.5",
+      "apk": "Duet-2.5.apk",
+      "sha256": "4d844ce75c5bc7aba216f5e8b3dffe054695b7770429e72639f745fbb5c9c63f",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.5/Duet-2.5.apk"
     },
     {
       "id": "lulu",
       "name": "噜噜桌宠 / Lulu",
       "package": "studio.sola.lulu",
-      "version": "1.9.12",
-      "versionCode": 22,
-      "tag": "lulu-1.9.12",
-      "apk": "Lulu-1.9.12.apk",
-      "sha256": "0b737800a7fba7b8fab9b4b5338b9cf5b85f15b8178d47c9f8ecaadc576dd057",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.12/Lulu-1.9.12.apk"
+      "version": "1.9.13",
+      "versionCode": 23,
+      "tag": "lulu-1.9.13",
+      "apk": "Lulu-1.9.13.apk",
+      "sha256": "2e1e425f801c8347a8ce5cc0fc143d074c8f5245e1f3953c0e869334c4af84d6",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.13/Lulu-1.9.13.apk"
     },
     {
       "id": "foldlog",
       "name": "折记 / FoldLog",
       "package": "studio.sola.foldlog",
-      "version": "2.4",
-      "versionCode": 6,
-      "tag": "foldlog-2.4",
-      "apk": "FoldLog-2.4.apk",
-      "sha256": "e93f5c1aa5d0c7c8ad9fab6805fdc56a363205a7334eb34ee47cb7be68de614d",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk"
+      "version": "2.5",
+      "versionCode": 7,
+      "tag": "foldlog-2.5",
+      "apk": "FoldLog-2.5.apk",
+      "sha256": "65d2c9e3f3b21b3364c7326934026dccad2270c32932d0783894a28b2cfcc104",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.5/FoldLog-2.5.apk"
     }
   ]
 }
