@@ -53,12 +53,12 @@
       "id": "liujian",
       "name": "留剪 / Clip",
       "package": "studio.sola.clip",
-      "version": "2.2",
-      "versionCode": 8,
-      "tag": "liujian-2.2",
-      "apk": "Liujian-2.2.apk",
-      "sha256": "d9436e04c00e29c4883954d6d01bc9669dd01692af90e2ae41f2646f60dbd70e",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.2/Liujian-2.2.apk"
+      "version": "2.5",
+      "versionCode": 11,
+      "tag": "liujian-2.5",
+      "apk": "Liujian-2.5.apk",
+      "sha256": "b8c00fe74dba606752edf42ea6ca9e5e78b1a6fd32b9b858ccfec4696ddfc0bb",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.5/Liujian-2.5.apk"
     },
     {
       "id": "neiwai",
