@@ -1,7 +1,16 @@
 (() => {
   const hashes = {
-    "e5252b7b7679cf5a52f7576ccb5e0cd1f279008f73477a8e657f35dde1591339":"Portal-2.0.apk",
     "08238f1e33fd4eda666d23031cafbd104985e0f0de78b2f5a37580d0177a71e7":"Shiguang-2.1.apk",
+    "bae23ca1600ed3cf192d96c3b1d95461e6edcde369eb798bbbbcf31fa29ee873":"Xuke-2.2.apk",
+    "95496ff50173f80719957452c75cdfbfb12459278bad84419f6aa6c1f47f59b6":"Pulse-2.6.apk",
+    "eada55c8e0a0dc42402e712b18f6c8ee907e96c3a9343a7574ca18d559c547a6":"Breath-2.2.apk",
+    "682beaa725e5f15297249beaf5ece4753f6312aa0e6016a41918ff48697c5c1f":"Liujian-2.6.apk",
+    "ff1c06c4511303f1c7659a336b6fa9073a685eac7d41ebeee028f945272364ec":"Duet-2.6.apk",
+    "a5185b4d25df24f4bae89327f1de6ac10c231a3d25b6a0d376a9a9f7a7e3e787":"Lulu-2.1.apk",
+    "a5f44cb056a56e427798327a12b2bd03d8edd6711568cd8d9cd39f7e75be5184":"FoldLog-2.12.apk",
+    "0c3c692cbff2df2378ea8f612a2b9168648e1df12d022f146dbc6a0fae49edfa":"Portal-2.1.apk",
+  };
+  const legacyHashes = {
     "a5a979b10f9c3549ad9c5fa7eeae8e7b54c846d2c28872c5fecb32b6a8f61824":"Xuke-2.1.apk",
     "410443cef6c21dc63c39623fe6f8dfcef68f77802a690bac788fc60d2d08a34b":"Pulse-2.5.apk",
     "0792e43a7b0f00ce855b8ffbd15aaeedabd1142380e92807525a419e0e89bc65":"Breath-2.1.apk",
@@ -9,8 +18,7 @@
     "4d844ce75c5bc7aba216f5e8b3dffe054695b7770429e72639f745fbb5c9c63f":"Duet-2.5.apk",
     "7002420d9228bf8dfc1f9a50354abe4f6437ddf6965d3180b1637216b3062ff6":"Lulu-2.0.apk",
     "65d2c9e3f3b21b3364c7326934026dccad2270c32932d0783894a28b2cfcc104":"FoldLog-2.5.apk",
-  };
-  const legacyHashes = {
+    "e5252b7b7679cf5a52f7576ccb5e0cd1f279008f73477a8e657f35dde1591339":"Portal-2.0.apk",
     "d9436e04c00e29c4883954d6d01bc9669dd01692af90e2ae41f2646f60dbd70e":"Liujian-2.2.apk",
     "abc25cf9ce4125164d7115855641b7a6bc58997d63424c8484cfd4dfcacaa164":"Lulu-1.9.22.apk",
     "a270639001a961623faff46bb42960582976f71a2b7e0f894dcaf560b2451bb2":"Lulu-1.9.21.apk",
