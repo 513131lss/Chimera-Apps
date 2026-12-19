@@ -3,7 +3,9 @@ name: 试用反馈 / Feedback
 about: 告诉我你的机型、体验或想法 / Share your experience
 ---
 
-<!-- 这里公开可见，请勿提交个人照片、通知内容、账号或完整日志。 Public issue: no private photos, messages, account details or full logs. -->
+> 这是公开反馈。请勿上传账号、密钥、个人照片、聊天或通知内容、完整日志。截图请先遮住个人信息。
+>
+> This issue is public. Do not post account details, keys, private photos, messages, notifications or full logs. Hide personal information in screenshots before sharing.
 
 - 应用和版本 / App and version:
 - 手机型号 / 系统版本 / Device and OS:
