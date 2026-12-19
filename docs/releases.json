@@ -92,6 +92,17 @@
       "apk": "FoldLog-2.5.apk",
       "sha256": "65d2c9e3f3b21b3364c7326934026dccad2270c32932d0783894a28b2cfcc104",
       "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.5/FoldLog-2.5.apk"
+    },
+    {
+      "id": "portal",
+      "name": "任意门 / Portal",
+      "package": "studio.sola.portal",
+      "version": "2.0",
+      "versionCode": 2,
+      "tag": "portal-2.0",
+      "apk": "Portal-2.0.apk",
+      "sha256": "e5252b7b7679cf5a52f7576ccb5e0cd1f279008f73477a8e657f35dde1591339",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.0/Portal-2.0.apk"
     }
   ]
 }
