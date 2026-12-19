@@ -67,7 +67,7 @@ A foreground service is used while logging. Sending notifications shows its runn
 
 JSON and CSV exports are only created when you choose to export, using a destination you select. These files can contain personal activity history; take care before sharing them. Clearing app data or uninstalling removes the app's local data, but exported copies must be managed separately. See the [FoldLog guide](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html).
 
-Settings adds a widget refresh interval (60 minutes by default, presets or a custom 5–1440 minutes); inexact scheduling means Android may delay refreshes. No new permissions.
+Settings adds a widget refresh interval (60 minutes by default, presets or a custom 5–1440 minutes); inexact scheduling means Android may delay refreshes. No new permissions. The existing installed-app listing permission is used for the Apps page and status widget; optional Shizuku shows the background-app list and memory on-device.
 
 ## Portal · 任意门
 
