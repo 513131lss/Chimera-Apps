@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.4, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.6 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.4, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.11 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -44,20 +44,22 @@ Neiwai Link asks for five permissions in total: the Shizuku grant (dual display 
 
 ## Lulu · 噜噜桌宠
 
-Lulu 1.9.6 supports Android 11 or later and currently has a Chinese interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
+Lulu 1.9.11 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
 
-The app asks for five permissions: drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and an optional check after restart. You can hide the original bar under the pet and still open the menu from its notification.
+The app asks for five permissions: drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and an optional check after restart.
 
 There are also two independent, optional accessibility services that you must enable yourself in Android Settings. Neither is needed for ordinary pet play.
 
-- **Full-colour touch-through:** keeps the pet in full colour while letting your taps pass through to the app underneath. It does not read screen content or perform gestures.
+- **Full-colour touch-through:** The bar under Lulu is gone. Use the notification for the menu, or enable long press and single-touch replay in Schedule. The optional full-colour service can now perform gestures without reading or capturing the screen. Replay is off by default. When enabled, taps and swipes are replayed on release. Multi-touch is not forwarded. Replay can cause delays, unintended taps or interrupted gestures. Turn it off before sensitive tasks.
+
+Media playback, battery level, temperature, shake and hinge angle can trigger reactions locally. Keyboard avoidance uses the position of the keyboard window. Artwork matching and companion statistics stay on the device.
 - **Screen-aware responses:** only while enabled and in apps you have selected, reads visible text on screen and matches it to response rules on your device. It does not take screenshots, act on your behalf, store the original text it reads, or upload anything. Sensitive-screen detection is limited and cannot guarantee that sensitive content is avoided. Avoid selecting private apps such as messaging, password managers and payment apps; turn this feature off when not needed.
 
 Revoke either grant separately under Android Settings → Accessibility → Installed services (names may vary by device). Ordinary pet play still works. See the [Lulu guide](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html).
 
 ## FoldLog · 折记
 
-FoldLog 2.4 (`studio.sola.foldlog`) supports Android 9 or later. It does not need an account, network access, storage permissions, accessibility services or Shizuku. It can optionally use Usage access: only when you choose to import system history will it read the usage summaries and recent events Android stores on this device, and it keeps only device-level durations and counts (interactive / non-interactive, locked / unlocked), never other app names or content. Logging works without the grant, and imported snapshots stay viewable and deletable after you revoke it. A battery-history summary file you pick through the system file picker can be imported as well.
+FoldLog 2.4 (`studio.sola.foldlog`) supports Android 9 or later. It does not need an account, network access, storage permissions, accessibility services or Shizuku. It can optionally use Usage access: only when you choose to import system history will it read the usage summaries and recent events Android stores on this device, and it keeps only device-level durations and counts (interactive / non-interactive, locked / unlocked), never other app names or content. Logging works without the grant, and imported snapshots stay viewable and deletable after you revoke it. A battery-history summary file you pick through the system file picker can be imported as well. It can optionally use Usage access: only when you choose to import system history will it read the usage summaries and recent events Android stores on this device, and it keeps only device-level durations and counts (interactive / non-interactive, locked / unlocked), never other app names or content. Logging works without the grant, and imported snapshots stay viewable and deletable after you revoke it. A battery-history summary file you pick through the system file picker can be imported as well.
 
 The app keeps display-state history recognised by Android on your device, along with related times, a manually entered activation date and any undated history. Display time means time recognised by Android, not actual hardware panel on-time; on unsupported devices the state is unknown. Startup has been verified, but Android may interrupt logging, and uninterrupted background operation or accuracy on every device cannot be guaranteed.
 

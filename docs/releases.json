@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "channel": "preview",
   "repository": "513131lss/Chimera-Apps",
   "policy": "Current downloads and their SHA-256 for each app. Older releases are kept in Releases history.",
@@ -75,12 +75,12 @@
       "id": "lulu",
       "name": "噜噜桌宠 / Lulu",
       "package": "studio.sola.lulu",
-      "version": "1.9.6",
-      "versionCode": 16,
-      "tag": "lulu-1.9.6",
-      "apk": "Lulu-1.9.6.apk",
-      "sha256": "8d57a52a4c17b2c8854d518b4bb3ecc8cbb88ccea4a3c0822afb938410019e4c",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/Lulu-1.9.6.apk"
+      "version": "1.9.11",
+      "versionCode": 21,
+      "tag": "lulu-1.9.11",
+      "apk": "Lulu-1.9.11.apk",
+      "sha256": "a8b0e64bd792dde36f822fc4017e27e055ad0cccf20889c577d45ba2f42ea3d9",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/Lulu-1.9.11.apk"
     },
     {
       "id": "foldlog",
