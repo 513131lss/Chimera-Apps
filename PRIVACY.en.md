@@ -44,7 +44,7 @@ Neiwai Link asks for seven permissions in total: Internet and install-unknown-ap
 
 ## Lulu · 噜噜桌宠
 
-Lulu 1.9.22 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
+Lulu 2.0 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
 
 The app asks for seven permissions: Internet and install-unknown-apps (Check for updates only), drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and an optional check after restart.
 
