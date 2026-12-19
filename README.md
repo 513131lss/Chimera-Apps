@@ -18,7 +18,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | **屏幕呼吸 2.0** Breath · 屏幕边缘灯 | 八种光效与内外屏独立计划；保留敏感应用避让与一键暂停，新界面。 | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **留剪 2.1** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四个分区；记录文字并支持全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.1.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/Liujian-2.1.apk) | Android 13 |
 | **内外屏联动 2.4** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个分区；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、避免外屏误触与切出继续展示。原名双映。 | [Duet-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/Duet-2.4.apk) | Android 13 |
-| **噜噜桌宠 1.9.11** · 桌宠陪伴 | 固定喜欢的造型或自动轮播九款专属动作。支持自定义图片、贴边巡逻和专注计时，离线使用。 | [Lulu-1.9.11.apk](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/Lulu-1.9.11.apk) | Android 11 |
+| **噜噜桌宠 1.9.11** Lulu · 桌宠陪伴 | 固定喜欢的造型或自动轮播九款专属动作。支持自定义图片、贴边巡逻和专注计时，离线使用。 | [Lulu-1.9.11.apk](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/Lulu-1.9.11.apk) | Android 11 |
 | **折记 2.4** FoldLog · 屏幕时长记录 | 记录系统识别的屏幕状态与时长；可导入手机里已有的系统使用历史，与折记记录合并成一套统计（今天 / 7 天 / 30 天 / 年度 / 全部，四类屏幕）；可手动填写启用日期，按需导出 JSON / CSV。不联网，不需要 Shizuku。 | [FoldLog-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk) | Android 9 |
 
 [📖 拾光相框详情](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Chimera-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Chimera-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)　·　[📖 内外屏联动详情](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)　·　[📖 折记详情](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
@@ -32,6 +32,14 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | ![拾光相框 2.0 画框页](docs/assets/shiguang20-frames.jpg) | ![实时续航 2.0 电池页](docs/assets/xuke20-battery.jpg) | ![余量查询 2.4 工坊页](docs/assets/pulse20-studio.jpg) | ![屏幕呼吸 2.0 光效页](docs/assets/breath20-studio.jpg) | ![留剪 2.1 悬浮窗设置页](docs/assets/liujian20-floating.jpg) | ![内外屏联动 2.4 画板页](docs/assets/neiwai20-board.jpg) |
 
 以上均为界面示意图：拾光相框的山景、实时续航与余量查询的数值、屏幕呼吸的光效、留剪的链接 / 命令 / 验证码、内外屏联动的状态与时间都是示例数据，不是实机截图。更多预览见各自官网详情页。
+
+| 噜噜桌宠 1.9.11 · 形象与动作 | 折记 2.4 · 今日 |
+|:---:|:---:|
+| ![噜噜桌宠 1.9.11 多姿势等高示意](docs/assets/lulu-poses.jpg) | ![折记 2.4 今日页，示例数据](docs/assets/foldlog22-today.jpg) |
+| **噜噜桌宠 1.9.11 · 悬浮效果** | **折记 2.4 · 激活以来** |
+| ![噜噜桌宠 1.9.11 悬浮桌宠效果示意](docs/assets/lulu-cover.jpg) | ![折记 2.4 激活以来，示例数据](docs/assets/foldlog22-lifetime.jpg) |
+
+噜噜素材示意与折记示例记录为模拟内容，不是实机截图。
 
 校验文件：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)　·　[噜噜桌宠 1.9.11](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/SHA256SUMS.txt)　·　[折记 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/SHA256SUMS.txt)（各款安装包通过对应发布标签下载）
 
