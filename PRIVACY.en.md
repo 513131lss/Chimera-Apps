@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.0 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -26,13 +26,13 @@ Pulse shows Codex usage and DeepSeek balance for accounts you connect. It needs 
 
 ## Liujian · 留剪 Clip
 
-Liujian 2.0 records **text only** that you select or newly copy or cut in other apps (up to about 100,000 characters per entry); it does not collect images or files. Content copied before installing cannot be recovered. History is stored encrypted on your phone, with the key held by Android. Liujian does not go online, does not collect, does not upload, and is not included in system backup. Uninstalling the app or clearing its data deletes all history, so keep anything important separately.
+Liujian 2.1 records **text only** that you select or newly copy or cut in other apps (up to about 100,000 characters per entry); it does not collect images or files. Content copied before installing cannot be recovered. History is stored encrypted on your phone, with the key held by Android. Liujian does not go online, does not collect, does not upload, and is not included in system backup. Uninstalling the app or clearing its data deletes all history, so keep anything important separately.
 
 Liujian asks for five permissions in total: the Shizuku grant (auto-record only), the overlay (draw over other apps, used for the floating bubble and history panel), running in the background (while recording, a notice appears in the notification shade that you cannot swipe away), and sending notifications (permanent notification and recording status). It uses no accessibility service and does not go online.
 
 **Auto-record** reads new copies from the clipboard through Shizuku and only reacts to copies made after it is turned on; it needs permission to send notifications and to run in the background. After a device restart, a Shizuku restart or the system clearing it, turn it on again; very fast consecutive copies may be missed. Save current, history browsing and search, favorites, merging, the floating panel, the quick-settings tile, the permanent notification, the paste keyboard and theme settings all work without Shizuku.
 
-**Liujian 2.0 adds no extra limits to what happens on your screen**: screenshots are allowed, verification codes, passwords and keys are not filtered, history is recorded and visible on the lock screen, and the paste keyboard shows history in every text field. Text copied on the lock screen, from a verification SMS or from a password manager can therefore be recorded and shown in the floating panel or keyboard. Where others can see your screen, decide for yourself whether to keep recording — stop recording before copying anything sensitive, and you can also stop recording or clear unfavorited or all records on the history page.
+**Liujian 2.1 adds no extra limits to what happens on your screen**: screenshots are allowed, verification codes, passwords and keys are not filtered, history is recorded and visible on the lock screen, and the paste keyboard shows history in every text field. Text copied on the lock screen, from a verification SMS or from a password manager can therefore be recorded and shown in the floating panel or keyboard. Where others can see your screen, decide for yourself whether to keep recording — stop recording before copying anything sensitive, and you can also stop recording or clear unfavorited or all records on the history page.
 
 ## Neiwai Link · 内外屏联动
 
@@ -44,7 +44,7 @@ Neiwai Link asks for five permissions in total: the Shizuku grant (dual display 
 
 ## Shizuku
 
-Auto-record in Liujian 2.0 makes Shizuku optional (Shiguang, Xuke, Pulse and Breath do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
+Auto-record in Liujian 2.1 makes Shizuku optional (Shiguang, Xuke, Pulse and Breath do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
 
 ## Background activity and removal
 
