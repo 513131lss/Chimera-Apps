@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4 and Lulu (噜噜桌宠) 1.9.6. Shiguang, Xuke, Breath, Liujian, Neiwai Link and Lulu are six apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.6 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -55,12 +55,22 @@ There are also two independent, optional accessibility services that you must en
 
 Revoke either grant separately under Android Settings → Accessibility → Installed services (names may vary by device). Ordinary pet play still works. See the [Lulu guide](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html).
 
+## FoldLog · 折记
+
+FoldLog 2.2 (`studio.sola.foldlog`) supports Android 9 or later. It does not need an account, network access, storage permissions, accessibility services or Shizuku.
+
+The app keeps display-state history recognised by Android on your device, along with related times, a manually entered activation date and any undated history. Display time means time recognised by Android, not actual hardware panel on-time; on unsupported devices the state is unknown. Startup has been verified, but Android may interrupt logging, and uninterrupted background operation or accuracy on every device cannot be guaranteed.
+
+A foreground service is used while logging. Sending notifications shows its running status. The check after restart is optional and off by default. You can stop logging and turn the startup check off in the app; notification permission can be withdrawn in Android Settings.
+
+JSON and CSV exports are only created when you choose to export, using a destination you select. These files can contain personal activity history; take care before sharing them. Clearing app data or uninstalling removes the app's local data, but exported copies must be managed separately. See the [FoldLog guide](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html).
+
 ## Shizuku
 
-Auto-record in Liujian 2.1 makes Shizuku optional (Shiguang, Xuke, Pulse, Breath and Lulu do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
+Auto-record in Liujian 2.1 makes Shizuku optional (Shiguang, Xuke, Pulse, Breath, Lulu and FoldLog do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
 
 ## Background activity and removal
 
-Running in the background supports slideshows, battery monitoring, lighting, quota and balance sync, Liujian auto-record, Neiwai Link’s background-held dual display and Lulu’s floating pet. The check after a restart is optional and off by default. You can stop things in the app, turn off automatic recovery, or revoke permissions in Android settings. Clearing app data or uninstalling removes the app’s own data. Keep original photos and other important files separately. Copies already shared or saved elsewhere must be managed separately.
+Running in the background supports slideshows, battery monitoring, lighting, quota and balance sync, Liujian auto-record, Neiwai Link’s background-held dual display Lulu’s floating pet and FoldLog’s display logging. The check after a restart is optional and off by default. You can stop things in the app, turn off automatic recovery, or revoke permissions in Android settings. Clearing app data or uninstalling removes the app’s own data. Keep original photos and other important files separately. Copies already shared or saved elsewhere must be managed separately.
 
-Feedback is voluntary. GitHub Issues are public and subject to [GitHub’s Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Describe problems without posting sensitive information. You can also use Issues to ask about permissions.
+Feedback is voluntary. GitHub Issues are public and subject to [GitHub’s Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Describe problems without posting sensitive information or personal history exports. You can also use Issues to ask about permissions.
