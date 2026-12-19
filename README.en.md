@@ -19,11 +19,11 @@ Chimera Apps is a set of free Android tools for foldables and regular phones: ho
 | **Liujian 2.1** Clip · Local clipboard history² | History, Floating, Entries and Settings sections; text capture with full-text search, favorites, automatic grouping and ordered merge, a draggable floating panel, and optional Shizuku for auto-record. | [Liujian-2.1.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/Liujian-2.1.apk) | Android 13 |
 | **Neiwai Link 2.4** 内外屏联动 · Inner/outer dual screen³ | Overview, Board, Studio and Settings sections; unfold and light an independent outer-screen window with Shizuku: canvas, live text board, clock, local photos, outer-screen studio layouts; outer-screen brightness, accidental-touch protection and continued display after switching apps. Formerly Duet. | [Duet-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/Duet-2.4.apk) | Android 13 |
 | **Lulu 1.9.11** · Desktop pet | Pin a favourite look or rotate nine animated presets. Import art, try edge patrol or start a focus timer. Works offline. | [Lulu-1.9.11.apk](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/Lulu-1.9.11.apk) | Android 11 |
-| **FoldLog 2.2** 折记 · Display-time history | Logs display time reported by Android, supports a manually entered activation date, keeps undated history and exports JSON/CSV at your request. No Shizuku or network access. | [FoldLog-2.2.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/FoldLog-2.2.apk) | Android 9 |
+| **FoldLog 2.4** 折记 · Display-time history | Logs display time reported by Android; imports the system usage history your phone already stores and merges it with FoldLog records into one set of statistics (Today / 7 days / 30 days / Year / All history, four screen categories); supports a manual activation date and JSON/CSV export. No Shizuku or network access. | [FoldLog-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk) | Android 9 |
 
 [Shiguang details](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html)　·　[Xuke details](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html)　·　[Pulse docs (中文)](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[Breath details](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html)　·　[Liujian details](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html)　·　[Neiwai Link details](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html)　·　[FoldLog details](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html)　·　[Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html)
 
-Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[Pulse 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.4)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[Liujian 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.1)　·　[Neiwai Link 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.4)　·　[Lulu 1.9.11](https://github.com/513131lss/Chimera-Apps/releases/tag/lulu-1.9.11)　·　[FoldLog 2.2](https://github.com/513131lss/Chimera-Apps/releases/tag/foldlog-2.2)
+Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[Pulse 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.4)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[Liujian 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.1)　·　[Neiwai Link 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.4)　·　[Lulu 1.9.11](https://github.com/513131lss/Chimera-Apps/releases/tag/lulu-1.9.11)　·　[FoldLog 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/foldlog-2.4)
 
 | Shiguang 2.0 · Overview | Xuke 2.0 · Overview | Pulse 2.4 · Overview | Breath 2.0 · Overview | Liujian 2.1 · History | Neiwai Link 2.4 · Overview |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -33,7 +33,7 @@ Release notes: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases
 
 All of these are illustrations: the mountain photo, the numbers, the glows, Liujian’s links, commands and codes, and Neiwai Link’s state and time are sample data, not device screenshots. See each app’s page for more previews.
 
-Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/SHA256SUMS.txt)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[Liujian 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[Neiwai Link 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)　·　[Lulu 1.9.11](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/SHA256SUMS.txt)　·　[FoldLog 2.2](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/SHA256SUMS.txt). Each app is available under its corresponding release tag.
+Checksums: [Shiguang 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[Xuke 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[Pulse 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/SHA256SUMS.txt)　·　[Breath 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[Liujian 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[Neiwai Link 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)　·　[Lulu 1.9.11](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.11/SHA256SUMS.txt)　·　[FoldLog 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/SHA256SUMS.txt). Each app is available under its corresponding release tag.
 
 ¹ Minimum versions come from the installers, not a list of tested devices. Tried mostly on an OPPO Find N6 with ColorOS 17. Reports from other foldables and regular Android phones are welcome.
 ² In Liujian 2.1 only auto-record uses Shizuku (optional, no root); every other feature works without it. See the Shizuku notes below.
@@ -47,11 +47,11 @@ Pin one look or rotate all nine in Home. The floating pet switches to the matchi
 
 [Details and permissions](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html)
 
-## FoldLog 2.2 · 折记
+## FoldLog 2.4 · 折记
 
-Keep a local history of display states recognised by Android. Set the activation date manually; history without a known date can remain undated. Export JSON or CSV to a destination you choose. FoldLog needs Android 9 or later, but whether the phone supplies usable display-state information varies by model. Its figures reflect what Android reports, not the actual time each hardware panel has been lit. Unsupported states are shown as unknown. Startup has been verified; background continuity and accuracy across devices are not guaranteed.
+Keep a local history of display states recognised by Android. The statistics page asks for a range first (Today / 7 days / 30 days / Year / All history) and merges the system usage history with FoldLog's own records into four categories: inner only, cover only, both at once, and screen-unrecognised. Under Settings → History sources you can optionally grant Usage access to import the system usage summaries and recent events already stored on the phone (only device-level durations and counts are saved, never other app names or content), and a battery-history summary can be imported too. Set the activation date manually; export JSON or CSV to a destination you choose. FoldLog needs Android 9 or later, but whether the phone supplies usable display-state information varies by model. Its figures reflect what Android reports, not the actual time each hardware panel has been lit. Unsupported states are shown as unknown. Startup has been verified; background continuity and accuracy across devices are not guaranteed.
 
-Package: `studio.sola.foldlog` · [FoldLog-2.2.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/FoldLog-2.2.apk) (107,069 bytes) · SHA-256: `63fd91c7c1f68496a08170da30a96470a4dba3ad5ab7e17a744d0fd01f622b19`
+Package: `studio.sola.foldlog` · [FoldLog-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk) (152,125 bytes) · SHA-256: `e93f5c1aa5d0c7c8ad9fab6805fdc56a363205a7334eb34ee47cb7be68de614d`
 
 [Details and permissions](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html)
 
@@ -65,7 +65,7 @@ Package: `studio.sola.foldlog` · [FoldLog-2.2.apk](https://github.com/513131lss
 | Liujian 2.1 | No | None | Free |
 | Neiwai Link 2.4 | No | None | Free |
 | Lulu 1.9.11 | Never online | None | Free |
-| FoldLog 2.2 | No | None | Free |
+| FoldLog 2.4 | No | None | Free |
 | Pulse 2.4 | Yes (official services only) | Optional (Codex / DeepSeek) | Free |
 
 Based on what each public installer actually asks for. Seven apps — Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog — do not ask for network access. Pulse connects only to the official OpenAI / ChatGPT and DeepSeek services for accounts you connect yourself; the sign-in details you enter are encrypted on your phone with the key held by Android and never pass through a server of ours. No ads and no usage analytics. Android itself, photo pickers, browsers and GitHub can use the network separately.
@@ -75,7 +75,7 @@ Based on what each public installer actually asks for. Seven apps — Shiguang, 
 - [Full privacy notice](PRIVACY.en.md) · [中文](PRIVACY.md)
 - Liujian 2.1 asks for five permissions in total (one of them a Shizuku grant used only by auto-record; the rest are the overlay, running in the background and sending notifications). It does not go online and uses no accessibility service. History is stored encrypted on your phone, with the key held by Android; there is no backup, and uninstalling or clearing data deletes it. Liujian does not block screenshots, does not filter verification codes or passwords, and can record and show history on the lock screen — stop recording before copying anything sensitive. See the [Liujian page](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html).
 - Neiwai Link 2.4 asks for five permissions in total (the Shizuku grant only for dual display; running in the background, sending notifications and keeping the screen on only during background hold). It does not go online; frames, signatures and studio layouts stay on your phone. See the [Neiwai Link page](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html).
-- FoldLog 2.2 uses a foreground service to log display time, notifications for recording status and an optional check after restart (off by default). It requests no internet or storage permissions, uses no accessibility services and needs no Shizuku. History is kept on the phone; JSON/CSV export is initiated by you. See the [FoldLog page](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html).
+- FoldLog 2.4 uses a foreground service to log display time, notifications for recording status and an optional check after restart (off by default). It requests no internet or storage permissions, uses no accessibility services and needs no Shizuku; Usage access is entirely optional and used only when importing system history. History is kept on the phone; JSON/CSV export is initiated by you. See the [FoldLog page](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html).
 - [Shizuku notes](https://513131lss.github.io/Chimera-Apps/en/shizuku.html): Shizuku is optional for Liujian auto-record and required for Neiwai Link dual display — without it dual display cannot start and the app is barely usable; both can be stopped and revoked at any time.
 - Breath 2.0 keeps the optional “usage access” (it tells the app which app is on screen) to decide sensitive-app avoidance locally. It does not save usage history or read page content. Grant permissions only when you use a feature; stop it in the app or revoke the overlay, notification and other permissions in Android settings. Read what sensitive permissions do before allowing them — there is no need to allow everything just to try the app.
 
@@ -92,7 +92,7 @@ Two of the eight apps use Shizuku: **auto-record in Liujian 2.1 is optional** (w
 | Pulse 2.4 | None | No Shizuku needed (goes online for the official services and optional accounts) |
 | Breath 2.0 | None | No Shizuku needed (optional usage access) |
 | Lulu 1.9.11 | None | All features work without Shizuku |
-| FoldLog 2.2 | None | Logging, history and export work without Shizuku |
+| FoldLog 2.4 | None | Logging, history and export work without Shizuku |
 
 - After a device restart, a Shizuku restart or the system clearing it, turn auto-record on again in Liujian; the notification and the home screen show whether it is recording.
 - Neiwai Link’s dual display also depends on the Shizuku connection: after a device restart or a Shizuku restart or disconnect the outer screen stops, and you need to tap Start dual display again in Overview.
@@ -141,7 +141,7 @@ The eight apps are what is maintained in public right now. Next, the interaction
 | Liujian 2.1 | Released, optional Shizuku for auto-record (liujian-2.1) |
 | Neiwai Link 2.4 | Released, Shizuku required for dual display (neiwai-2.4) |
 | Lulu 1.9.11 | Released · ZH / partial EN |
-| FoldLog 2.2 | Released, local display-time history (foldlog-2.2) |
+| FoldLog 2.4 | Released, local display-time history (foldlog-2.4) |
 
 In progress: polishing how things feel (less long-press), bringing the improved interaction to each of the eight apps, supporting more foldable devices and situations, and refining details step by step.
 

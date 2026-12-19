@@ -86,12 +86,12 @@
       "id": "foldlog",
       "name": "折记 / FoldLog",
       "package": "studio.sola.foldlog",
-      "version": "2.2",
-      "versionCode": 4,
-      "tag": "foldlog-2.2",
-      "apk": "FoldLog-2.2.apk",
-      "sha256": "63fd91c7c1f68496a08170da30a96470a4dba3ad5ab7e17a744d0fd01f622b19",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/FoldLog-2.2.apk"
+      "version": "2.4",
+      "versionCode": 6,
+      "tag": "foldlog-2.4",
+      "apk": "FoldLog-2.4.apk",
+      "sha256": "e93f5c1aa5d0c7c8ad9fab6805fdc56a363205a7334eb34ee47cb7be68de614d",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk"
     }
   ]
 }
