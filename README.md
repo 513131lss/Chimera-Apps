@@ -1,16 +1,16 @@
-<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Apps 六款应用：拾光相框、实时续航、余量查询、屏幕呼吸、留剪、内外屏联动" width="100%"></p>
+<p align="center"><img src="docs/assets/banner-m3.jpg" alt="Chimera Apps 七款应用：拾光相框、实时续航、余量查询、屏幕呼吸、留剪、内外屏联动、噜噜桌宠" width="100%"></p>
 
 # Chimera Apps · 给折叠屏做的 Android 小工具
 
 **简体中文** · [English](README.en.md)　｜　[官网](https://513131lss.github.io/Chimera-Apps/) · [安全与隐私](https://513131lss.github.io/Chimera-Apps/trust.html) · [更新记录](https://513131lss.github.io/Chimera-Apps/updates.html) · [路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html) · [Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html) · [反馈](https://github.com/513131lss/Chimera-Apps/issues/new/choose)
 
-Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌面相框、电池与充电估时、额度与余额查询、屏幕边缘灯、本地剪贴板历史，以及把内屏操作展示到外屏的内外屏联动。六款应用共用同一套界面设计：常用操作放在相同的位置，各自最重要的内容照旧保留；每款都能单独安装、独立运行，不需要额外的管理软件。
+Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌面相框、电池与充电估时、额度与余额查询、屏幕边缘灯、本地剪贴板历史，把内屏操作展示到外屏的内外屏联动，以及离线陪伴的噜噜桌宠。其中六款应用共用同一套界面设计：常用操作放在相同的位置，各自最重要的内容照旧保留；每款都能单独安装、独立运行，不需要额外的管理软件。
 
-**六款都能单独安装，免费使用，无需 Root；留剪的「自动记录」可选 Shizuku（不授权仍可用其他功能），内外屏联动的核心「双屏展示」必须使用 Shizuku——没有它无法开启双屏、应用基本无法使用。** 六款都已换上新界面：分为四个分区，窄屏底部四个入口、展开后变成侧栏与双栏，支持浅色、深色与纯黑背景，Android 12 及以上还能自动跟随壁纸配色。
+**七款都能单独安装，免费使用，无需 Root；留剪的「自动记录」可选 Shizuku（不授权仍可用其他功能），内外屏联动的核心「双屏展示」必须使用 Shizuku——没有它无法开启双屏、应用基本无法使用。** 其中六款已换上新界面：分为四个分区，窄屏底部四个入口、展开后变成侧栏与双栏，支持浅色、深色与纯黑背景，Android 12 及以上还能自动跟随壁纸配色。
 
-## 六款应用
+## 七款应用
 
-| 2.0 应用 | 新版可以试什么 | 安装包 | 最低系统¹ |
+| 应用 | 新版可以试什么 | 安装包 | 最低系统¹ |
 | --- | --- | --- | --- |
 | **拾光相框 2.0** Shiguang · 桌面相框 | 概览、画框、工坊、设置四个分区；多个画框、逐张取景、轮播、分区点按与手动同步到外屏，照片只在本机。 | [Shiguang-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/Shiguang-2.0.apk) | Android 9 |
 | **实时续航 2.0** Xuke · 充放电估时 | 青柠绿标出剩余续航，插电后切换青蓝估时；窄屏先看时间，展开后在同一页对照充电曲线。 | [Xuke-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/Xuke-2.0.apk) | Android 9 |
@@ -18,10 +18,11 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | **屏幕呼吸 2.0** Breath · 屏幕边缘灯 | 八种光效与内外屏独立计划；保留敏感应用避让与一键暂停，新界面。 | [Breath-2.0.apk](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/Breath-2.0.apk) | Android 12 |
 | **留剪 2.1** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四个分区；记录文字并支持全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.1.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/Liujian-2.1.apk) | Android 13 |
 | **内外屏联动 2.4** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个分区；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、避免外屏误触与切出继续展示。原名双映。 | [Duet-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/Duet-2.4.apk) | Android 13 |
+| **噜噜桌宠 1.9.6** · 桌宠陪伴 | 七种状态、轻动作、等高素材、悄悄话与小游戏，离线陪伴。 | [Lulu-1.9.6.apk](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/Lulu-1.9.6.apk) | Android 11 |
 
 [📖 拾光相框详情](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Chimera-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Chimera-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)　·　[📖 内外屏联动详情](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
 
-发布说明：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[余量查询 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.1)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.1)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.4)
+发布说明：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[余量查询 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.1)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.1)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.4)　·　[噜噜桌宠 1.9.6](https://github.com/513131lss/Chimera-Apps/releases/tag/lulu-1.9.6)
 
 | 拾光相框 2.0 · 概览 | 实时续航 2.0 · 概览 | 余量查询 2.1 · 概览 | 屏幕呼吸 2.0 · 概览 | 留剪 2.1 · 历史 | 内外屏联动 2.4 · 概览 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -31,11 +32,19 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 
 以上均为界面示意图：拾光相框的山景、实时续航与余量查询的数值、屏幕呼吸的光效、留剪的链接 / 命令 / 验证码、内外屏联动的状态与时间都是示例数据，不是实机截图。更多预览见各自官网详情页。
 
-校验文件：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.1/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)（六款分别发布在独立标签下）
+校验文件：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.1/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)（七款分别发布在独立标签下）　·　[噜噜桌宠 1.9.6](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/SHA256SUMS.txt)
 
 ¹ 最低系统取自安装包声明，不代表每台设备都测试过。主要在 OPPO Find N6 / ColorOS 17 上试用，其他折叠屏和直板机的反馈都欢迎。
 ² 留剪 2.1 只有「自动记录」会用到 Shizuku（可选，不需要 Root），其余功能不需要；详见下方 Shizuku 说明。
 ³ 内外屏联动 2.4 原名双映：核心「双屏展示」必须使用 Shizuku（不需要 Root），没有它无法开启双屏、应用基本无法使用（只能在内屏浏览与准备内容）；其余功能不需要 Shizuku。
+
+## 噜噜桌宠 1.9.6
+
+七种状态、自由导入素材、内外屏独立位置和等高显示。可以互动、玩小游戏，也可以让噜噜安静陪伴。
+
+[![噜噜桌宠](docs/assets/lulu-poses.jpg)](https://513131lss.github.io/Chimera-Apps/apps/lulu.html)
+
+[功能与权限说明](https://513131lss.github.io/Chimera-Apps/apps/lulu.html)
 
 ## 联网与权限，写清楚给你看
 
@@ -46,9 +55,10 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | 屏幕呼吸 2.0 | 不联网 | 无 | 免费 |
 | 留剪 2.1 | 不联网 | 无 | 免费 |
 | 内外屏联动 2.4 | 不联网 | 无 | 免费 |
+| 噜噜桌宠 1.9.6 | 不联网 | 无 | 免费 |
 | 余量查询 2.1 | 是（仅查询官方服务） | 可选（Codex / DeepSeek） | 免费 |
 
-以上按公开安装包实际申请的权限核对。拾光相框、实时续航、屏幕呼吸、留剪、内外屏联动不申请联网权限；余量查询只连接你主动连接的 OpenAI / ChatGPT 与 DeepSeek 官方服务，你填写的授权信息在本机加密保存、密钥由手机系统保管，不经过自建服务器，没有广告，也没有使用统计。系统、照片选择器、浏览器和 GitHub 自身联网不属于这些应用。
+以上按公开安装包实际申请的权限核对。拾光相框、实时续航、屏幕呼吸、留剪、内外屏联动、噜噜桌宠不申请联网权限；余量查询只连接你主动连接的 OpenAI / ChatGPT 与 DeepSeek 官方服务，你填写的授权信息在本机加密保存、密钥由手机系统保管，不经过自建服务器，没有广告，也没有使用统计。系统、照片选择器、浏览器和 GitHub 自身联网不属于这些应用。
 
 - [安全与隐私详情](https://513131lss.github.io/Chimera-Apps/trust.html)
 - [用浏览器本地校验安装包](https://513131lss.github.io/Chimera-Apps/trust.html#verify)：文件指纹（SHA-256）在你的浏览器里本地计算，文件不会上传。
@@ -60,7 +70,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 
 ## Shizuku 说明
 
-六款里需要 Shizuku 的有两款：**留剪 2.1 的「自动记录」可选**（不授权时手动「存入当前」、历史、悬浮窗、快捷开关、常驻通知、粘贴键盘和主题设置照常可用）；**内外屏联动 2.4 的核心「双屏展示」必须使用 Shizuku**——没有启动或没有授权 Shizuku 时无法开启双屏、点亮外屏，应用基本无法使用（只能在内屏浏览界面、准备内容）。拾光相框、实时续航、余量查询、屏幕呼吸都不需要 Shizuku。**不需要 Root**；Shizuku 是一个需要单独授权的第三方开源工具，用来让应用获得更高的系统能力，用无线调试（Android 11 及以上）启动后按应用分别授权；它的范围比剪贴板权限更广，只应在你信任本应用时开启。
+七款里需要 Shizuku 的有两款：**留剪 2.1 的「自动记录」可选**（不授权时手动「存入当前」、历史、悬浮窗、快捷开关、常驻通知、粘贴键盘和主题设置照常可用）；**内外屏联动 2.4 的核心「双屏展示」必须使用 Shizuku**——没有启动或没有授权 Shizuku 时无法开启双屏、点亮外屏，应用基本无法使用（只能在内屏浏览界面、准备内容）。拾光相框、实时续航、余量查询、屏幕呼吸、噜噜桌宠都不需要 Shizuku。**不需要 Root**；Shizuku 是一个需要单独授权的第三方开源工具，用来让应用获得更高的系统能力，用无线调试（Android 11 及以上）启动后按应用分别授权；它的范围比剪贴板权限更广，只应在你信任本应用时开启。
 
 | 应用 | 需要 Shizuku 的功能 | 其余功能 |
 | --- | --- | --- |
@@ -70,6 +80,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | 实时续航 2.0 | 无 | 全部不需要 |
 | 余量查询 2.1 | 无 | 全部不需要（需联网查询官方服务与可选账户） |
 | 屏幕呼吸 2.0 | 无 | 全部不需要（可选「使用情况访问」） |
+| 噜噜桌宠 1.9.6 | 无 | 全部不需要 |
 
 - 设备重启、Shizuku 重启或记录被系统清理后，需要在留剪里重新开启自动记录；通知和首页状态会显示当前是否在记录。
 - 内外屏联动的双屏展示同样依赖 Shizuku 连接：设备重启、Shizuku 重启或断开后外屏展示会停止，需要回到「概览」重新点「开启双屏」。
@@ -77,6 +88,8 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 - 内外屏联动的双屏展示在「概览」点「停止双屏」即可停止，授权可在 Shizuku 的「已授权应用」里撤销；撤销后无法再开启双屏。
 - 在 Shizuku 的「已授权应用」里撤销，或在留剪里停止记录；卸载留剪即移除它在 Shizuku 里的授权。
 - 完整说明：[官网 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
+
+- 噜噜桌宠不联网。全色穿透和看屏回应是两项独立可选的无障碍服务，普通玩法无需开启。详见[噜噜桌宠详情](https://513131lss.github.io/Chimera-Apps/apps/lulu.html)。
 
 ## 第一次用
 
@@ -90,7 +103,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 - 桌面最小占格、后台轮播、通知样式和悬浮显示受系统限制。后台恢复仍在改进，不能保证一直运行。若拾光相框组件漏更新，可关闭「按需刷新」。
 - 实时续航依赖设备提供的电池数据。估算不是承诺，充电目标只用于预测，不会控制手机停止充电。切换模板语言不会翻译你保存的自定义文字。
 - 持续亮灯和高频采样可能增加耗电。按需开启，耗电情况以个人感受为准。
-- 英文界面已做检查，不同机型的英文排版、后台表现和耗电还需要更多反馈。余量查询目前仅中文界面。拾光相框的桌面组件、壁纸与屏幕呼吸的灯效会随机型和系统版本有所不同，欢迎反馈。
+- 英文界面已做检查，不同机型的英文排版、后台表现和耗电还需要更多反馈。余量查询和噜噜桌宠目前仅中文界面。拾光相框的桌面组件、壁纸与屏幕呼吸的灯效会随机型和系统版本有所不同，欢迎反馈。
 - 留剪只记录文字（单条最多约 10 万字），不收图片或文件；安装前已经复制过的内容无法追回，过快连续复制也可能漏记。自动记录需要 Shizuku，设备重启、Shizuku 重启或被系统清理后需重新开启。
 - 留剪不阻止截图、不过滤验证码 / 密码等文本、锁屏时也能记录和查看，粘贴键盘在任何输入框都会显示历史。复制敏感信息前请先停止记录，也可以清空历史。
 - 界面示意图使用示例数据，不是实机截图；更新后界面可能变化。
@@ -104,7 +117,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 
 ## 还在继续做
 
-当前公开维护的是六款应用。接下来会继续打磨操作体验：少用长按，把常用操作放到看得见的按钮上，并逐步适配更多折叠屏机型与使用场景。其他方向仍在开发中，未公开，也不作承诺。
+当前公开维护的是七款应用。接下来会继续打磨操作体验：少用长按，把常用操作放到看得见的按钮上，并逐步适配更多折叠屏机型与使用场景。其他方向仍在开发中，未公开，也不作承诺。
 
 | 应用 | 状态 |
 | --- | --- |
@@ -114,8 +127,9 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | 屏幕呼吸 2.0 | 已发布，含敏感应用避让（breath-2.0） |
 | 留剪 2.1 | 已发布，自动记录可选 Shizuku（liujian-2.1） |
 | 内外屏联动 2.4 | 已发布，双屏展示需要 Shizuku（neiwai-2.4） |
+| 噜噜桌宠 1.9.6 | 已发布 |
 
-正在进行：操作体验继续打磨（少用长按）、改进后的操作方式逐个应用到六款应用、适配更多折叠屏机型与使用场景、细节逐步改进。
+正在进行：操作体验继续打磨（少用长按）、改进后的操作方式逐个应用到七款应用、适配更多折叠屏机型与使用场景、细节逐步改进。
 
 [查看完整路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html) · [讨论区](https://github.com/513131lss/Chimera-Apps/discussions)
 
