@@ -53,7 +53,7 @@
     reading: 'Reading the file on this device…',
     noapi: 'This browser does not provide Web Crypto for file hashing. No file was uploaded. Compare the hash with SHA256SUMS.txt in another tool.',
     error: 'Could not read this file. Please select the downloaded APK again.',
-    good: (name) => '✓ Matches the official SHA-256 for ' + name + '. Calculated locally in your browser; nothing was uploaded.',
+    good: (name) => '✓ File matches the current published ' + name + '. This checks file identity, not whether an app is safe. Nothing was uploaded.',
     other: (name) => 'The bytes match the current official ' + name + ', but the file name is different. Make sure it is the file you intended to check. Checked locally.',
     legacy: (name) => 'The SHA-256 matches the older official ' + name + ', not a current build. We recommend updating. Checked locally; nothing was uploaded.',
     renamedLegacy: ' The file name is different from the original APK name.',
@@ -63,7 +63,7 @@
     reading: '正在本机读取文件…',
     noapi: '当前浏览器不支持用 Web Crypto 计算文件哈希，文件没有被上传。请用其他工具与 SHA256SUMS.txt 比对。',
     error: '无法读取这个文件，请重新选择下载的 APK。',
-    good: (name) => '✓ 与 ' + name + ' 的官方 SHA-256 一致。哈希在浏览器本地计算，文件没有上传。',
+    good: (name) => '✓ 文件与当前发布的 ' + name + ' 一致。这只能确认文件内容相同，不能证明应用绝对安全。文件没有上传。',
     other: (name) => '文件内容与当前官方 ' + name + ' 一致，但文件名称不同。请确认这是你想检查的文件。校验全程在本机完成。',
     legacy: (name) => 'SHA-256 与官方旧版 ' + name + ' 一致，并非当前版本，建议更新。校验全程在本机完成，文件没有上传。',
     renamedLegacy: ' 文件名称与原始 APK 名称不同。',
@@ -86,7 +86,7 @@
       const message = name ? (file.name === name ? msg.good(name) : msg.other(name))
         : legacyName ? msg.legacy(legacyName) + (file.name === legacyName ? '' : msg.renamedLegacy) : msg.bad;
       result.textContent = message + '\n' + msg.readinghash + hex;
-      result.className = 'verify-result ' + (name ? 'good' : 'bad');
+      result.className = 'verify-result ' + (name ? 'good' : legacyName ? 'legacy' : 'bad');
     } catch (_) {
       if (id !== checkId) return;
       result.textContent = msg.error; result.className = 'verify-result bad';
