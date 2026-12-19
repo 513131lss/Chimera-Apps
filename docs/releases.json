@@ -81,6 +81,17 @@
       "apk": "Lulu-1.9.6.apk",
       "sha256": "8d57a52a4c17b2c8854d518b4bb3ecc8cbb88ccea4a3c0822afb938410019e4c",
       "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/Lulu-1.9.6.apk"
+    },
+    {
+      "id": "foldlog",
+      "name": "折记 / FoldLog",
+      "package": "studio.sola.foldlog",
+      "version": "2.2",
+      "versionCode": 4,
+      "tag": "foldlog-2.2",
+      "apk": "FoldLog-2.2.apk",
+      "sha256": "63fd91c7c1f68496a08170da30a96470a4dba3ad5ab7e17a744d0fd01f622b19",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/FoldLog-2.2.apk"
     }
   ]
 }

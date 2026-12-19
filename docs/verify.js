@@ -1,5 +1,6 @@
 (() => {
   const hashes = {
+    "63fd91c7c1f68496a08170da30a96470a4dba3ad5ab7e17a744d0fd01f622b19":"FoldLog-2.2.apk",
     "8d57a52a4c17b2c8854d518b4bb3ecc8cbb88ccea4a3c0822afb938410019e4c":"Lulu-1.9.6.apk",
     "f5233926b3318483047475cf3007fcbe02ef81a3b0de268f18c315801807b2ab":"Shiguang-2.0.apk",
     "080cc5b4ce2fdc419e2ed69064f50b7499dbed1d9275026c3f429c8fc14a9924":"Xuke-2.0.apk",
