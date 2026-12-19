@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.6 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.1, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4, Lulu (噜噜桌宠) 1.9.6 and FoldLog (折记) 2.2. Shiguang, Xuke, Breath, Liujian, Neiwai Link, Lulu and FoldLog are seven apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
