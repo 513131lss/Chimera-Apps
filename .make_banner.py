@@ -17,7 +17,7 @@ def font(size, bold=True):
 
 def label(app, lang):
     zh, en = app['name'].split(' / ')
-    return zh if lang == 'zh' else en
+    return zh if lang == 'zh' else ('Liujian' if app['id']=='liujian' else en)
 
 def icon(bg, app, x, y, size):
     src = Image.open(A / ICONS.get(app['id'], app['id'] + '.png')).convert('RGBA')
