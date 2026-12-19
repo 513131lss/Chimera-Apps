@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.0 and Neiwai Link (内外屏联动, formerly Duet) 2.0. Shiguang, Xuke, Breath, Liujian and Neiwai Link do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.0, Xuke 2.0, Breath 2.0, Pulse (余量查询) 2.0, Liujian (留剪) 2.1, Neiwai Link (内外屏联动, formerly Duet) 2.4 and Lulu (噜噜桌宠) 1.9.6. Shiguang, Xuke, Breath, Liujian, Neiwai Link and Lulu are six apps that do not ask for network access; Pulse goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.1 makes Shizuku optional; core dual display in Neiwai Link 2.4 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -42,12 +42,25 @@ Neiwai Link asks for five permissions in total: the Shizuku grant (dual display 
 
 **Accidental-touch protection** only isolates outer-screen touches during dual display; it does not power off hardware or read touch data, and releases on stop, lock or fold. **Outer-screen brightness** applies only to the outer-screen window and never changes system brightness settings.
 
+## Lulu · 噜噜桌宠
+
+Lulu 1.9.6 supports Android 11 or later and currently has a Chinese interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
+
+The app asks for five permissions: drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and an optional check after restart. You can hide the original bar under the pet and still open the menu from its notification.
+
+There are also two independent, optional accessibility services that you must enable yourself in Android Settings. Neither is needed for ordinary pet play.
+
+- **Full-colour touch-through:** keeps the pet in full colour while letting your taps pass through to the app underneath. It does not read screen content or perform gestures.
+- **Screen-aware responses:** only while enabled and in apps you have selected, reads visible text on screen and matches it to response rules on your device. It does not take screenshots, act on your behalf, store the original text it reads, or upload anything. Sensitive-screen detection is limited and cannot guarantee that sensitive content is avoided. Avoid selecting private apps such as messaging, password managers and payment apps; turn this feature off when not needed.
+
+Revoke either grant separately under Android Settings → Accessibility → Installed services (names may vary by device). Ordinary pet play still works. See the [Lulu guide](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html).
+
 ## Shizuku
 
-Auto-record in Liujian 2.1 makes Shizuku optional (Shiguang, Xuke, Pulse and Breath do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
+Auto-record in Liujian 2.1 makes Shizuku optional (Shiguang, Xuke, Pulse, Breath and Lulu do not need it, and neither does the rest of Liujian). Core dual display in Neiwai Link 2.4 requires Shizuku: without it dual display cannot start, the outer screen cannot be lit and the app is barely usable. No root is required. Shizuku is a separate third-party open-source tool you authorise yourself to give an app more system access: start it over wireless debugging (Android 11 or later) or root and grant it app by app. Its scope is broader than a clipboard permission, so turn it on only if you trust the app. Revoke it in the authorised apps list inside Shizuku, or stop recording in Liujian; uninstalling Liujian removes its grant. Shizuku handles its own data; Liujian does not collect or upload anything through it. See the [Shizuku notes on the website](https://513131lss.github.io/Chimera-Apps/en/shizuku.html).
 
 ## Background activity and removal
 
-Running in the background supports slideshows, battery monitoring, lighting, quota and balance sync, Liujian auto-record and Neiwai Link’s background-held dual display. The check after a restart is optional and off by default. You can stop things in the app, turn off automatic recovery, or revoke permissions in Android settings. Clearing app data or uninstalling removes the app’s own data. Keep original photos and other important files separately. Copies already shared or saved elsewhere must be managed separately.
+Running in the background supports slideshows, battery monitoring, lighting, quota and balance sync, Liujian auto-record, Neiwai Link’s background-held dual display and Lulu’s floating pet. The check after a restart is optional and off by default. You can stop things in the app, turn off automatic recovery, or revoke permissions in Android settings. Clearing app data or uninstalling removes the app’s own data. Keep original photos and other important files separately. Copies already shared or saved elsewhere must be managed separately.
 
 Feedback is voluntary. GitHub Issues are public and subject to [GitHub’s Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Describe problems without posting sensitive information. You can also use Issues to ask about permissions.
