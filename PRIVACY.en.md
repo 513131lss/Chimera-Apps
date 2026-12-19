@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-This notice covers Shiguang 2.1, Xuke 2.1, Breath 2.1, Pulse (余量查询) 2.5, Liujian (留剪) 2.2, Neiwai Link (内外屏联动, formerly Duet) 2.5, Lulu (噜噜桌宠) 1.9.13 and FoldLog (折记) 2.5. All eight apps ask for Internet and install-unknown-apps permissions, used only when you tap Check for updates to read the official version list (releases.json on the main site, with a Cloudflare Pages fallback) and download a new version; other features stay offline. Pulse also goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.2 makes Shizuku optional; core dual display in Neiwai Link 2.5 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
+This notice covers Shiguang 2.1, Xuke 2.1, Breath 2.1, Pulse (余量查询) 2.5, Liujian (留剪) 2.2, Neiwai Link (内外屏联动, formerly Duet) 2.5, Lulu (噜噜桌宠) 1.9.21 and FoldLog (折记) 2.5. All eight apps ask for Internet and install-unknown-apps permissions, used only when you tap Check for updates to read the official version list (releases.json on the main site, with a Cloudflare Pages fallback) and download a new version; other features stay offline. Pulse also goes online to query the Codex or DeepSeek accounts you connect yourself. Auto-record in Liujian 2.2 makes Shizuku optional; core dual display in Neiwai Link 2.5 requires Shizuku — without it dual display cannot start and the app is barely usable (see the Shizuku section below). This does not cover network activity by Android, photo providers, GitHub or other apps.
 
 ## Shiguang · 拾光相框
 
@@ -44,7 +44,7 @@ Neiwai Link asks for seven permissions in total: Internet and install-unknown-ap
 
 ## Lulu · 噜噜桌宠
 
-Lulu 1.9.13 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
+Lulu 1.9.21 supports Android 11 or later and offers a partially translated English interface. It works offline without an account or Shizuku. The pet artwork you choose, rules, daily schedule and settings stay on your device.
 
 The app asks for seven permissions: Internet and install-unknown-apps (Check for updates only), drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and an optional check after restart.
 
