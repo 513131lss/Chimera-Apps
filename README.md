@@ -19,11 +19,11 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | **留剪 2.1** Clip · 本地剪贴板历史² | 历史、悬浮窗、入口、设置四个分区；记录文字并支持全文搜索、收藏、自动分类、多选合并，可拖动悬浮球点选复制，自动记录可选 Shizuku。 | [Liujian-2.1.apk](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/Liujian-2.1.apk) | Android 13 |
 | **内外屏联动 2.4** Neiwai Link · 折叠屏内外双屏³ | 概览、画板、工坊、设置四个分区；展开后用 Shizuku 点亮外屏独立窗口：画板、实时文字板、时钟、本地照片、外屏工坊排版；外屏亮度、避免外屏误触与切出继续展示。原名双映。 | [Duet-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/Duet-2.4.apk) | Android 13 |
 | **噜噜桌宠 1.9.6** · 桌宠陪伴 | 七种状态、轻动作、等高素材、悄悄话与小游戏，离线陪伴。 | [Lulu-1.9.6.apk](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/Lulu-1.9.6.apk) | Android 11 |
-| **折记 2.2** FoldLog · 屏幕时长记录 | 记录系统识别的屏幕状态与时长，可手动填写启用日期、保留未标日期的历史，并按需导出 JSON / CSV。不联网，不需要 Shizuku。 | [FoldLog-2.2.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/FoldLog-2.2.apk) | Android 9 |
+| **折记 2.4** FoldLog · 屏幕时长记录 | 记录系统识别的屏幕状态与时长；可导入手机里已有的系统使用历史，与折记记录合并成一套统计（今天 / 7 天 / 30 天 / 年度 / 全部，四类屏幕）；可手动填写启用日期，按需导出 JSON / CSV。不联网，不需要 Shizuku。 | [FoldLog-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk) | Android 9 |
 
 [📖 拾光相框详情](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html)　·　[📖 实时续航详情](https://513131lss.github.io/Chimera-Apps/apps/xuke.html)　·　[📖 余量查询详情](https://513131lss.github.io/Chimera-Apps/apps/pulse.html)　·　[📖 屏幕呼吸详情](https://513131lss.github.io/Chimera-Apps/apps/breath.html)　·　[📖 留剪详情](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)　·　[📖 内外屏联动详情](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)　·　[📖 折记详情](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html)　·　[🛠 Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)
 
-发布说明：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[余量查询 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.4)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.1)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.4)　·　[噜噜桌宠 1.9.6](https://github.com/513131lss/Chimera-Apps/releases/tag/lulu-1.9.6)　·　[折记 2.2](https://github.com/513131lss/Chimera-Apps/releases/tag/foldlog-2.2)
+发布说明：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/shiguang-2.0)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/preview-03)　·　[余量查询 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/pulse-2.4)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/tag/breath-2.0)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/tag/liujian-2.1)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/neiwai-2.4)　·　[噜噜桌宠 1.9.6](https://github.com/513131lss/Chimera-Apps/releases/tag/lulu-1.9.6)　·　[折记 2.4](https://github.com/513131lss/Chimera-Apps/releases/tag/foldlog-2.4)
 
 | 拾光相框 2.0 · 概览 | 实时续航 2.0 · 概览 | 余量查询 2.4 · 概览 | 屏幕呼吸 2.0 · 概览 | 留剪 2.1 · 历史 | 内外屏联动 2.4 · 概览 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -33,7 +33,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 
 以上均为界面示意图：拾光相框的山景、实时续航与余量查询的数值、屏幕呼吸的光效、留剪的链接 / 命令 / 验证码、内外屏联动的状态与时间都是示例数据，不是实机截图。更多预览见各自官网详情页。
 
-校验文件：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)　·　[噜噜桌宠 1.9.6](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/SHA256SUMS.txt)　·　[折记 2.2](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/SHA256SUMS.txt)（各款安装包通过对应发布标签下载）
+校验文件：[拾光相框 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.0/SHA256SUMS.txt)　·　[实时续航 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/preview-03/SHA256SUMS.txt)　·　[余量查询 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/SHA256SUMS.txt)　·　[屏幕呼吸 2.0](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.0/SHA256SUMS.txt)　·　[留剪 2.1](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.1/SHA256SUMS.txt)　·　[内外屏联动 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.4/SHA256SUMS.txt)　·　[噜噜桌宠 1.9.6](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-1.9.6/SHA256SUMS.txt)　·　[折记 2.4](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/SHA256SUMS.txt)（各款安装包通过对应发布标签下载）
 
 ¹ 最低系统取自安装包声明，不代表每台设备都测试过。主要在 OPPO Find N6 / ColorOS 17 上试用，其他折叠屏和直板机的反馈都欢迎。
 ² 留剪 2.1 只有「自动记录」会用到 Shizuku（可选，不需要 Root），其余功能不需要；详见下方 Shizuku 说明。
@@ -47,11 +47,11 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 
 [功能与权限说明](https://513131lss.github.io/Chimera-Apps/apps/lulu.html)
 
-## 折记 2.2 · FoldLog
+## 折记 2.4 · FoldLog
 
-在本机记录 Android 系统识别的屏幕状态与时长。启用日期可以手动填写，不知道日期的历史可以保留为未标日期，按需导出 JSON / CSV 到你选择的位置。支持 Android 9 及以上，但具体能识别哪些屏幕状态取决于机型。记录的是系统识别的屏幕时长，不是硬件面板实际点亮的时长；不支持识别的状态显示为未知。已验证可启动，不能保证各机型后台持续运行和记录准确性。
+在本机记录 Android 系统识别的屏幕状态与时长；统计首页先选范围（今天 / 7 天 / 30 天 / 年度 / 全部历史），把系统使用历史与折记自己的记录合并显示，分仅内屏、仅外屏、双屏同时、未区分屏幕四类。设置 → 历史数据来源可选择性授权「使用情况访问」导入手机已有的系统使用汇总与近期事件（只保存设备级时长和次数，不保存其他应用名称或内容），也支持导入电池历史摘要。启用日期可以手动填写，按需导出 JSON / CSV 到你选择的位置。支持 Android 9 及以上，但具体能识别哪些屏幕状态取决于机型。记录的是系统识别的屏幕时长，不是硬件面板实际点亮的时长；不支持识别的状态显示为未知。已验证可启动，不能保证各机型后台持续运行和记录准确性。
 
-包名：`studio.sola.foldlog` · [FoldLog-2.2.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.2/FoldLog-2.2.apk)（107,069 字节） · SHA-256：`63fd91c7c1f68496a08170da30a96470a4dba3ad5ab7e17a744d0fd01f622b19`
+包名：`studio.sola.foldlog` · [FoldLog-2.4.apk](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.4/FoldLog-2.4.apk)（152,125 字节） · SHA-256：`e93f5c1aa5d0c7c8ad9fab6805fdc56a363205a7334eb34ee47cb7be68de614d`
 
 [功能与权限说明](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html)
 
@@ -65,7 +65,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | 留剪 2.1 | 不联网 | 无 | 免费 |
 | 内外屏联动 2.4 | 不联网 | 无 | 免费 |
 | 噜噜桌宠 1.9.6 | 不联网 | 无 | 免费 |
-| 折记 2.2 | 不联网 | 无 | 免费 |
+| 折记 2.4 | 不联网 | 无 | 免费 |
 | 余量查询 2.4 | 是（仅查询官方服务） | 可选（Codex / DeepSeek） | 免费 |
 
 以上按公开安装包实际申请的权限核对。拾光相框、实时续航、屏幕呼吸、留剪、内外屏联动、噜噜桌宠、折记七款不申请联网权限；余量查询只连接你主动连接的 OpenAI / ChatGPT 与 DeepSeek 官方服务，你填写的授权信息在本机加密保存、密钥由手机系统保管，不经过自建服务器，没有广告，也没有使用统计。系统、照片选择器、浏览器和 GitHub 自身联网不属于这些应用。
@@ -75,7 +75,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 - [完整隐私说明（中文）](PRIVACY.md) · [English](PRIVACY.en.md)
 - 留剪 2.1 共申请 5 项权限（其中 1 项是 Shizuku 授权，仅「自动记录」使用；另外是悬浮窗、后台运行与发送通知），不联网，也不使用无障碍服务。历史保存在本机并加密，密钥由手机系统保管，不备份，卸载或清除数据会丢失。留剪不阻止截图、不过滤验证码 / 密码等文本、锁屏时也能记录和查看——复制敏感信息前请先停止记录，详见[留剪详情页](https://513131lss.github.io/Chimera-Apps/apps/liujian.html)。
 - 内外屏联动 2.4 共申请 5 项权限（Shizuku 授权仅用于「双屏展示」；后台运行、发送通知与保持屏幕常亮只在后台保持时使用），不联网；本地画框、签名与工坊方案只在本机，详见[内外屏联动详情页](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html)。
-- 折记 2.2 使用前台服务记录屏幕时长，用通知显示记录状态，开机后检查可选且默认关闭。不申请联网或存储权限，不使用无障碍服务，也不需要 Shizuku。历史保存在本机，只有你主动操作才会导出 JSON / CSV。详见[折记详情页](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html)。
+- 折记 2.4 使用前台服务记录屏幕时长，用通知显示记录状态，开机后检查可选且默认关闭；「使用情况访问」完全可选，只在导入系统历史时使用。不申请联网或存储权限，不使用无障碍服务，也不需要 Shizuku。历史保存在本机，只有你主动操作才会导出 JSON / CSV。详见[折记详情页](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html)。
 - [Shizuku 说明](https://513131lss.github.io/Chimera-Apps/shizuku.html)：留剪的自动记录可选 Shizuku；内外屏联动的双屏展示必须使用 Shizuku，没有它无法开启双屏、应用基本无法使用；均可随时停止与撤销。
 - 屏幕呼吸 2.0 保留可选的「使用情况访问」（用来判断当前在用哪个应用），只在本机判断，不保存使用记录、不读取页面内容。权限按需授予，可在应用内停止，或在系统设置里撤销悬浮窗、通知等授权。使用敏感权限前请先读说明，不必为了试用全部允许。
 
@@ -92,7 +92,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | 余量查询 2.4 | 无 | 全部不需要（需联网查询官方服务与可选账户） |
 | 屏幕呼吸 2.0 | 无 | 全部不需要（可选「使用情况访问」） |
 | 噜噜桌宠 1.9.6 | 无 | 全部不需要 |
-| 折记 2.2 | 无 | 记录、历史和导出均不需要 |
+| 折记 2.4 | 无 | 记录、历史和导出均不需要 |
 
 - 设备重启、Shizuku 重启或记录被系统清理后，需要在留剪里重新开启自动记录；通知和首页状态会显示当前是否在记录。
 - 内外屏联动的双屏展示同样依赖 Shizuku 连接：设备重启、Shizuku 重启或断开后外屏展示会停止，需要回到「概览」重新点「开启双屏」。
@@ -141,7 +141,7 @@ Chimera Apps 是一组给折叠屏和 Android 手机做的免费小工具：桌�
 | 留剪 2.1 | 已发布，自动记录可选 Shizuku（liujian-2.1） |
 | 内外屏联动 2.4 | 已发布，双屏展示需要 Shizuku（neiwai-2.4） |
 | 噜噜桌宠 1.9.6 | 已发布 |
-| 折记 2.2 | 已发布，本地屏幕时长记录（foldlog-2.2） |
+| 折记 2.4 | 已发布，本地屏幕时长记录（foldlog-2.4） |
 
 正在进行：操作体验继续打磨（少用长按）、改进后的操作方式逐个应用到八款应用、适配更多折叠屏机型与使用场景、细节逐步改进。
 
