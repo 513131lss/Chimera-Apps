@@ -31,12 +31,12 @@
       "id": "pulse",
       "name": "余量查询 / Pulse",
       "package": "studio.sola.pulse",
-      "version": "2.1",
-      "versionCode": 20,
-      "tag": "pulse-2.1",
-      "apk": "Pulse-2.1.apk",
-      "sha256": "bc6017a4b11e3f088a104dac2d01805bbedadc9a67e337886646965b4ba35b20",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.1/Pulse-2.1.apk"
+      "version": "2.4",
+      "versionCode": 23,
+      "tag": "pulse-2.4",
+      "apk": "Pulse-2.4.apk",
+      "sha256": "33aa45bc9a8806fdb2d7c39e7836e9a516e245af2ba55a131f26f185d73e77e8",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.4/Pulse-2.4.apk"
     },
     {
       "id": "breath",
