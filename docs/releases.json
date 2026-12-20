@@ -31,23 +31,23 @@
       "id": "pulse",
       "name": "余量查询 / Pulse",
       "package": "studio.sola.pulse",
-      "version": "2.6",
-      "versionCode": 25,
-      "tag": "pulse-2.6",
-      "apk": "Pulse-2.6.apk",
-      "sha256": "95496ff50173f80719957452c75cdfbfb12459278bad84419f6aa6c1f47f59b6",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.6/Pulse-2.6.apk"
+      "version": "2.7",
+      "versionCode": 26,
+      "tag": "pulse-2.7",
+      "apk": "Pulse-2.7.apk",
+      "sha256": "00679632158aee8d7c966eeaa2aec6c0937530e16f53e45c306d4860c739f0cf",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.7/Pulse-2.7.apk"
     },
     {
       "id": "breath",
       "name": "屏幕呼吸 / Breath",
       "package": "studio.sola.breath",
-      "version": "2.2",
-      "versionCode": 10,
-      "tag": "breath-2.2",
-      "apk": "Breath-2.2.apk",
-      "sha256": "eada55c8e0a0dc42402e712b18f6c8ee907e96c3a9343a7574ca18d559c547a6",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.2/Breath-2.2.apk"
+      "version": "2.3",
+      "versionCode": 11,
+      "tag": "breath-2.3",
+      "apk": "Breath-2.3.apk",
+      "sha256": "45cc1d512a0da378a59385dfeec5b71980dba49f170e04c10c1871685ad5141c",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk"
     },
     {
       "id": "liujian",
@@ -86,23 +86,23 @@
       "id": "foldlog",
       "name": "折记 / FoldLog",
       "package": "studio.sola.foldlog",
-      "version": "2.13",
-      "versionCode": 15,
-      "tag": "foldlog-2.13",
-      "apk": "FoldLog-2.13.apk",
-      "sha256": "e5206268c0da7d6073a9ba485d5a25b1705ba66a9b1d42f09b895acd1662e30f",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.13/FoldLog-2.13.apk"
+      "version": "2.15",
+      "versionCode": 17,
+      "tag": "foldlog-2.15",
+      "apk": "FoldLog-2.15.apk",
+      "sha256": "9631030ba7509dae14372942dc2b3cd8c70fee1505dd1ec1a3e879d20c01f569",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.15/FoldLog-2.15.apk"
     },
     {
       "id": "portal",
       "name": "任意门 / Portal",
       "package": "studio.sola.portal",
-      "version": "2.2",
-      "versionCode": 4,
-      "tag": "portal-2.2",
-      "apk": "Portal-2.2.apk",
-      "sha256": "85c0a9f604f5d63bbb073c6bdd6e70034d4db81a7ca575acdf855b949a797d49",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.2/Portal-2.2.apk"
+      "version": "2.4",
+      "versionCode": 6,
+      "tag": "portal-2.4",
+      "apk": "Portal-2.4.apk",
+      "sha256": "91cca7e8c9eacfaf17b1c5739827a6a4911cbb55674bfe0756d7a503202051e8",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.4/Portal-2.4.apk"
     }
   ]
 }
