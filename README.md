@@ -11,13 +11,13 @@
 | 应用 | 用途 | 使用条件 | 下载 |
 | --- | --- | --- | --- |
 | [实时续航 · 2.2](https://513131lss.github.io/Chimera-Apps/apps/xuke.html) | 估算电池还能用多久、多久充满。 | Android 9+ · 估算值仅供参考 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.2/Xuke-2.2.apk) |
-| [余量查询 · 2.6](https://513131lss.github.io/Chimera-Apps/apps/pulse.html) | 查看 Codex 额度和 DeepSeek 余额。 | Android 9+ · 查询需联网 · 中文界面 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.6/Pulse-2.6.apk) |
-| [折记 FoldLog · 2.13](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html) | 记录手机开合次数、半开活动和屏幕用时。 | Android 9+ · 开合统计需设备支持 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.13/FoldLog-2.13.apk) |
-| [任意门 · 2.2](https://513131lss.github.io/Chimera-Apps/apps/portal.html) | 把常用应用放进悬浮窗口，快速打开或预览通知。 | Android 9+ · 不联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.2/Portal-2.2.apk) |
+| [余量查询 · 2.7](https://513131lss.github.io/Chimera-Apps/apps/pulse.html) | 查看 Codex 额度与七日预算节奏、DeepSeek 余额。 | Android 9+ · 查询需联网 · 中文界面 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.7/Pulse-2.7.apk) |
+| [折记 FoldLog · 2.15](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html) | 记录开合及屏幕用时，滚动查看舒展版应用状态组件。 | Android 9+ · 开合统计需设备支持 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.15/FoldLog-2.15.apk) |
+| [任意门 · 2.4](https://513131lss.github.io/Chimera-Apps/apps/portal.html) | 常驻悬浮入口快速打开常用应用或预览通知，不再进入应用自动隐藏。 | Android 9+ · 不联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.4/Portal-2.4.apk) |
 | [留剪 · 2.6](https://513131lss.github.io/Chimera-Apps/apps/liujian.html) | 保存、查找和再次使用复制过的文字。 | Android 13+ · 自动记录可选 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.6/Liujian-2.6.apk) |
 | [内外屏联动 · 2.6](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html) | 用内屏操作，让外屏显示文字、照片或时钟。 | Android 13+ · 双屏功能必须用 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.6/Duet-2.6.apk) |
 | [拾光相框 · 2.1](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html) | 把喜欢的照片做成桌面相框小组件。 | Android 9+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.1/Shiguang-2.1.apk) |
-| [屏幕呼吸 · 2.2](https://513131lss.github.io/Chimera-Apps/apps/breath.html) | 为屏幕边缘添加灯光效果与通知提示。 | Android 12+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.2/Breath-2.2.apk) |
+| [屏幕呼吸 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/breath.html) | 15 种边缘灯效与 15 类事件，内外屏可独立静态常亮。 | Android 12+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
 | [噜噜桌宠 · 2.1](https://513131lss.github.io/Chimera-Apps/apps/lulu.html) | 让小宠物陪伴桌面，支持自定义图片和专注计时。 | Android 11+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.1/Lulu-2.1.apk) |
 
 ## 安装与更新
@@ -42,3 +42,5 @@
 欢迎提供应用版本、机型、系统版本、复现步骤和实际情况。反馈公开可见，请隐去个人信息，不要上传私人日志、照片或账号凭据。
 
 [提交反馈](https://github.com/513131lss/Chimera-Apps/issues/new/choose) · [路线图](https://513131lss.github.io/Chimera-Apps/roadmap.html)
+
+路线图包含体验与可靠性、产品探索两类方向；概念研究不代表已发布功能，不承诺日期，适合时优先融入现有工具。

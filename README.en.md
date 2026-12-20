@@ -11,13 +11,13 @@ Nine free Android apps. Install each independently, without root. Choose a tool 
 | App | What it does | Requirements | Download |
 | --- | --- | --- | --- |
 | [Xuke · 2.2](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html) | Estimate battery time left and time to full charge. | Android 9+ · Estimates, not guarantees | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.2/Xuke-2.2.apk) |
-| [Pulse · 2.6](https://513131lss.github.io/Chimera-Apps/en/apps/pulse.html) | Check Codex quotas and DeepSeek balances. | Android 9+ · Online queries · Chinese UI | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.6/Pulse-2.6.apk) |
-| [FoldLog · 2.13](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html) | Track folds, half-open activity and screen usage. | Android 9+ · Fold tracking needs device support | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.13/FoldLog-2.13.apk) |
-| [Portal · 2.2](https://513131lss.github.io/Chimera-Apps/en/apps/portal.html) | Open favorite apps or preview notifications from floating shortcuts. | Android 9+ · No internet access | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.2/Portal-2.2.apk) |
+| [Pulse · 2.7](https://513131lss.github.io/Chimera-Apps/en/apps/pulse.html) | Check Codex quota and weekly budget pacing, plus DeepSeek balance. | Android 9+ · Online queries · Chinese UI | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.7/Pulse-2.7.apk) |
+| [FoldLog · 2.15](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html) | Track folds and screen usage, with a roomier scrollable app-status widget. | Android 9+ · Fold tracking needs device support | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.15/FoldLog-2.15.apk) |
+| [Portal · 2.4](https://513131lss.github.io/Chimera-Apps/en/apps/portal.html) | Persistent floating shortcuts to apps and notification previews, without auto-hide when opening apps. | Android 9+ · No internet access | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.4/Portal-2.4.apk) |
 | [Liujian · 2.6](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html) | Save, search and reuse copied text. | Android 13+ · Shizuku optional for auto-record | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.6/Liujian-2.6.apk) |
 | [Neiwai Link · 2.6](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html) | Use the inner screen to show text, photos or a clock on the cover screen. | Android 13+ · Dual-screen mode requires Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.6/Duet-2.6.apk) |
 | [Shiguang · 2.1](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html) | Turn favorite photos into home screen frame widgets. | Android 9+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.1/Shiguang-2.1.apk) |
-| [Breath · 2.2](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | Add edge lighting and notification light effects. | Android 12+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.2/Breath-2.2.apk) |
+| [Breath · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | 15 edge-light styles and 15 event rules, with independent static inner/cover lighting. | Android 12+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
 | [Lulu · 2.1](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html) | Keep a little desktop pet with custom images and a focus timer. | Android 11+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.1/Lulu-2.1.apk) |
 
 ## Install and update
@@ -42,3 +42,5 @@ Nine free Android apps. Install each independently, without root. Choose a tool 
 Share the app version, device, Android version, steps and what happened. Issues are public: hide personal information and do not post private logs, photos or credentials.
 
 [Send feedback](https://github.com/513131lss/Chimera-Apps/issues/new/choose) · [Roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html)
+
+The roadmap covers experience and reliability, and product exploration. Concepts are not released features or dated commitments; integration into existing apps is preferred where suitable.
