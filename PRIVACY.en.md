@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · [Back to the English guide](README.en.md)
 
-Applies to Shiguang 2.1, Xuke 2.2, Breath 2.3, Pulse 2.7, Liujian 2.6, Neiwai Link 2.6, Lulu 2.1, FoldLog 2.15 and Portal 2.4. The declared permissions have been checked against these published APK manifests; intended use follows public app descriptions, not an independent audit of runtime behaviour. Seven apps use the network for user-initiated update checks and downloads. Pulse also connects to official Codex and DeepSeek services for accounts you connect. Eight apps declare Internet and install-unknown-apps permissions; Portal declares no Internet permission. Android, photo providers, GitHub and other apps may use the network independently. Local storage is not a safety guarantee: information may be visible on screen or in exported files or backups.
+Applies to Shiguang 2.1, Xuke 2.2, Breath 2.3, Pulse 2.7, Liujian 2.6, Neiwai Link 2.6, Lulu 2.2, FoldLog 2.15 and Portal 2.4. The declared permissions have been checked against these published APK manifests; intended use follows public app descriptions, not an independent audit of runtime behaviour. Seven apps use the network for user-initiated update checks and downloads. Pulse also connects to official Codex and DeepSeek services for accounts you connect. Eight apps declare Internet and install-unknown-apps permissions; Portal declares no Internet permission. Android, photo providers, GitHub and other apps may use the network independently. Local storage is not a safety guarantee: information may be visible on screen or in exported files or backups.
 
 ## Shiguang · 拾光相框
 
@@ -48,7 +48,7 @@ Neiwai Link asks for nine permissions in total: Internet and install-unknown-app
 
 ## Lulu · 噜噜桌宠
 
-Lulu 2.1 supports Android 11 or later and offers Chinese and English main screens; some lines and settings are still Chinese. It works without an account or Shizuku and uses the network only for user-initiated updates. The pet artwork you choose, rules, daily schedule and settings stay on your device.
+Lulu 2.2 supports Android 11 or later and offers Chinese and English main screens; some lines and settings are still Chinese. It works without an account or Shizuku and uses the network only for user-initiated updates. The pet artwork you choose, rules, daily schedule and settings stay on your device.
 
 The app asks for eight permissions: Internet and install-unknown-apps (Check for updates only), exact alarms (attempted recovery after task removal), drawing over other apps (to show your pet), sending notifications (running status and a backup menu entry), running in the background, background running for this particular purpose (both keep the pet visible), and boot completion for automatic restore. Exact alarms are used for attempted recovery; timing and success depend on Android.
 
