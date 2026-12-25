@@ -12,12 +12,12 @@ Nine free Android apps. Install each independently, without root. Choose a tool 
 | --- | --- | --- | --- |
 | [Xuke · 2.6](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html) | Estimate battery time left and time to full charge. | Android 9+ · Estimates, not guarantees | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.6/Xuke-2.6.apk) |
 | [Pulse · 2.25](https://513131lss.github.io/Chimera-Apps/en/apps/pulse.html) | Check Codex quota and weekly budget pacing, plus DeepSeek balance. | Android 9+ · Online queries · Chinese UI | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.25/Pulse-2.25.apk) |
-| [FoldLog · 2.19](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html) | Track folds and screen usage, with a roomier scrollable app-status widget. | Android 9+ · Fold tracking needs device support | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.19/FoldLog-2.19.apk) |
+| [FoldLog · 2.32](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html) | Explore folding and screen-time trends, memory and app status. | Android 9+ · Fold tracking needs device support | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.32/FoldLog-2.32.apk) |
 | [Portal · 2.8](https://513131lss.github.io/Chimera-Apps/en/apps/portal.html) | Persistent floating shortcuts to apps and notification previews, without auto-hide when opening apps. | Android 9+ · No internet access | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.8/Portal-2.8.apk) |
 | [Liujian · 2.10](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html) | Save, search and reuse copied text. | Android 13+ · Shizuku optional for auto-record | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.10/Liujian-2.10.apk) |
 | [Neiwai Link · 2.9](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html) | Use the inner screen to show text, photos or a clock on the cover screen. | Android 13+ · Dual-screen mode requires Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.9/Duet-2.9.apk) |
 | [Shiguang · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html) | Turn favorite photos into home screen frame widgets. | Android 9+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.3/Shiguang-2.3.apk) |
-| [Breath · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | 15 edge-light styles and 15 event rules, with independent static inner/cover lighting. | Android 12+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
+| [Breath · 2.13](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | Independent edge lighting, event alerts and optional live weather. | Android 12+ · Updates & optional weather | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.13/Breath-2.13.apk) |
 | [Lulu · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html) | Floating pet with custom art, a focus timer and four frame pacing profiles. | Android 11+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.3/Lulu-2.3.apk) |
 
 ## December 25 · Preview updates
@@ -40,8 +40,8 @@ Nine free Android apps. Install each independently, without root. Choose a tool 
 
 ## Privacy and permissions
 
-- Portal does not have internet permission. Seven apps use the network for user-initiated updates; Pulse also queries the connected official account services and an optional usage gateway.
-- Shizuku is required for Neiwai Link’s dual-screen display, optional for Liujian’s automatic recording and FoldLog’s background app list. The other six apps do not need it.
+- Portal does not have internet permission. Breath connects for optional weather and updates. Six apps use the network for user-initiated updates; Pulse also queries the connected official account services and an optional usage gateway.
+- Shizuku is required for Neiwai Link’s dual-screen display, optional for Liujian’s automatic recording and FoldLog’s enhanced detection and app controls. The other six apps do not need it.
 - Android version requirements are minimums, not a guarantee of device compatibility. Background recovery can be interrupted by the operating system.
 
 [Safety and privacy](https://513131lss.github.io/Chimera-Apps/en/trust.html) · [Shizuku guide](https://513131lss.github.io/Chimera-Apps/en/shizuku.html) · [Detailed privacy notes](PRIVACY.en.md)

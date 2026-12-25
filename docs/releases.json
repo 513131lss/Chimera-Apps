@@ -42,12 +42,12 @@
       "id": "breath",
       "name": "屏幕呼吸 / Breath",
       "package": "studio.sola.breath",
-      "version": "2.3",
-      "versionCode": 11,
-      "tag": "breath-2.3",
-      "apk": "Breath-2.3.apk",
-      "sha256": "45cc1d512a0da378a59385dfeec5b71980dba49f170e04c10c1871685ad5141c",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk"
+      "version": "2.13",
+      "versionCode": 25,
+      "tag": "breath-2.13",
+      "apk": "Breath-2.13.apk",
+      "sha256": "9f761d57a3d250e56ddcdfbabc1c154b1260f4b1f1e04862ac955da6697c2be2",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.13/Breath-2.13.apk"
     },
     {
       "id": "liujian",
@@ -86,12 +86,12 @@
       "id": "foldlog",
       "name": "折记 / FoldLog",
       "package": "studio.sola.foldlog",
-      "version": "2.19",
-      "versionCode": 21,
-      "tag": "foldlog-2.19",
-      "apk": "FoldLog-2.19.apk",
-      "sha256": "ec6fa0914f88c22d5beeb5333891113df54ac2ef19ad1285a7ad58be4e35c27d",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.19/FoldLog-2.19.apk"
+      "version": "2.32",
+      "versionCode": 34,
+      "tag": "foldlog-2.32",
+      "apk": "FoldLog-2.32.apk",
+      "sha256": "7a9d96c655ccf8dc4a0e0f6ca2edd8d778924372241ac7e4248e651be2b56c9b",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.32/FoldLog-2.32.apk"
     },
     {
       "id": "portal",

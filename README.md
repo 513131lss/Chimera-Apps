@@ -12,12 +12,12 @@
 | --- | --- | --- | --- |
 | [实时续航 · 2.6](https://513131lss.github.io/Chimera-Apps/apps/xuke.html) | 估算电池还能用多久、多久充满。 | Android 9+ · 估算值仅供参考 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.6/Xuke-2.6.apk) |
 | [余量查询 · 2.25](https://513131lss.github.io/Chimera-Apps/apps/pulse.html) | 查看 Codex 额度与七日预算节奏、DeepSeek 余额。 | Android 9+ · 查询需联网 · 中文界面 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.25/Pulse-2.25.apk) |
-| [折记 FoldLog · 2.19](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html) | 记录开合及屏幕用时，滚动查看舒展版应用状态组件。 | Android 9+ · 开合统计需设备支持 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.19/FoldLog-2.19.apk) |
+| [折记 FoldLog · 2.32](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html) | 查看折叠与屏幕使用趋势、内存和应用状态。 | Android 9+ · 开合统计需设备支持 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.32/FoldLog-2.32.apk) |
 | [任意门 · 2.8](https://513131lss.github.io/Chimera-Apps/apps/portal.html) | 常驻悬浮入口快速打开常用应用或预览通知，不再进入应用自动隐藏。 | Android 9+ · 不联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.8/Portal-2.8.apk) |
 | [留剪 · 2.10](https://513131lss.github.io/Chimera-Apps/apps/liujian.html) | 保存、查找和再次使用复制过的文字。 | Android 13+ · 自动记录可选 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.10/Liujian-2.10.apk) |
 | [内外屏联动 · 2.9](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html) | 用内屏操作，让外屏显示文字、照片或时钟。 | Android 13+ · 双屏功能必须用 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.9/Duet-2.9.apk) |
 | [拾光相框 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html) | 把喜欢的照片做成桌面相框小组件。 | Android 9+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.3/Shiguang-2.3.apk) |
-| [屏幕呼吸 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/breath.html) | 15 种边缘灯效与 15 类事件，内外屏可独立静态常亮。 | Android 12+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
+| [屏幕呼吸 · 2.13](https://513131lss.github.io/Chimera-Apps/apps/breath.html) | 内外屏独立边缘灯效、事件提醒与可选实时天气。 | Android 12+ · 更新与可选天气 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.13/Breath-2.13.apk) |
 | [噜噜桌宠 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/lulu.html) | 桌宠支持自定义图片、专注计时和四档自适应帧率。 | Android 11+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.3/Lulu-2.3.apk) |
 
 ## 12 月 25 日 · 预览版更新
@@ -40,8 +40,8 @@
 
 ## 权限与隐私
 
-- 任意门没有联网权限。七款应用仅在主动检查或下载更新时联网；余量查询还会访问用户连接的官方账户服务及可选用量网关。
-- 内外屏联动的双屏展示需要 Shizuku；留剪自动记录、折记后台应用列表按需使用；其余六款不需要。
+- 任意门没有联网权限。屏幕呼吸可联网查天气及更新，另六款仅在主动更新时联网；余量查询还会访问用户连接的官方账户服务及可选用量网关。
+- 内外屏联动的双屏展示需要 Shizuku；留剪自动记录、折记的增强识别与应用管理按需使用；其余六款不需要。
 - Android 最低版本不代表所有机型兼容；后台运行和自动恢复仍可能受系统限制。
 
 [安全与隐私](https://513131lss.github.io/Chimera-Apps/trust.html) · [Shizuku 使用说明](https://513131lss.github.io/Chimera-Apps/shizuku.html) · [完整隐私说明](PRIVACY.md)
