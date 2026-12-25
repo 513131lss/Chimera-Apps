@@ -10,15 +10,24 @@
 
 | 应用 | 用途 | 使用条件 | 下载 |
 | --- | --- | --- | --- |
-| [实时续航 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/xuke.html) | 估算电池还能用多久、多久充满。 | Android 9+ · 估算值仅供参考 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.3/Xuke-2.3.apk) |
-| [余量查询 · 2.8](https://513131lss.github.io/Chimera-Apps/apps/pulse.html) | 查看 Codex 额度与七日预算节奏、DeepSeek 余额。 | Android 9+ · 查询需联网 · 中文界面 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.8/Pulse-2.8.apk) |
+| [实时续航 · 2.6](https://513131lss.github.io/Chimera-Apps/apps/xuke.html) | 估算电池还能用多久、多久充满。 | Android 9+ · 估算值仅供参考 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-2.6/Xuke-2.6.apk) |
+| [余量查询 · 2.25](https://513131lss.github.io/Chimera-Apps/apps/pulse.html) | 查看 Codex 额度与七日预算节奏、DeepSeek 余额。 | Android 9+ · 查询需联网 · 中文界面 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-2.25/Pulse-2.25.apk) |
 | [折记 FoldLog · 2.19](https://513131lss.github.io/Chimera-Apps/apps/foldlog.html) | 记录开合及屏幕用时，滚动查看舒展版应用状态组件。 | Android 9+ · 开合统计需设备支持 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-2.19/FoldLog-2.19.apk) |
-| [任意门 · 2.5](https://513131lss.github.io/Chimera-Apps/apps/portal.html) | 常驻悬浮入口快速打开常用应用或预览通知，不再进入应用自动隐藏。 | Android 9+ · 不联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.5/Portal-2.5.apk) |
-| [留剪 · 2.8](https://513131lss.github.io/Chimera-Apps/apps/liujian.html) | 保存、查找和再次使用复制过的文字。 | Android 13+ · 自动记录可选 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.8/Liujian-2.8.apk) |
-| [内外屏联动 · 2.7](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html) | 用内屏操作，让外屏显示文字、照片或时钟。 | Android 13+ · 双屏功能必须用 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.7/Duet-2.7.apk) |
-| [拾光相框 · 2.2](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html) | 把喜欢的照片做成桌面相框小组件。 | Android 9+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.2/Shiguang-2.2.apk) |
+| [任意门 · 2.8](https://513131lss.github.io/Chimera-Apps/apps/portal.html) | 常驻悬浮入口快速打开常用应用或预览通知，不再进入应用自动隐藏。 | Android 9+ · 不联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-2.8/Portal-2.8.apk) |
+| [留剪 · 2.10](https://513131lss.github.io/Chimera-Apps/apps/liujian.html) | 保存、查找和再次使用复制过的文字。 | Android 13+ · 自动记录可选 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-2.10/Liujian-2.10.apk) |
+| [内外屏联动 · 2.9](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html) | 用内屏操作，让外屏显示文字、照片或时钟。 | Android 13+ · 双屏功能必须用 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.9/Duet-2.9.apk) |
+| [拾光相框 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html) | 把喜欢的照片做成桌面相框小组件。 | Android 9+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.3/Shiguang-2.3.apk) |
 | [屏幕呼吸 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/breath.html) | 15 种边缘灯效与 15 类事件，内外屏可独立静态常亮。 | Android 12+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
 | [噜噜桌宠 · 2.2](https://513131lss.github.io/Chimera-Apps/apps/lulu.html) | 让小宠物陪伴桌面，支持自定义图片和专注计时。 | Android 11+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.2/Lulu-2.2.apk) |
+
+## 12 月 25 日 · 预览版更新
+
+- **拾光相框 2.3** — 宽屏并排查看照片网格与取景，窄窗逐层进入详情。调整窗口时保留编辑草稿与照片位置，原有桌面相框继续使用。
+- **实时续航 2.6** — 可对照续航估算与五分钟电流曲线，窄窗用标签切换；工坊和设置独立滚动。只在需要显示时处理续航模板，估算值仅供参考。
+- **余量查询 2.25** — 工坊支持分栏预览和分组选择字段，减少悬浮窗重复绘制。可选用量网关支持按本地日期查看 API 用量、估算消费及手动校准。估算不等于官方账单或赠金余额。
+- **留剪 2.10** — 历史与全文可独立滚动，窄窗返回列表时保留搜索和阅读位置。普通历史按页加载，减少重复刷新。自动记录仍可选用 Shizuku。
+- **内外屏联动 2.9** — 宽屏把预览和控制分开，窄窗切换标签后可回到之前的分组。照片不可见一段时间后释放缓存。双屏展示仍需兼容的折叠屏和 Shizuku。
+- **任意门 2.8** — 宽屏并排选择应用和预览入口，窄窗用标签切换。轻微移动不易被当作拖动，取消手势不会启动应用或保存新位置。可在设置里查看点击统计。
 
 ## 安装与更新
 
@@ -31,7 +40,7 @@
 
 ## 权限与隐私
 
-- 任意门没有联网权限。七款应用仅在主动检查或下载更新时联网；余量查询还会访问用户连接的官方账户服务。
+- 任意门没有联网权限。七款应用仅在主动检查或下载更新时联网；余量查询还会访问用户连接的官方账户服务及可选用量网关。
 - 内外屏联动的双屏展示需要 Shizuku；留剪自动记录、折记后台应用列表按需使用；其余六款不需要。
 - Android 最低版本不代表所有机型兼容；后台运行和自动恢复仍可能受系统限制。
 
