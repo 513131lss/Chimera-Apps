@@ -18,7 +18,7 @@ Nine free Android apps. Install each independently, without root. Choose a tool 
 | [Neiwai Link · 2.9](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html) | Use the inner screen to show text, photos or a clock on the cover screen. | Android 13+ · Dual-screen mode requires Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.9/Duet-2.9.apk) |
 | [Shiguang · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html) | Turn favorite photos into home screen frame widgets. | Android 9+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.3/Shiguang-2.3.apk) |
 | [Breath · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | 15 edge-light styles and 15 event rules, with independent static inner/cover lighting. | Android 12+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
-| [Lulu · 2.2](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html) | Keep a little desktop pet with custom images and a focus timer. | Android 11+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.2/Lulu-2.2.apk) |
+| [Lulu · 2.3](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html) | Floating pet with custom art, a focus timer and four frame pacing profiles. | Android 11+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.3/Lulu-2.3.apk) |
 
 ## December 25 · Preview updates
 
