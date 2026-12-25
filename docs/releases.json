@@ -75,12 +75,12 @@
       "id": "lulu",
       "name": "噜噜桌宠 / Lulu",
       "package": "studio.sola.lulu",
-      "version": "2.2",
-      "versionCode": 35,
-      "tag": "lulu-2.2",
-      "apk": "Lulu-2.2.apk",
-      "sha256": "2367d10860f947df908d66e5817fd5f8b903bfa94ad2a53908908b37e85855cf",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.2/Lulu-2.2.apk"
+      "version": "2.3",
+      "versionCode": 36,
+      "tag": "lulu-2.3",
+      "apk": "Lulu-2.3.apk",
+      "sha256": "b3d808cd44735253e256e8825574050d145ea839e667f108469a8b40c472dd62",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.3/Lulu-2.3.apk"
     },
     {
       "id": "foldlog",

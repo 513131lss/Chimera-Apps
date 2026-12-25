@@ -18,7 +18,7 @@
 | [内外屏联动 · 2.9](https://513131lss.github.io/Chimera-Apps/apps/neiwai.html) | 用内屏操作，让外屏显示文字、照片或时钟。 | Android 13+ · 双屏功能必须用 Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-2.9/Duet-2.9.apk) |
 | [拾光相框 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/shiguang.html) | 把喜欢的照片做成桌面相框小组件。 | Android 9+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-2.3/Shiguang-2.3.apk) |
 | [屏幕呼吸 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/breath.html) | 15 种边缘灯效与 15 类事件，内外屏可独立静态常亮。 | Android 12+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-2.3/Breath-2.3.apk) |
-| [噜噜桌宠 · 2.2](https://513131lss.github.io/Chimera-Apps/apps/lulu.html) | 让小宠物陪伴桌面，支持自定义图片和专注计时。 | Android 11+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.2/Lulu-2.2.apk) |
+| [噜噜桌宠 · 2.3](https://513131lss.github.io/Chimera-Apps/apps/lulu.html) | 桌宠支持自定义图片、专注计时和四档自适应帧率。 | Android 11+ · 仅检查更新时联网 | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-2.3/Lulu-2.3.apk) |
 
 ## 12 月 25 日 · 预览版更新
 
