@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "channel": "preview",
   "repository": "513131lss/Chimera-Apps",
   "policy": "Current downloads and their SHA-256 for each app. Older releases are kept in Releases history.",
   "apps": [
     {
       "id": "shiguang",
-      "name": "拾光相框 / Shiguang",
+      "name": "拾光相框 / PhotoFrame",
       "package": "studio.sola.frame",
-      "version": "3.0.1",
-      "versionCode": 18,
-      "tag": "shiguang-3.0.1",
-      "apk": "Shiguang-3.0.1.apk",
-      "sha256": "463a23ed04b853df76995e149f49ec156aac7c1bda311f917511cc2474406ed4",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-3.0.1/Shiguang-3.0.1.apk"
+      "version": "3.0.4",
+      "versionCode": 21,
+      "tag": "photoframe-3.0.4",
+      "apk": "PhotoFrame-3.0.4.apk",
+      "sha256": "17a191a5d3f1933395524d5814c41a9902f7cc20ab724ea5ee2a9407b7c4271f",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/photoframe-3.0.4/PhotoFrame-3.0.4.apk"
     },
     {
       "id": "xuke",
-      "name": "实时续航 / Xuke",
+      "name": "实时续航 / BatteryTime",
       "package": "studio.sola.xuke",
-      "version": "3.0.1",
-      "versionCode": 15,
-      "tag": "xuke-3.0.1",
-      "apk": "Xuke-3.0.1.apk",
-      "sha256": "5a1b610f1137236acf4467ba2c803f1fb5441ff7f1d2705318ddc9aaea472934",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/xuke-3.0.1/Xuke-3.0.1.apk"
+      "version": "3.0.5",
+      "versionCode": 19,
+      "tag": "batterytime-3.0.5",
+      "apk": "BatteryTime-3.0.5.apk",
+      "sha256": "9286c0953e20d193213291b2689f93d20cb4e19e7eaea940ce436bd56e94d3c2",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/batterytime-3.0.5/BatteryTime-3.0.5.apk"
     },
     {
       "id": "pulse",
       "name": "余量查询 / Pulse",
       "package": "studio.sola.pulse",
-      "version": "3.0.1",
-      "versionCode": 46,
-      "tag": "pulse-3.0.1",
-      "apk": "Pulse-3.0.1.apk",
-      "sha256": "0c00babfe16351a50275bac606501cc8bfef07586a39035200d13d05f1598c84",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-3.0.1/Pulse-3.0.1.apk"
+      "version": "3.0.4",
+      "versionCode": 49,
+      "tag": "pulse-3.0.4",
+      "apk": "Pulse-3.0.4.apk",
+      "sha256": "80694bb578cee8e9a94d6ec7b9d2f0ce78a9ed7a36beb704c9cbac360e307d24",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pulse-3.0.4/Pulse-3.0.4.apk"
     },
     {
       "id": "breath",
@@ -51,58 +51,58 @@
     },
     {
       "id": "liujian",
-      "name": "留剪 / Clip",
+      "name": "全局剪贴板 / ClipLog",
       "package": "studio.sola.clip",
-      "version": "3.0.1",
-      "versionCode": 19,
-      "tag": "liujian-3.0.1",
-      "apk": "Liujian-3.0.1.apk",
-      "sha256": "98f89821dcdf26c74c9d9855b72e2009c2d88d957c6bc6f69cf300fb1ac9f888",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/liujian-3.0.1/Liujian-3.0.1.apk"
+      "version": "3.0.4",
+      "versionCode": 22,
+      "tag": "cliplog-3.0.4",
+      "apk": "ClipLog-3.0.4.apk",
+      "sha256": "fe9e4d90d791a88aba8037dac08a7b6a0d4dc1d09f20c35c652da3e78682dd46",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/cliplog-3.0.4/ClipLog-3.0.4.apk"
     },
     {
       "id": "neiwai",
-      "name": "内外屏联动 / Neiwai Link",
+      "name": "内外屏联动 / DualView",
       "package": "studio.sola.duet",
-      "version": "3.0.1",
-      "versionCode": 27,
-      "tag": "neiwai-3.0.1",
-      "apk": "Duet-3.0.1.apk",
-      "sha256": "1006d0832bcf583e00ba050663a7c85b164c5e16cc2265ea78c93fa3e52663a3",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-3.0.1/Duet-3.0.1.apk"
+      "version": "3.0.6",
+      "versionCode": 32,
+      "tag": "dualview-3.0.6",
+      "apk": "DualView-3.0.6.apk",
+      "sha256": "a46f68658d0705611765c733807097e7be0e8f04bda0c40352e6a98494795f0d",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/dualview-3.0.6/DualView-3.0.6.apk"
     },
     {
       "id": "lulu",
-      "name": "噜噜桌宠 / Lulu",
+      "name": "噜噜桌宠 / PocketPet",
       "package": "studio.sola.lulu",
-      "version": "3.0.1",
-      "versionCode": 38,
-      "tag": "lulu-3.0.1",
-      "apk": "Lulu-3.0.1.apk",
-      "sha256": "46d632df3c380aa3112147d1bfc37bbc3a1cdf9d7d8aaa851e97f051879904a2",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/lulu-3.0.1/Lulu-3.0.1.apk"
+      "version": "3.0.6",
+      "versionCode": 43,
+      "tag": "pocketpet-3.0.6",
+      "apk": "PocketPet-3.0.6.apk",
+      "sha256": "6d5a609074d15dc5ff0234fe31349b1bf822c40203c0569bd5d2720d41403aab",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/pocketpet-3.0.6/PocketPet-3.0.6.apk"
     },
     {
       "id": "foldlog",
-      "name": "折记 / FoldLog",
+      "name": "折叠屏统计 / FoldLog",
       "package": "studio.sola.foldlog",
-      "version": "3.0.1",
-      "versionCode": 36,
-      "tag": "foldlog-3.0.1",
-      "apk": "FoldLog-3.0.1.apk",
-      "sha256": "cbbf8d176bcb1212d0905334786787e018d7ee5d3f960a4e9bb130562ca14fff",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-3.0.1/FoldLog-3.0.1.apk"
+      "version": "3.0.5",
+      "versionCode": 40,
+      "tag": "foldlog-3.0.5",
+      "apk": "FoldLog-3.0.5.apk",
+      "sha256": "b21056df1aa1e48e20c306f49943f48b8cea2d00d93ff08c7e3115ba2b31c08a",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-3.0.5/FoldLog-3.0.5.apk"
     },
     {
       "id": "portal",
       "name": "任意门 / Portal",
       "package": "studio.sola.portal",
-      "version": "3.0.1",
-      "versionCode": 12,
-      "tag": "portal-3.0.1",
-      "apk": "Portal-3.0.1.apk",
-      "sha256": "bd518fc152ad8aee61f759a56274c027cb7024091ff9d52e4312a39ca72a974d",
-      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/portal-3.0.1/Portal-3.0.1.apk"
+      "version": "3.0.4",
+      "versionCode": 15,
+      "tag": "portal-3.0.4",
+      "apk": "Portal-3.0.4.apk",
+      "sha256": "8aa6c3fecba10a61c332434daf952266122dfd785e76b79fe8fea22a12eace00",
+      "downloadUrl": "https://github.com/513131lss/Chimera-Apps/releases/download/portal-3.0.4/Portal-3.0.4.apk"
     }
   ]
 }

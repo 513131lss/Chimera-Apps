@@ -10,19 +10,19 @@ Nine free Android apps. Install each independently, without root. Choose a tool 
 
 | App | What it does | Requirements | Download |
 | --- | --- | --- | --- |
-| [Xuke · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/xuke.html) | Estimate battery time left and time to full charge. | Android 9+ · Estimates, not guarantees | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/xuke-3.0.1/Xuke-3.0.1.apk) |
-| [Pulse · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/pulse.html) | Check Codex quota and weekly budget pacing, plus DeepSeek balance. | Android 9+ · Online queries · Chinese UI | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-3.0.1/Pulse-3.0.1.apk) |
-| [FoldLog · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html) | Explore folding and screen-time trends, memory and app status. | Android 9+ · Fold tracking needs device support | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-3.0.1/FoldLog-3.0.1.apk) |
-| [Portal · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/portal.html) | Persistent floating shortcuts to apps and notification previews, without auto-hide when opening apps. | Android 9+ · No internet access | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-3.0.1/Portal-3.0.1.apk) |
-| [Liujian · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/liujian.html) | Save, search and reuse copied text. | Android 13+ · Shizuku optional for auto-record | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/liujian-3.0.1/Liujian-3.0.1.apk) |
-| [Neiwai Link · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/neiwai.html) | Use the inner screen to show text, photos or a clock on the cover screen. | Android 13+ · Dual-screen mode requires Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/neiwai-3.0.1/Duet-3.0.1.apk) |
-| [Shiguang · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/shiguang.html) | Turn favorite photos into home screen frame widgets. | Android 9+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/shiguang-3.0.1/Shiguang-3.0.1.apk) |
-| [Breath · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | Independent edge lighting, event alerts and optional live weather. | Android 12+ · Updates & optional weather | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-3.0.1/Breath-3.0.1.apk) |
-| [Lulu · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/lulu.html) | Floating pet with custom art, a focus timer and four frame pacing profiles. | Android 11+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/lulu-3.0.1/Lulu-3.0.1.apk) |
+| [BatteryTime · 3.0.5](https://513131lss.github.io/Chimera-Apps/en/apps/batterytime.html) | Plug in before heading out and see whether you have time to charge to 80%. | Android 9+ · Estimates, not guarantees | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/batterytime-3.0.5/BatteryTime-3.0.5.apk) |
+| [Pulse · 3.0.4](https://513131lss.github.io/Chimera-Apps/en/apps/pulse.html) | Before a long coding session, go online to check your remaining Codex quota and reset time. | Android 9+ · Online queries · Chinese UI | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pulse-3.0.4/Pulse-3.0.4.apk) |
+| [FoldLog · 3.0.5](https://513131lss.github.io/Chimera-Apps/en/apps/foldlog.html) | See how much of your week you spent on the inner and cover screens. | Android 9+ · Fold tracking needs device support | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/foldlog-3.0.5/FoldLog-3.0.5.apk) |
+| [Portal · 3.0.4](https://513131lss.github.io/Chimera-Apps/en/apps/portal.html) | Reading a travel guide? Tap a floating map shortcut to check the route without returning to the home screen. | Android 9+ · No internet access | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/portal-3.0.4/Portal-3.0.4.apk) |
+| [ClipLog · 3.0.4](https://513131lss.github.io/Chimera-Apps/en/apps/cliplog.html) | Sending the same directions again? Save them as a favorite and search by keyword to copy them next time. | Android 13+ · Shizuku optional for auto-record | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/cliplog-3.0.4/ClipLog-3.0.4.apk) |
+| [DualView · 3.0.6](https://513131lss.github.io/Chimera-Apps/en/apps/dualview.html) | At the station, start Shizuku and grant access on a compatible foldable to show the meeting point on the cover screen. | Android 13+ · Dual-screen mode requires Shizuku | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/dualview-3.0.6/DualView-3.0.6.apk) |
+| [PhotoFrame · 3.0.4](https://513131lss.github.io/Chimera-Apps/en/apps/photoframe.html) | Back from a trip? Arrange photos in travel order and replay the journey on your home screen. | Android 9+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/photoframe-3.0.4/PhotoFrame-3.0.4.apk) |
+| [Breath · 3.0.1](https://513131lss.github.io/Chimera-Apps/en/apps/breath.html) | Waiting for a message with your phone nearby? Give notifications from a chosen app a distinctive edge light. | Android 12+ · Updates & optional weather | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/breath-3.0.1/Breath-3.0.1.apk) |
+| [PocketPet · 3.0.6](https://513131lss.github.io/Chimera-Apps/en/apps/pocketpet.html) | Start a focus timer for homework, move your pet clear of the text and play rock-paper-scissors during a break. | Android 11+ · Online only for update checks | [APK](https://github.com/513131lss/Chimera-Apps/releases/download/pocketpet-3.0.6/PocketPet-3.0.6.apk) |
 
-## 3.0.1 · 3.0 series debut · Nine independent previews
+## What’s new · Foldables and overlays
 
-Navigate nested screens on foldables, switch on true black for OLED, and save power by running tasks only as needed. A five-step guide covers background settings. Android can still stop the app. Cross-app wake-up is off by default. Both apps must retain their original official signatures and select each other. On-demand checks send no user data and never bring the other app to the foreground. Native recommendations in Settings show app icons and the descriptions from this site. Tap to open an installed app or visit its download page. Liujian has a separate, optional permission for Mnemo (知忆), off by default. Only with approval in both apps can Mnemo read non-sensitive text from Liujian. This is separate from wake-up checks and does not filter local history. Mnemo is not part of this release.
+Continue reading or editing when the window gets narrower. Portal, ClipLog, BatteryTime, Pulse and PocketPet can hide their overlays while you use the app itself. This is off by default. Each app page includes three use cases, previews and permission notes.
 
 ## Install and update
 
@@ -36,7 +36,7 @@ Navigate nested screens on foldables, switch on true black for OLED, and save po
 ## Privacy and permissions
 
 - Portal does not have internet permission. Breath connects for optional weather and updates. Six apps use the network for user-initiated updates; Pulse also queries the connected official account services and an optional usage gateway.
-- Shizuku is required for Neiwai Link’s dual-screen display, optional for Liujian’s automatic recording and FoldLog’s enhanced detection and app controls. The other six apps do not need it.
+- Shizuku is required for DualView’s dual-screen display, optional for ClipLog’s automatic recording and FoldLog’s enhanced detection and app controls. The other six apps do not need it.
 - Android version requirements are minimums, not a guarantee of device compatibility. Background recovery can be interrupted by the operating system.
 
 [Safety and privacy](https://513131lss.github.io/Chimera-Apps/en/trust.html) · [Shizuku guide](https://513131lss.github.io/Chimera-Apps/en/shizuku.html) · [Detailed privacy notes](PRIVACY.en.md)
@@ -48,3 +48,5 @@ Share the app version, device, Android version, steps and what happened. Issues 
 [Send feedback](https://github.com/513131lss/Chimera-Apps/issues/new/choose) · [Roadmap](https://513131lss.github.io/Chimera-Apps/en/roadmap.html)
 
 The roadmap covers experience and reliability, and product exploration. Concepts are not released features or dated commitments; integration into existing apps is preferred where suitable.
+
+[Contact the developer on WeChat](https://513131lss.github.io/Chimera-Apps/en/#contact) · Never send passwords, keys or private data.
