@@ -1,14 +1,14 @@
 (() => {
   const hashes = {
-  "17a191a5d3f1933395524d5814c41a9902f7cc20ab724ea5ee2a9407b7c4271f": "PhotoFrame-3.0.4.apk",
-  "9286c0953e20d193213291b2689f93d20cb4e19e7eaea940ce436bd56e94d3c2": "BatteryTime-3.0.5.apk",
-  "80694bb578cee8e9a94d6ec7b9d2f0ce78a9ed7a36beb704c9cbac360e307d24": "Pulse-3.0.4.apk",
-  "4ea3816429e7308c010f82419c851ce4769f7bc2ee1ceb7ffdab4c3320ca2dec": "Breath-3.0.1.apk",
-  "fe9e4d90d791a88aba8037dac08a7b6a0d4dc1d09f20c35c652da3e78682dd46": "ClipLog-3.0.4.apk",
-  "a46f68658d0705611765c733807097e7be0e8f04bda0c40352e6a98494795f0d": "DualView-3.0.6.apk",
-  "6d5a609074d15dc5ff0234fe31349b1bf822c40203c0569bd5d2720d41403aab": "PocketPet-3.0.6.apk",
-  "b21056df1aa1e48e20c306f49943f48b8cea2d00d93ff08c7e3115ba2b31c08a": "FoldLog-3.0.5.apk",
-  "8aa6c3fecba10a61c332434daf952266122dfd785e76b79fe8fea22a12eace00": "Portal-3.0.4.apk"
+  "1f967427fe2367f156acaca42e44fafead47817d776b3b8399e83faaa7ce13a4": "PhotoFrame-3.0.6.apk",
+  "0987414f9ef28e0d6b50683ae1a70253026ce17af9cda4b7395fa63edd5d6980": "BatteryTime-3.0.8.apk",
+  "c44a68cef4bdf62e0c924b5a13f04f6d380c1b891d574aaf922eafad708d76b5": "Pulse-3.0.9.apk",
+  "aaaa714f7c30825fd420dcb5d819e2d339f8934d6a0b764b986c067d97a74bde": "Breath-3.1.12.apk",
+  "233463286702078600ef7e1b0b3e6807d6c3acd42b29d1ea529af02690a38f58": "ClipLog-3.0.6.apk",
+  "11c60430f2731c3edfa667d262342662f0cd5b3be174aa273058a6d337f467a9": "DualView-3.0.8.apk",
+  "0a80fb4fccb1ae743e2211f6c56de217f0bcd2d25d4e9950a26ba1586a220ce2": "PocketPet-3.0.8.apk",
+  "f1f538172a8a1f5f5b2d2a40aab0990e73c84e736635be02564c5aad64722250": "FoldLog-3.0.9.apk",
+  "893d87681002135092a8a47ae6f8f2ba664a9595d73323ff866798544797a9c8": "Portal-3.0.7.apk"
 };
   const legacyHashes = {
   "463a23ed04b853df76995e149f49ec156aac7c1bda311f917511cc2474406ed4": "Shiguang-3.0.1.apk",
@@ -81,7 +81,16 @@
   "9982867bd680c65d065f9af8fae3447a23c18361073b2375145249fd857f1866": "Pulse-2.8.apk",
   "d6f1d4af33fa5727aa0dcb234bea0bde0a6ae8caae5c3d437ccaa343ec0495b3": "Liujian-2.8.apk",
   "07b590d28afbe52c67b7e84a023ae570fac751751f39ec1128cc535732493f8c": "Duet-2.7.apk",
-  "b9c9b53789acdc7268657df45d23a93eea6eb2bb8bc19bdd715fc3f92b9fbc0d": "Portal-2.5.apk"
+  "b9c9b53789acdc7268657df45d23a93eea6eb2bb8bc19bdd715fc3f92b9fbc0d": "Portal-2.5.apk",
+  "17a191a5d3f1933395524d5814c41a9902f7cc20ab724ea5ee2a9407b7c4271f": "PhotoFrame-3.0.4.apk",
+  "9286c0953e20d193213291b2689f93d20cb4e19e7eaea940ce436bd56e94d3c2": "BatteryTime-3.0.5.apk",
+  "80694bb578cee8e9a94d6ec7b9d2f0ce78a9ed7a36beb704c9cbac360e307d24": "Pulse-3.0.4.apk",
+  "4ea3816429e7308c010f82419c851ce4769f7bc2ee1ceb7ffdab4c3320ca2dec": "Breath-3.0.1.apk",
+  "fe9e4d90d791a88aba8037dac08a7b6a0d4dc1d09f20c35c652da3e78682dd46": "ClipLog-3.0.4.apk",
+  "a46f68658d0705611765c733807097e7be0e8f04bda0c40352e6a98494795f0d": "DualView-3.0.6.apk",
+  "6d5a609074d15dc5ff0234fe31349b1bf822c40203c0569bd5d2720d41403aab": "PocketPet-3.0.6.apk",
+  "b21056df1aa1e48e20c306f49943f48b8cea2d00d93ff08c7e3115ba2b31c08a": "FoldLog-3.0.5.apk",
+  "8aa6c3fecba10a61c332434daf952266122dfd785e76b79fe8fea22a12eace00": "Portal-3.0.4.apk"
 };
   const input = document.querySelector('.verifier input');
   const result = document.querySelector('.verify-result');
